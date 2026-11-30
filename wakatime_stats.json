@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-11-30T05:13:15.775911+00:00",
+  "generated_at_utc": "2026-11-30T20:38:40.636038+00:00",
   "wake_up_time": "00:00:00",
   "summary_days": 7,
   "latest_day": "2026-11-30",
-  "total_coding_time": "3 hrs 13 mins",
-  "today_total": "3 hrs 13 mins",
+  "total_coding_time": "7 hrs 56 mins",
+  "today_total": "7 hrs 56 mins",
   "yesterday_total": "4 hrs 32 mins",
-  "this_week_total": "11 hrs 42 mins",
+  "this_week_total": "16 hrs 25 mins",
   "last_week_total": "23 hrs 26 mins",
-  "week_change": "\ud83d\udcc9 50.1%",
+  "week_change": "\ud83d\udcc9 29.9%",
   "daily_hours": [
     1.12,
     0.0,
@@ -16,7 +16,7 @@
     0.97,
     0.0,
     4.54,
-    3.22
+    7.94
   ],
   "daily_labels": [
     "Tue",
@@ -27,9 +27,9 @@
     "Sun",
     "Mon"
   ],
-  "most_productive_day": "Sunday",
-  "most_productive_hours": 4.54,
-  "top_language": "Other",
+  "most_productive_day": "Monday",
+  "most_productive_hours": 7.94,
+  "top_language": "Bash",
   "top_editor": "Claude Code",
   "raw_data": [
     {
@@ -2700,17 +2700,6 @@
           "percent": 2.45
         },
         {
-          "name": "timesync",
-          "total_seconds": 1282.953,
-          "digital": "0:21:22",
-          "decimal": "0.35",
-          "text": "21 mins",
-          "hours": 0,
-          "minutes": 21,
-          "seconds": 22,
-          "percent": 2.44
-        },
-        {
           "name": "atlas",
           "total_seconds": 1282.953,
           "digital": "0:21:22",
@@ -2733,6 +2722,17 @@
           "percent": 2.44
         },
         {
+          "name": "timesync",
+          "total_seconds": 1282.953,
+          "digital": "0:21:22",
+          "decimal": "0.35",
+          "text": "21 mins",
+          "hours": 0,
+          "minutes": 21,
+          "seconds": 22,
+          "percent": 2.44
+        },
+        {
           "name": "guard",
           "total_seconds": 1200.237,
           "digital": "0:20:00",
@@ -2744,7 +2744,18 @@
           "percent": 2.29
         },
         {
-          "name": "mapbake",
+          "name": "particles",
+          "total_seconds": 1190.036,
+          "digital": "0:19:50",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 50,
+          "percent": 2.27
+        },
+        {
+          "name": "camera",
           "total_seconds": 1190.036,
           "digital": "0:19:50",
           "decimal": "0.32",
@@ -2766,29 +2777,18 @@
           "percent": 2.27
         },
         {
-          "name": "radar",
-          "total_seconds": 1190.036,
-          "digital": "0:19:50",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 50,
-          "percent": 2.27
-        },
-        {
-          "name": "particles",
-          "total_seconds": 1190.036,
-          "digital": "0:19:50",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 50,
-          "percent": 2.27
-        },
-        {
           "name": "effects",
+          "total_seconds": 1190.036,
+          "digital": "0:19:50",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 50,
+          "percent": 2.27
+        },
+        {
+          "name": "radar",
           "total_seconds": 1190.036,
           "digital": "0:19:50",
           "decimal": "0.32",
@@ -2810,7 +2810,7 @@
           "percent": 2.27
         },
         {
-          "name": "camera",
+          "name": "mapbake",
           "total_seconds": 1190.036,
           "digital": "0:19:50",
           "decimal": "0.32",
@@ -2876,7 +2876,7 @@
           "percent": 1.87
         },
         {
-          "name": "react",
+          "name": "remotion",
           "total_seconds": 715.871,
           "digital": "0:11:55",
           "decimal": "0.18",
@@ -2887,7 +2887,7 @@
           "percent": 1.36
         },
         {
-          "name": "remotion",
+          "name": "react",
           "total_seconds": 715.871,
           "digital": "0:11:55",
           "decimal": "0.18",
@@ -3030,7 +3030,7 @@
           "percent": 0.27
         },
         {
-          "name": "android.view",
+          "name": "android.util",
           "total_seconds": 142.934,
           "digital": "0:02:22",
           "decimal": "0.03",
@@ -3041,7 +3041,7 @@
           "percent": 0.27
         },
         {
-          "name": "android.util",
+          "name": "android.view",
           "total_seconds": 142.934,
           "digital": "0:02:22",
           "decimal": "0.03",
@@ -3118,7 +3118,7 @@
           "percent": 0.19
         },
         {
-          "name": "server",
+          "name": "names",
           "total_seconds": 99.889,
           "digital": "0:01:39",
           "decimal": "0.02",
@@ -3140,7 +3140,7 @@
           "percent": 0.19
         },
         {
-          "name": "names",
+          "name": "server",
           "total_seconds": 99.889,
           "digital": "0:01:39",
           "decimal": "0.02",
@@ -3162,39 +3162,6 @@
           "percent": 0.18
         },
         {
-          "name": "lobby",
-          "total_seconds": 92.917,
-          "digital": "0:01:32",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 32,
-          "percent": 0.18
-        },
-        {
-          "name": "touch",
-          "total_seconds": 92.917,
-          "digital": "0:01:32",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 32,
-          "percent": 0.18
-        },
-        {
-          "name": "latin-700",
-          "total_seconds": 92.917,
-          "digital": "0:01:32",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 32,
-          "percent": 0.18
-        },
-        {
           "name": "game",
           "total_seconds": 92.917,
           "digital": "0:01:32",
@@ -3206,18 +3173,7 @@
           "percent": 0.18
         },
         {
-          "name": "latin-600",
-          "total_seconds": 92.917,
-          "digital": "0:01:32",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 32,
-          "percent": 0.18
-        },
-        {
-          "name": "latin-500",
+          "name": "lobby",
           "total_seconds": 92.917,
           "digital": "0:01:32",
           "decimal": "0.02",
@@ -3239,7 +3195,51 @@
           "percent": 0.18
         },
         {
+          "name": "touch",
+          "total_seconds": 92.917,
+          "digital": "0:01:32",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 32,
+          "percent": 0.18
+        },
+        {
+          "name": "latin-500",
+          "total_seconds": 92.917,
+          "digital": "0:01:32",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 32,
+          "percent": 0.18
+        },
+        {
           "name": "latin-400",
+          "total_seconds": 92.917,
+          "digital": "0:01:32",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 32,
+          "percent": 0.18
+        },
+        {
+          "name": "latin-700",
+          "total_seconds": 92.917,
+          "digital": "0:01:32",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 32,
+          "percent": 0.18
+        },
+        {
+          "name": "latin-600",
           "total_seconds": 92.917,
           "digital": "0:01:32",
           "decimal": "0.02",
@@ -3294,7 +3294,7 @@
           "percent": 0.13
         },
         {
-          "name": "renderer",
+          "name": "bundler",
           "total_seconds": 56.269,
           "digital": "0:00:56",
           "decimal": "0.00",
@@ -3305,7 +3305,7 @@
           "percent": 0.11
         },
         {
-          "name": "bundler",
+          "name": "renderer",
           "total_seconds": 56.269,
           "digital": "0:00:56",
           "decimal": "0.00",
@@ -3426,7 +3426,7 @@
           "percent": 0.01
         },
         {
-          "name": "androidx.hilt",
+          "name": "androidx.lifecycle",
           "total_seconds": 7.687,
           "digital": "0:00:07",
           "decimal": "0.00",
@@ -3437,7 +3437,7 @@
           "percent": 0.01
         },
         {
-          "name": "androidx.lifecycle",
+          "name": "androidx.hilt",
           "total_seconds": 7.687,
           "digital": "0:00:07",
           "decimal": "0.00",
@@ -3693,54 +3693,80 @@
     },
     {
       "grand_total": {
-        "hours": 3,
-        "minutes": 13,
-        "total_seconds": 11589.124,
-        "digital": "3:13",
-        "decimal": "3.22",
-        "text": "3 hrs 13 mins",
-        "ai_additions": 3269,
-        "ai_deletions": 390,
-        "human_additions": 0,
-        "human_deletions": 0,
+        "hours": 7,
+        "minutes": 56,
+        "total_seconds": 28570.854,
+        "digital": "7:56",
+        "decimal": "7.93",
+        "text": "7 hrs 56 mins",
+        "ai_additions": 12951,
+        "ai_deletions": 435,
+        "human_additions": 3,
+        "human_deletions": 21,
         "ai_model_line_changes": {
-          "Opus": 3590,
-          "GPT": 69
+          "Opus": 13034,
+          "GPT": 352
         },
-        "ai_input_tokens": 1055546,
-        "ai_cached_input_tokens": 129440765,
-        "ai_output_tokens": 356016,
-        "ai_prompt_length_sum": 92266,
-        "ai_prompt_events_total": 26,
-        "ai_sessions": 5,
+        "ai_input_tokens": 3964130,
+        "ai_cached_input_tokens": 292149481,
+        "ai_output_tokens": 1071922,
+        "ai_prompt_length_sum": 249286,
+        "ai_prompt_events_total": 72,
+        "ai_sessions": 32,
         "ai_model_costs": {
-          "Opus": 33.586375,
-          "GPT": 1.822144
+          "Opus": 80.592127,
+          "GPT": 11.296473,
+          "Codex-Vscode": 2.709225,
+          "DeepSeek": 13.128051
         },
         "ai_model_breakdown": [
           {
             "name": "Opus",
-            "lines": 3590,
-            "cost": 33.586375,
-            "input_tokens": 706832,
-            "output_tokens": 331670,
-            "cached_input_tokens": 120628221
+            "lines": 13034,
+            "cost": 80.592127,
+            "input_tokens": 2775140,
+            "output_tokens": 916985,
+            "cached_input_tokens": 255759337
           },
           {
             "name": "GPT",
-            "lines": 69,
-            "cost": 1.822144,
-            "input_tokens": 348714,
-            "output_tokens": 24346,
-            "cached_input_tokens": 8812544
+            "lines": 352,
+            "cost": 11.296473,
+            "input_tokens": 1027921,
+            "output_tokens": 88158,
+            "cached_input_tokens": 31606016
+          },
+          {
+            "name": "DeepSeek",
+            "lines": 0,
+            "cost": 13.128051,
+            "input_tokens": 114435,
+            "output_tokens": 65526,
+            "cached_input_tokens": 3933952
+          },
+          {
+            "name": "Codex-Vscode",
+            "lines": 0,
+            "cost": 2.709225,
+            "input_tokens": 46634,
+            "output_tokens": 1253,
+            "cached_input_tokens": 850176
+          },
+          {
+            "name": "Vscode",
+            "lines": 0,
+            "cost": 0.0,
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "cached_input_tokens": 0
           }
         ],
-        "ai_model_total_cost": 35.408519,
-        "ai_prompt_length_avg": 3549,
-        "ai_prompt_events_avg_per_session": 5,
-        "ai_prompt_events_median_per_session": 5,
-        "ai_prompt_length_avg_per_session": 3583,
-        "ai_prompt_length_median_per_session": 4057
+        "ai_model_total_cost": 107.725876,
+        "ai_prompt_length_avg": 3462,
+        "ai_prompt_events_avg_per_session": 2,
+        "ai_prompt_events_median_per_session": 1,
+        "ai_prompt_length_avg_per_session": 3525,
+        "ai_prompt_length_median_per_session": 3534
       },
       "range": {
         "start": "2026-11-29T18:30:00Z",
@@ -3751,92 +3777,224 @@
       },
       "projects": [
         {
-          "name": "OwnGym",
-          "total_seconds": 5364.646,
-          "ai_additions": 1759,
-          "ai_deletions": 104,
-          "human_additions": 0,
+          "name": "Satvikx",
+          "total_seconds": 10212.83,
+          "ai_additions": 980,
+          "ai_deletions": 0,
+          "human_additions": 1,
           "human_deletions": 0,
           "ai_model_line_changes": {
-            "Opus": 1863
+            "Opus": 980
           },
-          "ai_input_tokens": 218883,
-          "ai_cached_input_tokens": 47191773,
-          "ai_output_tokens": 141622,
-          "ai_prompt_length_sum": 32655,
-          "ai_prompt_events_total": 8,
+          "ai_input_tokens": 528845,
+          "ai_cached_input_tokens": 48462571,
+          "ai_output_tokens": 157542,
+          "ai_prompt_length_sum": 23324,
+          "ai_prompt_events_total": 17,
           "color": null,
           "ai_model_costs": {
-            "Opus": 13.146331
+            "Opus": 14.958734
           },
           "ai_model_breakdown": [
             {
               "name": "Opus",
-              "lines": 1863,
-              "cost": 13.146331,
-              "input_tokens": 218883,
-              "output_tokens": 141622,
-              "cached_input_tokens": 47191773
+              "lines": 980,
+              "cost": 14.958734,
+              "input_tokens": 528845,
+              "output_tokens": 157542,
+              "cached_input_tokens": 48462571
             }
           ],
-          "ai_model_total_cost": 13.146331,
-          "ai_prompt_length_avg": 4082,
-          "ai_prompt_length_avg_per_session": 4082,
-          "ai_prompt_length_median_per_session": 4082,
-          "ai_prompt_events_avg_per_session": 8,
-          "ai_prompt_events_median_per_session": 8,
+          "ai_model_total_cost": 14.958734,
+          "ai_prompt_length_avg": 1372,
+          "ai_prompt_length_avg_per_session": 1372,
+          "ai_prompt_length_median_per_session": 1372,
+          "ai_prompt_events_avg_per_session": 17,
+          "ai_prompt_events_median_per_session": 17,
           "ai_sessions": 1,
-          "digital": "1:29:24",
-          "decimal": "1.48",
-          "text": "1 hr 29 mins",
-          "hours": 1,
-          "minutes": 29,
-          "seconds": 24,
-          "percent": 46.29
+          "digital": "2:50:12",
+          "decimal": "2.83",
+          "text": "2 hrs 50 mins",
+          "hours": 2,
+          "minutes": 50,
+          "seconds": 12,
+          "percent": 35.75
         },
         {
-          "name": "Satvikx",
-          "total_seconds": 3330.095,
-          "ai_additions": 227,
+          "name": "OwnGym",
+          "total_seconds": 10193.233,
+          "ai_additions": 2049,
+          "ai_deletions": 104,
+          "human_additions": 2,
+          "human_deletions": 21,
+          "ai_model_line_changes": {
+            "Opus": 1895,
+            "GPT": 258
+          },
+          "ai_input_tokens": 824354,
+          "ai_cached_input_tokens": 75276682,
+          "ai_output_tokens": 295288,
+          "ai_prompt_length_sum": 125309,
+          "ai_prompt_events_total": 39,
+          "color": null,
+          "ai_model_costs": {
+            "Opus": 19.272094,
+            "GPT": 4.099472,
+            "Codex-Vscode": 2.709225,
+            "DeepSeek": 13.128051
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 1895,
+              "cost": 19.272094,
+              "input_tokens": 399032,
+              "output_tokens": 212716,
+              "cached_input_tokens": 67108234
+            },
+            {
+              "name": "GPT",
+              "lines": 258,
+              "cost": 4.099472,
+              "input_tokens": 264253,
+              "output_tokens": 15793,
+              "cached_input_tokens": 3384320
+            },
+            {
+              "name": "DeepSeek",
+              "lines": 0,
+              "cost": 13.128051,
+              "input_tokens": 114435,
+              "output_tokens": 65526,
+              "cached_input_tokens": 3933952
+            },
+            {
+              "name": "Codex-Vscode",
+              "lines": 0,
+              "cost": 2.709225,
+              "input_tokens": 46634,
+              "output_tokens": 1253,
+              "cached_input_tokens": 850176
+            },
+            {
+              "name": "Vscode",
+              "lines": 0,
+              "cost": 0.0,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "cached_input_tokens": 0
+            }
+          ],
+          "ai_model_total_cost": 39.208842,
+          "ai_prompt_length_avg": 3213,
+          "ai_prompt_length_avg_per_session": 3348,
+          "ai_prompt_length_median_per_session": 3532,
+          "ai_prompt_events_avg_per_session": 1,
+          "ai_prompt_events_median_per_session": 1,
+          "ai_sessions": 27,
+          "digital": "2:49:53",
+          "decimal": "2.82",
+          "text": "2 hrs 49 mins",
+          "hours": 2,
+          "minutes": 49,
+          "seconds": 53,
+          "percent": 35.68
+        },
+        {
+          "name": "Family_aid",
+          "total_seconds": 3266.123,
+          "ai_additions": 8614,
+          "ai_deletions": 45,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {
+            "Opus": 8659
+          },
+          "ai_input_tokens": 1664905,
+          "ai_cached_input_tokens": 88358612,
+          "ai_output_tokens": 443021,
+          "ai_prompt_length_sum": 48082,
+          "ai_prompt_events_total": 6,
+          "color": null,
+          "ai_model_costs": {
+            "Opus": 33.191763
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 8659,
+              "cost": 33.191763,
+              "input_tokens": 1664905,
+              "output_tokens": 443021,
+              "cached_input_tokens": 88358612
+            },
+            {
+              "name": "Vscode",
+              "lines": 0,
+              "cost": 0.0,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "cached_input_tokens": 0
+            }
+          ],
+          "ai_model_total_cost": 33.191763,
+          "ai_prompt_length_avg": 8014,
+          "ai_prompt_length_avg_per_session": 8014,
+          "ai_prompt_length_median_per_session": 8014,
+          "ai_prompt_events_avg_per_session": 6,
+          "ai_prompt_events_median_per_session": 6,
+          "ai_sessions": 1,
+          "digital": "0:54:26",
+          "decimal": "0.90",
+          "text": "54 mins",
+          "hours": 0,
+          "minutes": 54,
+          "seconds": 26,
+          "percent": 11.43
+        },
+        {
+          "name": "Apify",
+          "total_seconds": 2419.338,
+          "ai_additions": 84,
           "ai_deletions": 0,
           "human_additions": 0,
           "human_deletions": 0,
           "ai_model_line_changes": {
-            "Opus": 227
+            "GPT": 84
           },
-          "ai_input_tokens": 313922,
-          "ai_cached_input_tokens": 22459101,
-          "ai_output_tokens": 90910,
-          "ai_prompt_length_sum": 7327,
-          "ai_prompt_events_total": 10,
+          "ai_input_tokens": 763668,
+          "ai_cached_input_tokens": 28221696,
+          "ai_output_tokens": 72365,
+          "ai_prompt_length_sum": 547,
+          "ai_prompt_events_total": 3,
           "color": null,
           "ai_model_costs": {
-            "Opus": 7.565707
+            "GPT": 7.197001
           },
           "ai_model_breakdown": [
             {
-              "name": "Opus",
-              "lines": 227,
-              "cost": 7.565707,
-              "input_tokens": 313922,
-              "output_tokens": 90910,
-              "cached_input_tokens": 22459101
+              "name": "GPT",
+              "lines": 84,
+              "cost": 7.197001,
+              "input_tokens": 763668,
+              "output_tokens": 72365,
+              "cached_input_tokens": 28221696
             }
           ],
-          "ai_model_total_cost": 7.565707,
-          "ai_prompt_length_avg": 733,
-          "ai_prompt_length_avg_per_session": 733,
-          "ai_prompt_length_median_per_session": 733,
-          "ai_prompt_events_avg_per_session": 10,
-          "ai_prompt_events_median_per_session": 10,
+          "ai_model_total_cost": 7.197001,
+          "ai_prompt_length_avg": 182,
+          "ai_prompt_length_avg_per_session": 182,
+          "ai_prompt_length_median_per_session": 182,
+          "ai_prompt_events_avg_per_session": 3,
+          "ai_prompt_events_median_per_session": 3,
           "ai_sessions": 1,
-          "digital": "0:55:30",
-          "decimal": "0.92",
-          "text": "55 mins",
+          "digital": "0:40:19",
+          "decimal": "0.67",
+          "text": "40 mins",
           "hours": 0,
-          "minutes": 55,
-          "seconds": 30,
-          "percent": 28.73
+          "minutes": 40,
+          "seconds": 19,
+          "percent": 8.47
         },
         {
           "name": "ThrustLine",
@@ -3880,51 +4038,7 @@
           "hours": 0,
           "minutes": 32,
           "seconds": 20,
-          "percent": 16.74
-        },
-        {
-          "name": "Apify",
-          "total_seconds": 509.639,
-          "ai_additions": 59,
-          "ai_deletions": 0,
-          "human_additions": 0,
-          "human_deletions": 0,
-          "ai_model_line_changes": {
-            "GPT": 59
-          },
-          "ai_input_tokens": 348714,
-          "ai_cached_input_tokens": 8812544,
-          "ai_output_tokens": 24346,
-          "ai_prompt_length_sum": 260,
-          "ai_prompt_events_total": 1,
-          "color": null,
-          "ai_model_costs": {
-            "GPT": 1.822144
-          },
-          "ai_model_breakdown": [
-            {
-              "name": "GPT",
-              "lines": 59,
-              "cost": 1.822144,
-              "input_tokens": 348714,
-              "output_tokens": 24346,
-              "cached_input_tokens": 8812544
-            }
-          ],
-          "ai_model_total_cost": 1.822144,
-          "ai_prompt_length_avg": 260,
-          "ai_prompt_length_avg_per_session": 260,
-          "ai_prompt_length_median_per_session": 260,
-          "ai_prompt_events_avg_per_session": 1,
-          "ai_prompt_events_median_per_session": 1,
-          "ai_sessions": 1,
-          "digital": "0:08:29",
-          "decimal": "0.13",
-          "text": "8 mins",
-          "hours": 0,
-          "minutes": 8,
-          "seconds": 29,
-          "percent": 4.4
+          "percent": 6.79
         },
         {
           "name": "Yt_automation",
@@ -3968,49 +4082,49 @@
           "hours": 0,
           "minutes": 5,
           "seconds": 13,
-          "percent": 2.71
+          "percent": 1.1
         },
         {
           "name": "owngym-assets",
-          "total_seconds": 67.771,
+          "total_seconds": 162.357,
           "ai_additions": 0,
           "ai_deletions": 0,
           "human_additions": 0,
           "human_deletions": 0,
           "ai_model_line_changes": {},
-          "ai_input_tokens": 11642,
-          "ai_cached_input_tokens": 3110429,
-          "ai_output_tokens": 7022,
+          "ai_input_tokens": 19973,
+          "ai_cached_input_tokens": 3963002,
+          "ai_output_tokens": 11590,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
           "color": null,
           "ai_model_costs": {
-            "Opus": 0.809093
+            "Opus": 1.104292
           },
           "ai_model_breakdown": [
             {
               "name": "Opus",
               "lines": 0,
-              "cost": 0.809093,
-              "input_tokens": 11642,
-              "output_tokens": 7022,
-              "cached_input_tokens": 3110429
+              "cost": 1.104292,
+              "input_tokens": 19973,
+              "output_tokens": 11590,
+              "cached_input_tokens": 3963002
             }
           ],
-          "ai_model_total_cost": 0.809093,
+          "ai_model_total_cost": 1.104292,
           "ai_prompt_length_avg": 0,
           "ai_prompt_length_avg_per_session": 0,
           "ai_prompt_length_median_per_session": 0,
           "ai_prompt_events_avg_per_session": 0,
           "ai_prompt_events_median_per_session": 0,
           "ai_sessions": 1,
-          "digital": "0:01:07",
-          "decimal": "0.02",
-          "text": "1 min",
+          "digital": "0:02:42",
+          "decimal": "0.03",
+          "text": "2 mins",
           "hours": 0,
-          "minutes": 1,
-          "seconds": 7,
-          "percent": 0.58
+          "minutes": 2,
+          "seconds": 42,
+          "percent": 0.57
         },
         {
           "name": "Unknown Project",
@@ -4052,20 +4166,97 @@
           "hours": 0,
           "minutes": 1,
           "seconds": 2,
-          "percent": 0.54
+          "percent": 0.22
         }
       ],
       "languages": [
         {
-          "name": "Kotlin",
-          "total_seconds": 4774.331,
-          "digital": "1:19:34",
-          "decimal": "1.32",
-          "text": "1 hr 19 mins",
+          "name": "Bash",
+          "total_seconds": 6055.552,
+          "digital": "1:40:55",
+          "decimal": "1.67",
+          "text": "1 hr 40 mins",
           "hours": 1,
-          "minutes": 19,
-          "seconds": 34,
-          "percent": 41.2
+          "minutes": 40,
+          "seconds": 55,
+          "percent": 21.19
+        },
+        {
+          "name": "Kotlin",
+          "total_seconds": 5632.155,
+          "digital": "1:33:52",
+          "decimal": "1.55",
+          "text": "1 hr 33 mins",
+          "hours": 1,
+          "minutes": 33,
+          "seconds": 52,
+          "percent": 19.71
+        },
+        {
+          "name": "Python",
+          "total_seconds": 3529.865,
+          "digital": "0:58:49",
+          "decimal": "0.97",
+          "text": "58 mins",
+          "hours": 0,
+          "minutes": 58,
+          "seconds": 49,
+          "percent": 12.35
+        },
+        {
+          "name": "Markdown",
+          "total_seconds": 3446.555,
+          "digital": "0:57:26",
+          "decimal": "0.95",
+          "text": "57 mins",
+          "hours": 0,
+          "minutes": 57,
+          "seconds": 26,
+          "percent": 12.06
+        },
+        {
+          "name": "Other",
+          "total_seconds": 2564.134,
+          "digital": "0:42:44",
+          "decimal": "0.70",
+          "text": "42 mins",
+          "hours": 0,
+          "minutes": 42,
+          "seconds": 44,
+          "percent": 8.97
+        },
+        {
+          "name": "Text",
+          "total_seconds": 1810.624,
+          "digital": "0:30:10",
+          "decimal": "0.50",
+          "text": "30 mins",
+          "hours": 0,
+          "minutes": 30,
+          "seconds": 10,
+          "percent": 6.34
+        },
+        {
+          "name": "JSON",
+          "total_seconds": 1501.313,
+          "digital": "0:25:01",
+          "decimal": "0.42",
+          "text": "25 mins",
+          "hours": 0,
+          "minutes": 25,
+          "seconds": 1,
+          "percent": 5.25
+        },
+        {
+          "name": "TypeScript",
+          "total_seconds": 1422.669,
+          "digital": "0:23:42",
+          "decimal": "0.38",
+          "text": "23 mins",
+          "hours": 0,
+          "minutes": 23,
+          "seconds": 42,
+          "percent": 4.98
         },
         {
           "name": "Astro",
@@ -4076,95 +4267,29 @@
           "hours": 0,
           "minutes": 18,
           "seconds": 53,
-          "percent": 9.78
-        },
-        {
-          "name": "Bash",
-          "total_seconds": 1114.408,
-          "digital": "0:18:34",
-          "decimal": "0.30",
-          "text": "18 mins",
-          "hours": 0,
-          "minutes": 18,
-          "seconds": 34,
-          "percent": 9.62
-        },
-        {
-          "name": "Text",
-          "total_seconds": 1058.229,
-          "digital": "0:17:38",
-          "decimal": "0.28",
-          "text": "17 mins",
-          "hours": 0,
-          "minutes": 17,
-          "seconds": 38,
-          "percent": 9.13
-        },
-        {
-          "name": "Markdown",
-          "total_seconds": 1022.892,
-          "digital": "0:17:02",
-          "decimal": "0.28",
-          "text": "17 mins",
-          "hours": 0,
-          "minutes": 17,
-          "seconds": 2,
-          "percent": 8.83
-        },
-        {
-          "name": "JSON",
-          "total_seconds": 1001.584,
-          "digital": "0:16:41",
-          "decimal": "0.27",
-          "text": "16 mins",
-          "hours": 0,
-          "minutes": 16,
-          "seconds": 41,
-          "percent": 8.64
-        },
-        {
-          "name": "TypeScript",
-          "total_seconds": 473.878,
-          "digital": "0:07:53",
-          "decimal": "0.12",
-          "text": "7 mins",
-          "hours": 0,
-          "minutes": 7,
-          "seconds": 53,
-          "percent": 4.09
-        },
-        {
-          "name": "Python",
-          "total_seconds": 416.219,
-          "digital": "0:06:56",
-          "decimal": "0.10",
-          "text": "6 mins",
-          "hours": 0,
-          "minutes": 6,
-          "seconds": 56,
-          "percent": 3.59
-        },
-        {
-          "name": "Other",
-          "total_seconds": 176.946,
-          "digital": "0:02:56",
-          "decimal": "0.03",
-          "text": "2 mins",
-          "hours": 0,
-          "minutes": 2,
-          "seconds": 56,
-          "percent": 1.53
+          "percent": 3.97
         },
         {
           "name": "JavaScript",
-          "total_seconds": 164.106,
-          "digital": "0:02:44",
-          "decimal": "0.03",
-          "text": "2 mins",
+          "total_seconds": 612.178,
+          "digital": "0:10:12",
+          "decimal": "0.17",
+          "text": "10 mins",
           "hours": 0,
-          "minutes": 2,
-          "seconds": 44,
-          "percent": 1.42
+          "minutes": 10,
+          "seconds": 12,
+          "percent": 2.14
+        },
+        {
+          "name": "SQL",
+          "total_seconds": 540.979,
+          "digital": "0:09:00",
+          "decimal": "0.15",
+          "text": "9 mins",
+          "hours": 0,
+          "minutes": 9,
+          "seconds": 0,
+          "percent": 1.89
         },
         {
           "name": "XML",
@@ -4175,7 +4300,7 @@
           "hours": 0,
           "minutes": 2,
           "seconds": 25,
-          "percent": 1.25
+          "percent": 0.51
         },
         {
           "name": "CSS",
@@ -4186,7 +4311,40 @@
           "hours": 0,
           "minutes": 1,
           "seconds": 42,
-          "percent": 0.89
+          "percent": 0.36
+        },
+        {
+          "name": "PowerShell",
+          "total_seconds": 38.796,
+          "digital": "0:00:38",
+          "decimal": "0.00",
+          "text": "38 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 38,
+          "percent": 0.14
+        },
+        {
+          "name": "TOML",
+          "total_seconds": 19.454,
+          "digital": "0:00:19",
+          "decimal": "0.00",
+          "text": "19 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 19,
+          "percent": 0.07
+        },
+        {
+          "name": "Git Config",
+          "total_seconds": 10.049,
+          "digital": "0:00:10",
+          "decimal": "0.00",
+          "text": "10 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 10,
+          "percent": 0.04
         },
         {
           "name": "HTML",
@@ -4197,7 +4355,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 4,
-          "percent": 0.04
+          "percent": 0.02
         }
       ],
       "dependencies": [
@@ -4210,7 +4368,7 @@
           "hours": 1,
           "minutes": 2,
           "seconds": 6,
-          "percent": 10.46
+          "percent": 5.65
         },
         {
           "name": "androidx.compose",
@@ -4221,7 +4379,29 @@
           "hours": 0,
           "minutes": 59,
           "seconds": 13,
-          "percent": 9.97
+          "percent": 5.39
+        },
+        {
+          "name": "json",
+          "total_seconds": 2788.778,
+          "digital": "0:46:28",
+          "decimal": "0.77",
+          "text": "46 mins",
+          "hours": 0,
+          "minutes": 46,
+          "seconds": 28,
+          "percent": 4.23
+        },
+        {
+          "name": "PIL",
+          "total_seconds": 2737.827,
+          "digital": "0:45:37",
+          "decimal": "0.75",
+          "text": "45 mins",
+          "hours": 0,
+          "minutes": 45,
+          "seconds": 37,
+          "percent": 4.15
         },
         {
           "name": "android.os",
@@ -4232,7 +4412,18 @@
           "hours": 0,
           "minutes": 44,
           "seconds": 39,
-          "percent": 7.52
+          "percent": 4.06
+        },
+        {
+          "name": "hashlib",
+          "total_seconds": 2488.908,
+          "digital": "0:41:28",
+          "decimal": "0.68",
+          "text": "41 mins",
+          "hours": 0,
+          "minutes": 41,
+          "seconds": 28,
+          "percent": 3.78
         },
         {
           "name": "kotlinx.coroutines",
@@ -4243,7 +4434,7 @@
           "hours": 0,
           "minutes": 38,
           "seconds": 48,
-          "percent": 6.54
+          "percent": 3.53
         },
         {
           "name": "androidx.lifecycle",
@@ -4254,7 +4445,18 @@
           "hours": 0,
           "minutes": 37,
           "seconds": 57,
-          "percent": 6.39
+          "percent": 3.45
+        },
+        {
+          "name": "pathlib",
+          "total_seconds": 2239.358,
+          "digital": "0:37:19",
+          "decimal": "0.62",
+          "text": "37 mins",
+          "hours": 0,
+          "minutes": 37,
+          "seconds": 19,
+          "percent": 3.4
         },
         {
           "name": "androidx.core",
@@ -4265,7 +4467,7 @@
           "hours": 0,
           "minutes": 35,
           "seconds": 50,
-          "percent": 6.04
+          "percent": 3.26
         },
         {
           "name": "androidx.hilt",
@@ -4276,7 +4478,7 @@
           "hours": 0,
           "minutes": 34,
           "seconds": 51,
-          "percent": 5.87
+          "percent": 3.17
         },
         {
           "name": "androidx.activity",
@@ -4287,7 +4489,7 @@
           "hours": 0,
           "minutes": 34,
           "seconds": 42,
-          "percent": 5.84
+          "percent": 3.16
         },
         {
           "name": "android.app",
@@ -4298,7 +4500,7 @@
           "hours": 0,
           "minutes": 34,
           "seconds": 28,
-          "percent": 5.81
+          "percent": 3.14
         },
         {
           "name": "android.Manifest",
@@ -4309,7 +4511,7 @@
           "hours": 0,
           "minutes": 31,
           "seconds": 46,
-          "percent": 5.35
+          "percent": 2.89
         },
         {
           "name": "kotlin.math",
@@ -4320,7 +4522,29 @@
           "hours": 0,
           "minutes": 31,
           "seconds": 35,
-          "percent": 5.32
+          "percent": 2.87
+        },
+        {
+          "name": "datetime",
+          "total_seconds": 1756.119,
+          "digital": "0:29:16",
+          "decimal": "0.48",
+          "text": "29 mins",
+          "hours": 0,
+          "minutes": 29,
+          "seconds": 16,
+          "percent": 2.66
+        },
+        {
+          "name": "html",
+          "total_seconds": 1756.119,
+          "digital": "0:29:16",
+          "decimal": "0.48",
+          "text": "29 mins",
+          "hours": 0,
+          "minutes": 29,
+          "seconds": 16,
+          "percent": 2.66
         },
         {
           "name": "dagger.hilt",
@@ -4331,7 +4555,18 @@
           "hours": 0,
           "minutes": 15,
           "seconds": 17,
-          "percent": 2.58
+          "percent": 1.39
+        },
+        {
+          "name": "react",
+          "total_seconds": 797.841,
+          "digital": "0:13:17",
+          "decimal": "0.22",
+          "text": "13 mins",
+          "hours": 0,
+          "minutes": 13,
+          "seconds": 17,
+          "percent": 1.21
         },
         {
           "name": "javax.inject",
@@ -4342,7 +4577,7 @@
           "hours": 0,
           "minutes": 13,
           "seconds": 11,
-          "percent": 2.22
+          "percent": 1.2
         },
         {
           "name": "android.content",
@@ -4353,7 +4588,7 @@
           "hours": 0,
           "minutes": 13,
           "seconds": 5,
-          "percent": 2.21
+          "percent": 1.19
         },
         {
           "name": "com.satvik",
@@ -4364,7 +4599,7 @@
           "hours": 0,
           "minutes": 11,
           "seconds": 56,
-          "percent": 2.01
+          "percent": 1.09
         },
         {
           "name": "android.util",
@@ -4375,7 +4610,40 @@
           "hours": 0,
           "minutes": 10,
           "seconds": 52,
-          "percent": 1.83
+          "percent": 0.99
+        },
+        {
+          "name": "re",
+          "total_seconds": 583.992,
+          "digital": "0:09:43",
+          "decimal": "0.15",
+          "text": "9 mins",
+          "hours": 0,
+          "minutes": 9,
+          "seconds": 43,
+          "percent": 0.89
+        },
+        {
+          "name": "LanguageProvider",
+          "total_seconds": 549.336,
+          "digital": "0:09:09",
+          "decimal": "0.15",
+          "text": "9 mins",
+          "hours": 0,
+          "minutes": 9,
+          "seconds": 9,
+          "percent": 0.83
+        },
+        {
+          "name": "ui",
+          "total_seconds": 546.997,
+          "digital": "0:09:06",
+          "decimal": "0.15",
+          "text": "9 mins",
+          "hours": 0,
+          "minutes": 9,
+          "seconds": 6,
+          "percent": 0.83
         },
         {
           "name": "kotlinx.serialization",
@@ -4386,7 +4654,106 @@
           "hours": 0,
           "minutes": 9,
           "seconds": 6,
-          "percent": 1.53
+          "percent": 0.83
+        },
+        {
+          "name": "collections",
+          "total_seconds": 531.93,
+          "digital": "0:08:51",
+          "decimal": "0.13",
+          "text": "8 mins",
+          "hours": 0,
+          "minutes": 8,
+          "seconds": 51,
+          "percent": 0.81
+        },
+        {
+          "name": "react-native",
+          "total_seconds": 530.003,
+          "digital": "0:08:50",
+          "decimal": "0.13",
+          "text": "8 mins",
+          "hours": 0,
+          "minutes": 8,
+          "seconds": 50,
+          "percent": 0.8
+        },
+        {
+          "name": "shutil",
+          "total_seconds": 525.932,
+          "digital": "0:08:45",
+          "decimal": "0.13",
+          "text": "8 mins",
+          "hours": 0,
+          "minutes": 8,
+          "seconds": 45,
+          "percent": 0.8
+        },
+        {
+          "name": "build_models",
+          "total_seconds": 525.932,
+          "digital": "0:08:45",
+          "decimal": "0.13",
+          "text": "8 mins",
+          "hours": 0,
+          "minutes": 8,
+          "seconds": 45,
+          "percent": 0.8
+        },
+        {
+          "name": "subprocess",
+          "total_seconds": 525.932,
+          "digital": "0:08:45",
+          "decimal": "0.13",
+          "text": "8 mins",
+          "hours": 0,
+          "minutes": 8,
+          "seconds": 45,
+          "percent": 0.8
+        },
+        {
+          "name": "query",
+          "total_seconds": 521.393,
+          "digital": "0:08:41",
+          "decimal": "0.13",
+          "text": "8 mins",
+          "hours": 0,
+          "minutes": 8,
+          "seconds": 41,
+          "percent": 0.79
+        },
+        {
+          "name": "expo-router",
+          "total_seconds": 520.882,
+          "digital": "0:08:40",
+          "decimal": "0.13",
+          "text": "8 mins",
+          "hours": 0,
+          "minutes": 8,
+          "seconds": 40,
+          "percent": 0.79
+        },
+        {
+          "name": "api",
+          "total_seconds": 480.503,
+          "digital": "0:08:00",
+          "decimal": "0.13",
+          "text": "8 mins",
+          "hours": 0,
+          "minutes": 8,
+          "seconds": 0,
+          "percent": 0.73
+        },
+        {
+          "name": "frames",
+          "total_seconds": 441.958,
+          "digital": "0:07:21",
+          "decimal": "0.12",
+          "text": "7 mins",
+          "hours": 0,
+          "minutes": 7,
+          "seconds": 21,
+          "percent": 0.67
         },
         {
           "name": "io.github",
@@ -4397,18 +4764,150 @@
           "hours": 0,
           "minutes": 7,
           "seconds": 0,
-          "percent": 1.18
+          "percent": 0.64
         },
         {
-          "name": "pathlib",
-          "total_seconds": 334.804,
-          "digital": "0:05:34",
+          "name": "theme",
+          "total_seconds": 389.329,
+          "digital": "0:06:29",
+          "decimal": "0.10",
+          "text": "6 mins",
+          "hours": 0,
+          "minutes": 6,
+          "seconds": 29,
+          "percent": 0.59
+        },
+        {
+          "name": "node:path",
+          "total_seconds": 388.227,
+          "digital": "0:06:28",
+          "decimal": "0.10",
+          "text": "6 mins",
+          "hours": 0,
+          "minutes": 6,
+          "seconds": 28,
+          "percent": 0.59
+        },
+        {
+          "name": "node:fs",
+          "total_seconds": 388.227,
+          "digital": "0:06:28",
+          "decimal": "0.10",
+          "text": "6 mins",
+          "hours": 0,
+          "minutes": 6,
+          "seconds": 28,
+          "percent": 0.59
+        },
+        {
+          "name": "session",
+          "total_seconds": 379.312,
+          "digital": "0:06:19",
+          "decimal": "0.10",
+          "text": "6 mins",
+          "hours": 0,
+          "minutes": 6,
+          "seconds": 19,
+          "percent": 0.58
+        },
+        {
+          "name": "react-query",
+          "total_seconds": 359.379,
+          "digital": "0:05:59",
           "decimal": "0.08",
           "text": "5 mins",
           "hours": 0,
           "minutes": 5,
-          "seconds": 34,
-          "percent": 0.94
+          "seconds": 59,
+          "percent": 0.55
+        },
+        {
+          "name": "node:child_process",
+          "total_seconds": 297.227,
+          "digital": "0:04:57",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 57,
+          "percent": 0.45
+        },
+        {
+          "name": "$1",
+          "total_seconds": 280.542,
+          "digital": "0:04:40",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 40,
+          "percent": 0.43
+        },
+        {
+          "name": "expo-status-bar",
+          "total_seconds": 256.688,
+          "digital": "0:04:16",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 16,
+          "percent": 0.39
+        },
+        {
+          "name": "expo-splash-screen",
+          "total_seconds": 256.688,
+          "digital": "0:04:16",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 16,
+          "percent": 0.39
+        },
+        {
+          "name": "UpdateRequired",
+          "total_seconds": 256.688,
+          "digital": "0:04:16",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 16,
+          "percent": 0.39
+        },
+        {
+          "name": "sentry",
+          "total_seconds": 256.688,
+          "digital": "0:04:16",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 16,
+          "percent": 0.39
+        },
+        {
+          "name": "AnimatedSplash",
+          "total_seconds": 256.688,
+          "digital": "0:04:16",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 16,
+          "percent": 0.39
+        },
+        {
+          "name": "state",
+          "total_seconds": 250.877,
+          "digital": "0:04:10",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 10,
+          "percent": 0.38
         },
         {
           "name": "matplotlib",
@@ -4419,18 +4918,40 @@
           "hours": 0,
           "minutes": 4,
           "seconds": 3,
-          "percent": 0.68
+          "percent": 0.37
         },
         {
-          "name": "react",
-          "total_seconds": 218.802,
-          "digital": "0:03:38",
+          "name": "supabase",
+          "total_seconds": 243.654,
+          "digital": "0:04:03",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 3,
+          "percent": 0.37
+        },
+        {
+          "name": "AppLock",
+          "total_seconds": 235.877,
+          "digital": "0:03:55",
           "decimal": "0.05",
           "text": "3 mins",
           "hours": 0,
           "minutes": 3,
-          "seconds": 38,
-          "percent": 0.61
+          "seconds": 55,
+          "percent": 0.36
+        },
+        {
+          "name": "concurrent",
+          "total_seconds": 200.859,
+          "digital": "0:03:20",
+          "decimal": "0.05",
+          "text": "3 mins",
+          "hours": 0,
+          "minutes": 3,
+          "seconds": 20,
+          "percent": 0.3
         },
         {
           "name": "slim",
@@ -4441,7 +4962,7 @@
           "hours": 0,
           "minutes": 2,
           "seconds": 58,
-          "percent": 0.5
+          "percent": 0.27
         },
         {
           "name": "engine",
@@ -4452,7 +4973,7 @@
           "hours": 0,
           "minutes": 2,
           "seconds": 58,
-          "percent": 0.5
+          "percent": 0.27
         },
         {
           "name": "pixi",
@@ -4463,7 +4984,40 @@
           "hours": 0,
           "minutes": 2,
           "seconds": 53,
-          "percent": 0.49
+          "percent": 0.26
+        },
+        {
+          "name": "format",
+          "total_seconds": 134.19,
+          "digital": "0:02:14",
+          "decimal": "0.03",
+          "text": "2 mins",
+          "hours": 0,
+          "minutes": 2,
+          "seconds": 14,
+          "percent": 0.2
+        },
+        {
+          "name": "validation",
+          "total_seconds": 133.093,
+          "digital": "0:02:13",
+          "decimal": "0.03",
+          "text": "2 mins",
+          "hours": 0,
+          "minutes": 2,
+          "seconds": 13,
+          "percent": 0.2
+        },
+        {
+          "name": "status",
+          "total_seconds": 131.31,
+          "digital": "0:02:11",
+          "decimal": "0.03",
+          "text": "2 mins",
+          "hours": 0,
+          "minutes": 2,
+          "seconds": 11,
+          "percent": 0.2
         },
         {
           "name": "test",
@@ -4474,7 +5028,7 @@
           "hours": 0,
           "minutes": 1,
           "seconds": 59,
-          "percent": 0.34
+          "percent": 0.18
         },
         {
           "name": "android.net",
@@ -4485,40 +5039,7 @@
           "hours": 0,
           "minutes": 1,
           "seconds": 57,
-          "percent": 0.33
-        },
-        {
-          "name": "hashlib",
-          "total_seconds": 117.09,
-          "digital": "0:01:57",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 57,
-          "percent": 0.33
-        },
-        {
-          "name": "json",
-          "total_seconds": 117.09,
-          "digital": "0:01:57",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 57,
-          "percent": 0.33
-        },
-        {
-          "name": "PIL",
-          "total_seconds": 117.09,
-          "digital": "0:01:57",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 57,
-          "percent": 0.33
+          "percent": 0.18
         },
         {
           "name": "okhttp3.OkHttpClient",
@@ -4529,29 +5050,447 @@
           "hours": 0,
           "minutes": 1,
           "seconds": 45,
-          "percent": 0.3
+          "percent": 0.16
         },
         {
-          "name": "androidx.annotation",
-          "total_seconds": 99.321,
-          "digital": "0:01:39",
+          "name": "node_modules/node-fetch",
+          "total_seconds": 104.274,
+          "digital": "0:01:44",
           "decimal": "0.02",
           "text": "1 min",
           "hours": 0,
           "minutes": 1,
-          "seconds": 39,
-          "percent": 0.28
+          "seconds": 44,
+          "percent": 0.16
         },
         {
-          "name": "com.google",
-          "total_seconds": 99.321,
-          "digital": "0:01:39",
+          "name": "node_modules/log-symbols",
+          "total_seconds": 104.274,
+          "digital": "0:01:44",
           "decimal": "0.02",
           "text": "1 min",
           "hours": 0,
           "minutes": 1,
-          "seconds": 39,
-          "percent": 0.28
+          "seconds": 44,
+          "percent": 0.16
+        },
+        {
+          "name": "node_modules/@radix-ui/react-collection",
+          "total_seconds": 104.274,
+          "digital": "0:01:44",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 44,
+          "percent": 0.16
+        },
+        {
+          "name": "node_modules/@expo/modules-macros-linux-x64",
+          "total_seconds": 104.274,
+          "digital": "0:01:44",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 44,
+          "percent": 0.16
+        },
+        {
+          "name": "node_modules/warn-once",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/asap",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/server-only",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@babel/helper-member-expression-to-functions",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/ansi-styles",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@radix-ui/react-direction",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/color-name",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@jridgewell/resolve-uri",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/mime",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/jest-get-type",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/compressible",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@react-native/dev-middleware",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/is-plain-obj",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@sentry/bundler-plugins/node_modules/@sentry/cli-linux-arm64",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@jridgewell/trace-mapping",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@radix-ui/react-id",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@babel/helper-plugin-utils",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/react-refresh",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@expo/schema-utils",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/statuses",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/tinyglobby/node_modules/picomatch",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@babel/plugin-transform-react-display-name",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@sentry/cli-linux-arm",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/log-symbols/node_modules/color-name",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/send/node_modules/statuses",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/base64-js",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/emoji-regex",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/metro-symbolicate",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@babel/helper-module-imports",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/fetch-nodeshim",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/ora/node_modules/supports-color",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@babel/plugin-transform-optional-catch-binding",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/expo-modules-core",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/@babel/helper-compilation-targets/node_modules/semver",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/pngjs",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
+        },
+        {
+          "name": "node_modules/fb-dotslash",
+          "total_seconds": 101.89,
+          "digital": "0:01:41",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 41,
+          "percent": 0.15
         },
         {
           "name": "androidx.media3",
@@ -4562,29 +5501,62 @@
           "hours": 0,
           "minutes": 1,
           "seconds": 39,
-          "percent": 0.28
+          "percent": 0.15
         },
         {
-          "name": "datetime",
-          "total_seconds": 90.829,
-          "digital": "0:01:30",
+          "name": "com.google",
+          "total_seconds": 99.321,
+          "digital": "0:01:39",
           "decimal": "0.02",
           "text": "1 min",
           "hours": 0,
           "minutes": 1,
-          "seconds": 30,
-          "percent": 0.25
+          "seconds": 39,
+          "percent": 0.15
         },
         {
-          "name": "html",
-          "total_seconds": 90.829,
-          "digital": "0:01:30",
+          "name": "androidx.annotation",
+          "total_seconds": 99.321,
+          "digital": "0:01:39",
           "decimal": "0.02",
           "text": "1 min",
           "hours": 0,
           "minutes": 1,
-          "seconds": 30,
-          "percent": 0.25
+          "seconds": 39,
+          "percent": 0.15
+        },
+        {
+          "name": "node:url",
+          "total_seconds": 91.0,
+          "digital": "0:01:31",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 31,
+          "percent": 0.14
+        },
+        {
+          "name": "node:crypto",
+          "total_seconds": 91.0,
+          "digital": "0:01:31",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 31,
+          "percent": 0.14
+        },
+        {
+          "name": "..",
+          "total_seconds": 91.0,
+          "digital": "0:01:31",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 31,
+          "percent": 0.14
         },
         {
           "name": "javax.crypto",
@@ -4595,7 +5567,7 @@
           "hours": 0,
           "minutes": 1,
           "seconds": 28,
-          "percent": 0.25
+          "percent": 0.13
         },
         {
           "name": "android.opengl",
@@ -4606,7 +5578,7 @@
           "hours": 0,
           "minutes": 1,
           "seconds": 21,
-          "percent": 0.23
+          "percent": 0.12
         },
         {
           "name": "android.view",
@@ -4617,7 +5589,7 @@
           "hours": 0,
           "minutes": 1,
           "seconds": 21,
-          "percent": 0.23
+          "percent": 0.12
         },
         {
           "name": "android.graphics",
@@ -4628,18 +5600,117 @@
           "hours": 0,
           "minutes": 1,
           "seconds": 21,
-          "percent": 0.23
+          "percent": 0.12
         },
         {
-          "name": "re",
-          "total_seconds": 51.914,
-          "digital": "0:00:51",
+          "name": "config",
+          "total_seconds": 80.828,
+          "digital": "0:01:20",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 20,
+          "percent": 0.12
+        },
+        {
+          "name": "expo-file-system",
+          "total_seconds": 78.989,
+          "digital": "0:01:18",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 18,
+          "percent": 0.12
+        },
+        {
+          "name": "upload-queue",
+          "total_seconds": 65.186,
+          "digital": "0:01:05",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 5,
+          "percent": 0.1
+        },
+        {
+          "name": "expo-image-manipulator",
+          "total_seconds": 60.902,
+          "digital": "0:01:00",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 0,
+          "percent": 0.09
+        },
+        {
+          "name": "expo-document-picker",
+          "total_seconds": 60.902,
+          "digital": "0:01:00",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 0,
+          "percent": 0.09
+        },
+        {
+          "name": "expo-sharing",
+          "total_seconds": 60.902,
+          "digital": "0:01:00",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 0,
+          "percent": 0.09
+        },
+        {
+          "name": "expo-image-picker",
+          "total_seconds": 60.902,
+          "digital": "0:01:00",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 0,
+          "percent": 0.09
+        },
+        {
+          "name": "RegisterSteps",
+          "total_seconds": 57.514,
+          "digital": "0:00:57",
           "decimal": "0.00",
-          "text": "51 secs",
+          "text": "57 secs",
           "hours": 0,
           "minutes": 0,
-          "seconds": 51,
-          "percent": 0.15
+          "seconds": 57,
+          "percent": 0.09
+        },
+        {
+          "name": "Documents",
+          "total_seconds": 57.357,
+          "digital": "0:00:57",
+          "decimal": "0.00",
+          "text": "57 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 57,
+          "percent": 0.09
+        },
+        {
+          "name": "push",
+          "total_seconds": 52.29,
+          "digital": "0:00:52",
+          "decimal": "0.00",
+          "text": "52 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 52,
+          "percent": 0.08
         },
         {
           "name": "android.widget",
@@ -4650,7 +5721,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 51,
-          "percent": 0.15
+          "percent": 0.08
         },
         {
           "name": "org.junit",
@@ -4661,7 +5732,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 50,
-          "percent": 0.14
+          "percent": 0.08
         },
         {
           "name": "io.sentry",
@@ -4672,7 +5743,18 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 49,
-          "percent": 0.14
+          "percent": 0.07
+        },
+        {
+          "name": "netinfo",
+          "total_seconds": 47.293,
+          "digital": "0:00:47",
+          "decimal": "0.00",
+          "text": "47 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 47,
+          "percent": 0.07
         },
         {
           "name": "okhttp3.Request",
@@ -4683,7 +5765,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 45,
-          "percent": 0.13
+          "percent": 0.07
         },
         {
           "name": "androidx.work",
@@ -4694,29 +5776,29 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 45,
-          "percent": 0.13
+          "percent": 0.07
         },
         {
-          "name": "lenis",
-          "total_seconds": 40.698,
-          "digital": "0:00:40",
+          "name": "HeaderControls",
+          "total_seconds": 41.221,
+          "digital": "0:00:41",
           "decimal": "0.00",
-          "text": "40 secs",
+          "text": "41 secs",
           "hours": 0,
           "minutes": 0,
-          "seconds": 40,
-          "percent": 0.11
+          "seconds": 41,
+          "percent": 0.06
         },
         {
-          "name": "npm",
-          "total_seconds": 40.698,
-          "digital": "0:00:40",
+          "name": "files",
+          "total_seconds": 41.071,
+          "digital": "0:00:41",
           "decimal": "0.00",
-          "text": "40 secs",
+          "text": "41 secs",
           "hours": 0,
           "minutes": 0,
-          "seconds": 40,
-          "percent": 0.11
+          "seconds": 41,
+          "percent": 0.06
         },
         {
           "name": "@tsparticles/slim",
@@ -4727,40 +5809,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 40,
-          "percent": 0.11
-        },
-        {
-          "name": "@types/react",
-          "total_seconds": 40.698,
-          "digital": "0:00:40",
-          "decimal": "0.00",
-          "text": "40 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 40,
-          "percent": 0.11
-        },
-        {
-          "name": "astro",
-          "total_seconds": 40.698,
-          "digital": "0:00:40",
-          "decimal": "0.00",
-          "text": "40 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 40,
-          "percent": 0.11
-        },
-        {
-          "name": "@astrojs/sitemap",
-          "total_seconds": 40.698,
-          "digital": "0:00:40",
-          "decimal": "0.00",
-          "text": "40 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 40,
-          "percent": 0.11
+          "percent": 0.06
         },
         {
           "name": "react-dom",
@@ -4771,18 +5820,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 40,
-          "percent": 0.11
-        },
-        {
-          "name": "@types/react-dom",
-          "total_seconds": 40.698,
-          "digital": "0:00:40",
-          "decimal": "0.00",
-          "text": "40 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 40,
-          "percent": 0.11
+          "percent": 0.06
         },
         {
           "name": "@fontsource/chakra-petch",
@@ -4793,40 +5831,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 40,
-          "percent": 0.11
-        },
-        {
-          "name": "@tsparticles/react",
-          "total_seconds": 40.698,
-          "digital": "0:00:40",
-          "decimal": "0.00",
-          "text": "40 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 40,
-          "percent": 0.11
-        },
-        {
-          "name": "wrangler",
-          "total_seconds": 40.698,
-          "digital": "0:00:40",
-          "decimal": "0.00",
-          "text": "40 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 40,
-          "percent": 0.11
-        },
-        {
-          "name": "@astrojs/react",
-          "total_seconds": 40.698,
-          "digital": "0:00:40",
-          "decimal": "0.00",
-          "text": "40 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 40,
-          "percent": 0.11
+          "percent": 0.06
         },
         {
           "name": "@fontsource/russo-one",
@@ -4837,7 +5842,51 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 40,
-          "percent": 0.11
+          "percent": 0.06
+        },
+        {
+          "name": "@types/react",
+          "total_seconds": 40.698,
+          "digital": "0:00:40",
+          "decimal": "0.00",
+          "text": "40 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 40,
+          "percent": 0.06
+        },
+        {
+          "name": "@types/react-dom",
+          "total_seconds": 40.698,
+          "digital": "0:00:40",
+          "decimal": "0.00",
+          "text": "40 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 40,
+          "percent": 0.06
+        },
+        {
+          "name": "npm",
+          "total_seconds": 40.698,
+          "digital": "0:00:40",
+          "decimal": "0.00",
+          "text": "40 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 40,
+          "percent": 0.06
+        },
+        {
+          "name": "@tsparticles/react",
+          "total_seconds": 40.698,
+          "digital": "0:00:40",
+          "decimal": "0.00",
+          "text": "40 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 40,
+          "percent": 0.06
         },
         {
           "name": "motion",
@@ -4848,7 +5897,84 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 40,
-          "percent": 0.11
+          "percent": 0.06
+        },
+        {
+          "name": "astro",
+          "total_seconds": 40.698,
+          "digital": "0:00:40",
+          "decimal": "0.00",
+          "text": "40 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 40,
+          "percent": 0.06
+        },
+        {
+          "name": "lenis",
+          "total_seconds": 40.698,
+          "digital": "0:00:40",
+          "decimal": "0.00",
+          "text": "40 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 40,
+          "percent": 0.06
+        },
+        {
+          "name": "wrangler",
+          "total_seconds": 40.698,
+          "digital": "0:00:40",
+          "decimal": "0.00",
+          "text": "40 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 40,
+          "percent": 0.06
+        },
+        {
+          "name": "@astrojs/sitemap",
+          "total_seconds": 40.698,
+          "digital": "0:00:40",
+          "decimal": "0.00",
+          "text": "40 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 40,
+          "percent": 0.06
+        },
+        {
+          "name": "@astrojs/react",
+          "total_seconds": 40.698,
+          "digital": "0:00:40",
+          "decimal": "0.00",
+          "text": "40 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 40,
+          "percent": 0.06
+        },
+        {
+          "name": "expo-constants",
+          "total_seconds": 39.608,
+          "digital": "0:00:39",
+          "decimal": "0.00",
+          "text": "39 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 39,
+          "percent": 0.06
+        },
+        {
+          "name": "supabase-js",
+          "total_seconds": 39.569,
+          "digital": "0:00:39",
+          "decimal": "0.00",
+          "text": "39 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 39,
+          "percent": 0.06
         },
         {
           "name": "dagger.assisted",
@@ -4859,7 +5985,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 38,
-          "percent": 0.11
+          "percent": 0.06
         },
         {
           "name": "coil3.compose",
@@ -4870,51 +5996,84 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 31,
-          "percent": 0.09
+          "percent": 0.05
         },
         {
-          "name": "subprocess",
-          "total_seconds": 26.261,
+          "name": "auth",
+          "total_seconds": 31.133,
+          "digital": "0:00:31",
+          "decimal": "0.00",
+          "text": "31 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 31,
+          "percent": 0.05
+        },
+        {
+          "name": "widen",
+          "total_seconds": 29.981,
+          "digital": "0:00:29",
+          "decimal": "0.00",
+          "text": "29 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 29,
+          "percent": 0.05
+        },
+        {
+          "name": "Ionicons",
+          "total_seconds": 28.522,
+          "digital": "0:00:28",
+          "decimal": "0.00",
+          "text": "28 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 28,
+          "percent": 0.04
+        },
+        {
+          "name": "HouseholdForm",
+          "total_seconds": 26.382,
           "digital": "0:00:26",
           "decimal": "0.00",
           "text": "26 secs",
           "hours": 0,
           "minutes": 0,
           "seconds": 26,
-          "percent": 0.07
+          "percent": 0.04
         },
         {
-          "name": "build_models",
-          "total_seconds": 26.261,
-          "digital": "0:00:26",
+          "name": "ServiceStatus",
+          "total_seconds": 24.791,
+          "digital": "0:00:24",
           "decimal": "0.00",
-          "text": "26 secs",
+          "text": "24 secs",
           "hours": 0,
           "minutes": 0,
-          "seconds": 26,
-          "percent": 0.07
+          "seconds": 24,
+          "percent": 0.04
         },
         {
-          "name": "shutil",
-          "total_seconds": 26.261,
-          "digital": "0:00:26",
+          "name": "strings",
+          "total_seconds": 24.752,
+          "digital": "0:00:24",
           "decimal": "0.00",
-          "text": "26 secs",
+          "text": "24 secs",
           "hours": 0,
           "minutes": 0,
-          "seconds": 26,
-          "percent": 0.07
+          "seconds": 24,
+          "percent": 0.04
         },
         {
-          "name": "collections",
-          "total_seconds": 26.261,
-          "digital": "0:00:26",
+          "name": "async-storage",
+          "total_seconds": 23.629,
+          "digital": "0:00:23",
           "decimal": "0.00",
-          "text": "26 secs",
+          "text": "23 secs",
           "hours": 0,
           "minutes": 0,
-          "seconds": 26,
-          "percent": 0.07
+          "seconds": 23,
+          "percent": 0.04
         },
         {
           "name": "com.squareup",
@@ -4925,7 +6084,29 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 22,
-          "percent": 0.06
+          "percent": 0.03
+        },
+        {
+          "name": "secure-screen",
+          "total_seconds": 20.344,
+          "digital": "0:00:20",
+          "decimal": "0.00",
+          "text": "20 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 20,
+          "percent": 0.03
+        },
+        {
+          "name": "StaffAction",
+          "total_seconds": 20.344,
+          "digital": "0:00:20",
+          "decimal": "0.00",
+          "text": "20 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 20,
+          "percent": 0.03
         },
         {
           "name": "android.provider",
@@ -4936,7 +6117,29 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 17,
-          "percent": 0.05
+          "percent": 0.03
+        },
+        {
+          "name": "access-strings",
+          "total_seconds": 14.129,
+          "digital": "0:00:14",
+          "decimal": "0.00",
+          "text": "14 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 14,
+          "percent": 0.02
+        },
+        {
+          "name": "app-strings",
+          "total_seconds": 14.129,
+          "digital": "0:00:14",
+          "decimal": "0.00",
+          "text": "14 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 14,
+          "percent": 0.02
         },
         {
           "name": "io",
@@ -4947,7 +6150,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 11,
-          "percent": 0.03
+          "percent": 0.02
         },
         {
           "name": "glob",
@@ -4958,7 +6161,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 11,
-          "percent": 0.03
+          "percent": 0.02
         },
         {
           "name": "android.media",
@@ -4969,18 +6172,18 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 10,
-          "percent": 0.03
+          "percent": 0.02
         },
         {
-          "name": "okhttp3.Interceptor",
-          "total_seconds": 8.856,
-          "digital": "0:00:08",
+          "name": "StartFamily",
+          "total_seconds": 9.516,
+          "digital": "0:00:09",
           "decimal": "0.00",
-          "text": "8 secs",
+          "text": "9 secs",
           "hours": 0,
           "minutes": 0,
-          "seconds": 8,
-          "percent": 0.02
+          "seconds": 9,
+          "percent": 0.01
         },
         {
           "name": "okhttp3.Response",
@@ -4991,29 +6194,29 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 8,
-          "percent": 0.02
+          "percent": 0.01
         },
         {
-          "name": "coil3.disk",
-          "total_seconds": 7.116,
+          "name": "okhttp3.Interceptor",
+          "total_seconds": 8.856,
+          "digital": "0:00:08",
+          "decimal": "0.00",
+          "text": "8 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 8,
+          "percent": 0.01
+        },
+        {
+          "name": "expo-screen-capture",
+          "total_seconds": 7.194,
           "digital": "0:00:07",
           "decimal": "0.00",
           "text": "7 secs",
           "hours": 0,
           "minutes": 0,
           "seconds": 7,
-          "percent": 0.02
-        },
-        {
-          "name": "coil3.SingletonImageLoader",
-          "total_seconds": 7.116,
-          "digital": "0:00:07",
-          "decimal": "0.00",
-          "text": "7 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 7,
-          "percent": 0.02
+          "percent": 0.01
         },
         {
           "name": "coil3.ImageLoader",
@@ -5024,10 +6227,10 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 7,
-          "percent": 0.02
+          "percent": 0.01
         },
         {
-          "name": "coil3.request",
+          "name": "coil3.SingletonImageLoader",
           "total_seconds": 7.116,
           "digital": "0:00:07",
           "decimal": "0.00",
@@ -5035,10 +6238,10 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 7,
-          "percent": 0.02
+          "percent": 0.01
         },
         {
-          "name": "coil3.memory",
+          "name": "coil3.disk",
           "total_seconds": 7.116,
           "digital": "0:00:07",
           "decimal": "0.00",
@@ -5046,7 +6249,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 7,
-          "percent": 0.02
+          "percent": 0.01
         },
         {
           "name": "coil3.PlatformContext",
@@ -5057,7 +6260,73 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 7,
-          "percent": 0.02
+          "percent": 0.01
+        },
+        {
+          "name": "coil3.request",
+          "total_seconds": 7.116,
+          "digital": "0:00:07",
+          "decimal": "0.00",
+          "text": "7 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 7,
+          "percent": 0.01
+        },
+        {
+          "name": "coil3.memory",
+          "total_seconds": 7.116,
+          "digital": "0:00:07",
+          "decimal": "0.00",
+          "text": "7 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 7,
+          "percent": 0.01
+        },
+        {
+          "name": "CaseView",
+          "total_seconds": 6.952,
+          "digital": "0:00:06",
+          "decimal": "0.00",
+          "text": "6 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 6,
+          "percent": 0.01
+        },
+        {
+          "name": "app-lock",
+          "total_seconds": 6.939,
+          "digital": "0:00:06",
+          "decimal": "0.00",
+          "text": "6 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 6,
+          "percent": 0.01
+        },
+        {
+          "name": "expo-linking",
+          "total_seconds": 6.903,
+          "digital": "0:00:06",
+          "decimal": "0.00",
+          "text": "6 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 6,
+          "percent": 0.01
+        },
+        {
+          "name": "expo-clipboard",
+          "total_seconds": 6.331,
+          "digital": "0:00:06",
+          "decimal": "0.00",
+          "text": "6 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 6,
+          "percent": 0.01
         },
         {
           "name": "org.json",
@@ -5104,48 +6373,422 @@
           "percent": 0.01
         },
         {
-          "name": "vitest",
-          "total_seconds": 2.161,
-          "digital": "0:00:02",
+          "name": "health",
+          "total_seconds": 4.316,
+          "digital": "0:00:04",
           "decimal": "0.00",
-          "text": "2 secs",
+          "text": "4 secs",
           "hours": 0,
           "minutes": 0,
-          "seconds": 2,
+          "seconds": 4,
           "percent": 0.01
         },
         {
-          "name": "physics",
-          "total_seconds": 2.161,
+          "name": "node_modules/@babel/helper-remap-async-to-generator",
+          "total_seconds": 2.384,
           "digital": "0:00:02",
           "decimal": "0.00",
           "text": "2 secs",
           "hours": 0,
           "minutes": 0,
           "seconds": 2,
-          "percent": 0.01
+          "percent": 0.0
         },
         {
-          "name": "config",
-          "total_seconds": 2.161,
+          "name": "node_modules/@react-native/community-cli-plugin",
+          "total_seconds": 2.384,
           "digital": "0:00:02",
           "decimal": "0.00",
           "text": "2 secs",
           "hours": 0,
           "minutes": 0,
           "seconds": 2,
-          "percent": 0.01
+          "percent": 0.0
         },
         {
-          "name": "map",
-          "total_seconds": 2.161,
+          "name": "node_modules/@expo/devcert/node_modules/debug",
+          "total_seconds": 2.384,
           "digital": "0:00:02",
           "decimal": "0.00",
           "text": "2 secs",
           "hours": 0,
           "minutes": 0,
           "seconds": 2,
-          "percent": 0.01
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/@babel/plugin-syntax-typescript",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/jest-validate",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/p-limit",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/@babel/plugin-proposal-export-default-from",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/@react-native/normalize-colors",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/@react-native-async-storage/async-storage",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/@babel/plugin-transform-react-jsx-development",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/jest-util",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/nullthrows",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/babel-plugin-transform-flow-enums",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/unpipe",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/signal-exit",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/http-errors/node_modules/statuses",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/@babel/plugin-proposal-decorators",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/@babel/plugin-transform-optional-chaining",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/sf-symbols-typescript",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/lodash.debounce",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/core-js-compat",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/metro-file-map",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/expo-screen-capture",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/@supabase/functions-js",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/source-map-js",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/@expo/metro",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/lightningcss-win32-x64-msvc",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/standard-navigation",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/@react-native/babel-preset/node_modules/flow-estree",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/path-parse",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/@noxcturnal/noxcturnal-linux-x64-gnu",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/@babel/plugin-transform-class-static-block",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/undici-types",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/require-directory",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/@babel/types",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "node_modules/supports-preserve-symlinks-flag",
+          "total_seconds": 2.384,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "react-native-safe-area-context",
+          "total_seconds": 2.317,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
         },
         {
           "name": "validate",
@@ -5156,7 +6799,73 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 2,
-          "percent": 0.01
+          "percent": 0.0
+        },
+        {
+          "name": "map",
+          "total_seconds": 2.161,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "physics",
+          "total_seconds": 2.161,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "vitest",
+          "total_seconds": 2.161,
+          "digital": "0:00:02",
+          "decimal": "0.00",
+          "text": "2 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 2,
+          "percent": 0.0
+        },
+        {
+          "name": "SelectSheet",
+          "total_seconds": 1.327,
+          "digital": "0:00:01",
+          "decimal": "0.00",
+          "text": "1 sec",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 1,
+          "percent": 0.0
+        },
+        {
+          "name": "expo-local-authentication",
+          "total_seconds": 0.036,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "expo-secure-store",
+          "total_seconds": 0.036,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
         },
         {
           "name": "/site/collections.js",
@@ -5190,95 +6899,237 @@
           "minutes": 0,
           "seconds": 0,
           "percent": 0.0
+        },
+        {
+          "name": "@expo/vector-icons",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "@react-native-community/netinfo",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "typescript",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "expo-crypto",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "expo-font",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "@sentry/react-native",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "expo-updates",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "@supabase/supabase-js",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "@react-native-community/datetimepicker",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "expo",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "react-native-screens",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "@react-native-async-storage/async-storage",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "react-native-url-polyfill",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "@tanstack/react-query",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "@infinitered/react-native-mlkit-document-scanner",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        },
+        {
+          "name": "expo-notifications",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
         }
       ],
       "machines": [
         {
           "name": "Arpans-PC",
-          "total_seconds": 11589.124,
+          "total_seconds": 28570.854,
           "machine_name_id": "acb8852a-bd0f-451a-80e5-67611e2f791c",
-          "digital": "3:13:09",
-          "decimal": "3.22",
-          "text": "3 hrs 13 mins",
-          "hours": 3,
-          "minutes": 13,
-          "seconds": 9,
+          "digital": "7:56:10",
+          "decimal": "7.93",
+          "text": "7 hrs 56 mins",
+          "hours": 7,
+          "minutes": 56,
+          "seconds": 10,
           "percent": 100.0
         }
       ],
       "editors": [
         {
           "name": "Claude Code",
-          "total_seconds": 10462.547,
-          "ai_additions": 3177,
-          "ai_deletions": 390,
+          "total_seconds": 22476.212,
+          "ai_additions": 10981,
+          "ai_deletions": 435,
           "human_additions": 0,
           "human_deletions": 0,
           "ai_model_line_changes": {
-            "Opus": 3567
+            "Opus": 11416
           },
-          "ai_input_tokens": 688247,
-          "ai_cached_input_tokens": 115222968,
-          "ai_output_tokens": 312012,
-          "ai_prompt_length_sum": 91447,
-          "ai_prompt_events_total": 24,
+          "ai_input_tokens": 2166232,
+          "ai_cached_input_tokens": 245742841,
+          "ai_output_tokens": 889918,
+          "ai_prompt_length_sum": 246688,
+          "ai_prompt_events_total": 66,
           "ai_model_costs": {
-            "Opus": 32.037827
+            "Opus": 73.056808,
+            "DeepSeek": 13.128051
           },
           "ai_model_breakdown": [
             {
               "name": "Opus",
-              "lines": 3567,
-              "cost": 32.037827,
-              "input_tokens": 688247,
-              "output_tokens": 312012,
-              "cached_input_tokens": 115222968
-            }
-          ],
-          "ai_model_total_cost": 32.037827,
-          "ai_prompt_length_avg": 3810,
-          "ai_prompt_length_avg_per_session": 4418,
-          "ai_prompt_length_median_per_session": 4070,
-          "ai_prompt_events_avg_per_session": 6,
-          "ai_prompt_events_median_per_session": 6,
-          "ai_sessions": 4,
-          "digital": "2:54:22",
-          "decimal": "2.90",
-          "text": "2 hrs 54 mins",
-          "hours": 2,
-          "minutes": 54,
-          "seconds": 22,
-          "percent": 90.28
-        },
-        {
-          "name": "VS Code",
-          "total_seconds": 571.264,
-          "ai_additions": 23,
-          "ai_deletions": 0,
-          "human_additions": 0,
-          "human_deletions": 0,
-          "ai_model_line_changes": {
-            "Opus": 23
-          },
-          "ai_input_tokens": 18585,
-          "ai_cached_input_tokens": 5405253,
-          "ai_output_tokens": 19658,
-          "ai_prompt_length_sum": 819,
-          "ai_prompt_events_total": 2,
-          "ai_model_costs": {
-            "Opus": 1.548548
-          },
-          "ai_model_breakdown": [
-            {
-              "name": "Opus",
-              "lines": 23,
-              "cost": 1.548548,
-              "input_tokens": 18585,
-              "output_tokens": 19658,
-              "cached_input_tokens": 5405253
+              "lines": 11416,
+              "cost": 73.056808,
+              "input_tokens": 2051797,
+              "output_tokens": 824392,
+              "cached_input_tokens": 241808889
             },
             {
-              "name": "GPT",
+              "name": "DeepSeek",
+              "lines": 0,
+              "cost": 13.128051,
+              "input_tokens": 114435,
+              "output_tokens": 65526,
+              "cached_input_tokens": 3933952
+            },
+            {
+              "name": "Vscode",
               "lines": 0,
               "cost": 0.0,
               "input_tokens": 0,
@@ -5286,100 +7137,173 @@
               "cached_input_tokens": 0
             }
           ],
-          "ai_model_total_cost": 1.548548,
-          "ai_prompt_length_avg": 410,
-          "ai_prompt_length_avg_per_session": 410,
-          "ai_prompt_length_median_per_session": 410,
-          "ai_prompt_events_avg_per_session": 1,
+          "ai_model_total_cost": 86.184859,
+          "ai_prompt_length_avg": 3738,
+          "ai_prompt_length_avg_per_session": 3731,
+          "ai_prompt_length_median_per_session": 3538,
+          "ai_prompt_events_avg_per_session": 2,
           "ai_prompt_events_median_per_session": 1,
-          "ai_sessions": 3,
-          "digital": "0:09:31",
-          "decimal": "0.15",
-          "text": "9 mins",
-          "hours": 0,
-          "minutes": 9,
-          "seconds": 31,
-          "percent": 4.93
+          "ai_sessions": 30,
+          "digital": "6:14:36",
+          "decimal": "6.23",
+          "text": "6 hrs 14 mins",
+          "hours": 6,
+          "minutes": 14,
+          "seconds": 36,
+          "percent": 78.67
+        },
+        {
+          "name": "VS Code",
+          "total_seconds": 4134.841,
+          "ai_additions": 1662,
+          "ai_deletions": 0,
+          "human_additions": 3,
+          "human_deletions": 21,
+          "ai_model_line_changes": {
+            "Opus": 1618,
+            "GPT": 44
+          },
+          "ai_input_tokens": 1112048,
+          "ai_cached_input_tokens": 22953456,
+          "ai_output_tokens": 118675,
+          "ai_prompt_length_sum": 1098,
+          "ai_prompt_events_total": 3,
+          "ai_model_costs": {
+            "Opus": 7.535319,
+            "GPT": 3.466245,
+            "Codex-Vscode": 2.709225
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 1618,
+              "cost": 7.535319,
+              "input_tokens": 723343,
+              "output_tokens": 92593,
+              "cached_input_tokens": 13950448
+            },
+            {
+              "name": "GPT",
+              "lines": 44,
+              "cost": 3.466245,
+              "input_tokens": 342071,
+              "output_tokens": 24829,
+              "cached_input_tokens": 8152832
+            },
+            {
+              "name": "Codex-Vscode",
+              "lines": 0,
+              "cost": 2.709225,
+              "input_tokens": 46634,
+              "output_tokens": 1253,
+              "cached_input_tokens": 850176
+            }
+          ],
+          "ai_model_total_cost": 13.710789,
+          "ai_prompt_length_avg": 366,
+          "ai_prompt_length_avg_per_session": 414,
+          "ai_prompt_length_median_per_session": 414,
+          "ai_prompt_events_avg_per_session": 1,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 5,
+          "digital": "1:08:54",
+          "decimal": "1.13",
+          "text": "1 hr 8 mins",
+          "hours": 1,
+          "minutes": 8,
+          "seconds": 54,
+          "percent": 14.47
         },
         {
           "name": "Codex Vscode",
-          "total_seconds": 555.313,
-          "ai_additions": 69,
+          "total_seconds": 1959.801,
+          "ai_additions": 308,
           "ai_deletions": 0,
           "human_additions": 0,
           "human_deletions": 0,
           "ai_model_line_changes": {
-            "GPT": 69
+            "GPT": 308
           },
-          "ai_input_tokens": 348714,
-          "ai_cached_input_tokens": 8812544,
-          "ai_output_tokens": 24346,
-          "ai_prompt_length_sum": 0,
-          "ai_prompt_events_total": 0,
+          "ai_input_tokens": 685850,
+          "ai_cached_input_tokens": 23453184,
+          "ai_output_tokens": 63329,
+          "ai_prompt_length_sum": 1500,
+          "ai_prompt_events_total": 3,
           "ai_model_costs": {
-            "GPT": 1.822144
+            "GPT": 7.830228
           },
           "ai_model_breakdown": [
             {
               "name": "GPT",
-              "lines": 69,
-              "cost": 1.822144,
-              "input_tokens": 348714,
-              "output_tokens": 24346,
-              "cached_input_tokens": 8812544
+              "lines": 308,
+              "cost": 7.830228,
+              "input_tokens": 685850,
+              "output_tokens": 63329,
+              "cached_input_tokens": 23453184
             }
           ],
-          "ai_model_total_cost": 1.822144,
-          "ai_prompt_length_avg": 0,
-          "ai_prompt_length_avg_per_session": 0,
-          "ai_prompt_length_median_per_session": 0,
-          "ai_prompt_events_avg_per_session": 0,
-          "ai_prompt_events_median_per_session": 0,
-          "ai_sessions": 1,
-          "digital": "0:09:15",
-          "decimal": "0.15",
-          "text": "9 mins",
+          "ai_model_total_cost": 7.830228,
+          "ai_prompt_length_avg": 500,
+          "ai_prompt_length_avg_per_session": 377,
+          "ai_prompt_length_median_per_session": 377,
+          "ai_prompt_events_avg_per_session": 2,
+          "ai_prompt_events_median_per_session": 2,
+          "ai_sessions": 2,
+          "digital": "0:32:39",
+          "decimal": "0.53",
+          "text": "32 mins",
           "hours": 0,
-          "minutes": 9,
-          "seconds": 15,
-          "percent": 4.79
+          "minutes": 32,
+          "seconds": 39,
+          "percent": 6.86
         }
       ],
       "operating_systems": [
         {
           "name": "Windows",
-          "total_seconds": 11589.124,
-          "digital": "3:13:09",
-          "decimal": "3.22",
-          "text": "3 hrs 13 mins",
-          "hours": 3,
-          "minutes": 13,
-          "seconds": 9,
+          "total_seconds": 28570.854,
+          "digital": "7:56:10",
+          "decimal": "7.93",
+          "text": "7 hrs 56 mins",
+          "hours": 7,
+          "minutes": 56,
+          "seconds": 10,
           "percent": 100.0
         }
       ],
       "categories": [
         {
           "name": "AI Coding",
-          "total_seconds": 11416.209,
-          "digital": "3:10:16",
-          "decimal": "3.17",
-          "text": "3 hrs 10 mins",
-          "hours": 3,
-          "minutes": 10,
-          "seconds": 16,
-          "percent": 98.51
+          "total_seconds": 26396.638,
+          "digital": "7:19:56",
+          "decimal": "7.32",
+          "text": "7 hrs 19 mins",
+          "hours": 7,
+          "minutes": 19,
+          "seconds": 56,
+          "percent": 92.39
         },
         {
           "name": "Coding",
-          "total_seconds": 172.915,
-          "digital": "0:02:52",
-          "decimal": "0.03",
-          "text": "2 mins",
+          "total_seconds": 1244.802,
+          "digital": "0:20:44",
+          "decimal": "0.33",
+          "text": "20 mins",
           "hours": 0,
-          "minutes": 2,
-          "seconds": 52,
-          "percent": 1.49
+          "minutes": 20,
+          "seconds": 44,
+          "percent": 4.36
+        },
+        {
+          "name": "Writing Docs",
+          "total_seconds": 929.414,
+          "digital": "0:15:29",
+          "decimal": "0.25",
+          "text": "15 mins",
+          "hours": 0,
+          "minutes": 15,
+          "seconds": 29,
+          "percent": 3.25
         }
       ]
     }
