@@ -1,0 +1,77 @@
+name: Update profile
+
+# One workflow, one commit per run. Replaces the separate WakaTime,
+# Generate Profile Assets and profile-views workflows, which each committed
+# to main on their own schedule.
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'   # every 6 hours, off the top of the hour
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-profile.yml'
+      - 'scripts/**'
+      - 'data/featured-projects.json'
+      - 'requirements.txt'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch WakaTime stats
+        # On failure the script leaves wakatime_stats.json untouched, so the
+        # rest of the profile still updates from the last good data.
+        continue-on-error: true
+        env:
+          # WakaTime API keys are write-only since 2026-11-01; this needs an
+          # OAuth token. WAKATIME_API_KEY is read as a fallback secret name.
+          WAKATIME_OAUTH_TOKEN: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+        run: python scripts/fetch_wakatime.py
+
+      - name: Generate assets, badges and repo-view history
+        env:
+          # PAT: the traffic API and GraphQL contributions need more than GITHUB_TOKEN.
+          GH_TOKEN: ${{ secrets.GH_TRAFFIC_TOKEN }}
+          USERNAME: ARPANPATRA111
+        run: python scripts/generate_assets.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets data wakatime_stats.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "🤖 Update profile stats [$(date -u '+%Y-%m-%d %H:%M UTC')]"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin main && exit 0
+            echo "Push failed, retrying ($i/5)..."
+            sleep 5
+          done
+          exit 1

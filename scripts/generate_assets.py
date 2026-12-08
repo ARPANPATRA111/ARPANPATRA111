@@ -5,7 +5,10 @@ Generate profile assets including:
 - Featured project cards (multiple projects)
 - GitHub trophies with logarithmic progress
 - Modern animated contribution graph
+- Followers / stars header badges
+- Repo traffic history (data/repo-views.json)
 All generated locally without external API dependencies (except GitHub API).
+Run by .github/workflows/update-profile.yml.
 """
 
 import json
@@ -65,12 +68,16 @@ def get_user_stats() -> Dict:
         "contributions": {},
         "account_age_years": 0,
         "total_contributions": 0,
-        "languages": {}
+        "languages": {},
+        # Which API calls succeeded. Badges are only rewritten from data that
+        # was actually fetched, so a failed request never publishes a 0.
+        "fetched": {"user": False, "repos": False},
     }
-    
+
     # Get user info
     user_data = github_api_get(f"/users/{GITHUB_USERNAME}")
     if user_data:
+        stats["fetched"]["user"] = True
         stats["total_repos"] = user_data.get("public_repos", 0)
         stats["followers"] = user_data.get("followers", 0)
         stats["following"] = user_data.get("following", 0)
@@ -84,16 +91,18 @@ def get_user_stats() -> Dict:
             stats["account_age_years"] = int(age)
     
     # Get repos to count stars, forks
-    page = 1
+    # Bounded so an odd API response can never spin forever (100 pages = 10k repos).
     all_repos = []
-    while True:
+    for page in range(1, 101):
         repos_data = github_api_get(f"/users/{GITHUB_USERNAME}/repos?per_page=100&page={page}")
-        if not repos_data:
+        if not isinstance(repos_data, list):
+            # Error on this page: the total would be partial, so don't trust it.
+            stats["fetched"]["repos"] = False
             break
+        stats["fetched"]["repos"] = True
         all_repos.extend(repos_data)
         if len(repos_data) < 100:
             break
-        page += 1
     
     total_commits = 0
     language_counts: Dict[str, int] = {}
@@ -864,256 +873,6 @@ def build_level_classifier(contributions: Dict[str, int]):
     return classify
 
 
-def generate_contribution_graph_svg(contributions: Dict[str, int], theme: str = "dark") -> str:
-    """Generate a modern, highly animated contribution graph SVG."""
-    if theme == "dark":
-        bg_color = "#0d1117"
-        text_color = "#e6edf3"
-        secondary_text = "#8b949e"
-        border_color = "#30363d"
-        empty_color = "#161b22"
-        # Modern gradient levels
-        level_colors = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
-        glow_color = "#39d353"
-    else:
-        bg_color = "#ffffff"
-        text_color = "#1f2328"
-        secondary_text = "#656d76"
-        border_color = "#d0d7de"
-        empty_color = "#ebedf0"
-        level_colors = ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"]
-        glow_color = "#216e39"
-    
-    # Calculate dimensions
-    cell_size = 11
-    cell_gap = 3
-    weeks = 53
-    days = 7
-    
-    left_padding = 45
-    top_padding = 50
-    right_padding = 30
-    bottom_padding = 50
-    
-    width = left_padding + weeks * (cell_size + cell_gap) + right_padding
-    height = top_padding + days * (cell_size + cell_gap) + bottom_padding
-    
-    # Generate dates for last 52 weeks
-    today = datetime.now(timezone.utc).date()
-    days_since_sunday = today.weekday() + 1
-    if days_since_sunday == 7:
-        days_since_sunday = 0
-    end_date = today
-    start_date = end_date - timedelta(days=364)
-    
-    svg_parts = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}">
-  <defs>
-    <!-- Glow filter for active cells -->
-    <filter id="cellGlow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
-      <feMerge>
-        <feMergeNode in="coloredBlur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-    
-    <!-- Gradient for title -->
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:{level_colors[2]};stop-opacity:1" />
-      <stop offset="100%" style="stop-color:{level_colors[4]};stop-opacity:1" />
-    </linearGradient>
-    
-    <!-- Animated shimmer -->
-    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:transparent"/>
-      <stop offset="50%" style="stop-color:rgba(255,255,255,0.15)"/>
-      <stop offset="100%" style="stop-color:transparent"/>
-      <animate attributeName="x1" values="-100%;100%" dur="3s" repeatCount="indefinite"/>
-      <animate attributeName="x2" values="0%;200%" dur="3s" repeatCount="indefinite"/>
-    </linearGradient>
-    
-    <!-- Pulse animation for legend -->
-    <filter id="pulse">
-      <feGaussianBlur in="SourceGraphic" stdDeviation="1"/>
-    </filter>''']
-    
-    # Add level gradients
-    for i, color in enumerate(level_colors[1:], 1):
-        svg_parts.append(f'''
-    <radialGradient id="levelGrad{i}" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" style="stop-color:{color};stop-opacity:1"/>
-      <stop offset="100%" style="stop-color:{color};stop-opacity:0.7"/>
-    </radialGradient>''')
-    
-    svg_parts.append(f'''
-  </defs>
-  
-  <!-- Background -->
-  <rect width="{width}" height="{height}" fill="{bg_color}" rx="16" ry="16"/>
-  <rect x="1" y="1" width="{width-2}" height="{height-2}" fill="none" stroke="{border_color}" stroke-width="1" rx="15" ry="15"/>
-  
-  <!-- Title -->
-  <text x="{left_padding}" y="28" fill="url(#titleGrad)" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700">
-    Contribution Activity
-    <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite"/>
-  </text>''')
-    
-    # Day labels with icons
-    day_labels = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
-    for i in [1, 3, 5]:  # Only show Mon, Wed, Fri
-        y = top_padding + i * (cell_size + cell_gap) + cell_size / 2 + 4
-        svg_parts.append(f'''
-  <text x="{left_padding - 10}" y="{y}" text-anchor="end" fill="{secondary_text}" font-family="'Segoe UI', system-ui, sans-serif" font-size="10" font-weight="500">{day_labels[i]}</text>''')
-    
-    # Month labels
-    current_date = start_date
-    prev_month = None
-    for week in range(weeks):
-        month_name = current_date.strftime("%b")
-        if month_name != prev_month:
-            x = left_padding + week * (cell_size + cell_gap)
-            svg_parts.append(f'''
-  <text x="{x}" y="{top_padding - 10}" fill="{secondary_text}" font-family="'Segoe UI', system-ui, sans-serif" font-size="10" font-weight="500">{month_name}</text>''')
-            prev_month = month_name
-        current_date += timedelta(days=7)
-    
-    # Quartile-based level classifier (robust to single high-volume days)
-    classify = build_level_classifier(contributions)
-
-    # Draw contribution cells with animations
-    current_date = start_date
-    cell_index = 0
-
-    for week in range(weeks):
-        for day in range(days):
-            date_str = current_date.strftime("%Y-%m-%d")
-            count = contributions.get(date_str, 0)
-
-            # Determine color level from the nonzero-day distribution
-            level = classify(count)
-            color = level_colors[level]
-
-            x = left_padding + week * (cell_size + cell_gap)
-            y = top_padding + day * (cell_size + cell_gap)
-            
-            # Staggered animation delay
-            delay = (week * 0.02) + (day * 0.01)
-            
-            # Add hover target rect (invisible)
-            svg_parts.append(f'''
-  <g class="cell" data-date="{date_str}" data-count="{count}">''')
-            
-            if level > 0:
-                # Active cell with glow and animation
-                svg_parts.append(f'''
-    <rect x="{x}" y="{y}" width="{cell_size}" height="{cell_size}" fill="{color}" rx="2" ry="2" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.4s" begin="{delay:.2f}s" fill="freeze" calcMode="spline" keySplines="0.4 0 0.2 1"/>
-      <animate attributeName="rx" values="2;3;2" dur="2s" begin="{delay + 0.5:.2f}s" repeatCount="indefinite"/>
-    </rect>
-    <rect x="{x}" y="{y}" width="{cell_size}" height="{cell_size}" fill="url(#shimmer)" rx="2" ry="2" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.3" dur="0.4s" begin="{delay:.2f}s" fill="freeze"/>
-    </rect>''')
-            else:
-                # Empty cell
-                svg_parts.append(f'''
-    <rect x="{x}" y="{y}" width="{cell_size}" height="{cell_size}" fill="{color}" rx="2" ry="2" opacity="0">
-      <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="{delay:.2f}s" fill="freeze"/>
-    </rect>''')
-            
-            # Tooltip
-            svg_parts.append(f'''
-    <title>{date_str}: {count} contribution{"s" if count != 1 else ""}</title>
-  </g>''')
-            
-            current_date += timedelta(days=1)
-            cell_index += 1
-    
-    # Animated legend
-    legend_x = width - 180
-    legend_y = height - 25
-    
-    svg_parts.append(f'''
-  <!-- Legend with pulse animation -->
-  <g transform="translate({legend_x}, {legend_y})">
-    <text x="-35" y="9" fill="{secondary_text}" font-family="'Segoe UI', system-ui, sans-serif" font-size="10">Less</text>''')
-    
-    for i, color in enumerate(level_colors):
-        svg_parts.append(f'''
-    <rect x="{i * 15}" y="0" width="{cell_size}" height="{cell_size}" fill="{color}" rx="2" ry="2">
-      <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" begin="{i * 0.2}s" repeatCount="indefinite"/>
-    </rect>''')
-    
-    svg_parts.append(f'''
-    <text x="{5 * 15 + 8}" y="9" fill="{secondary_text}" font-family="'Segoe UI', system-ui, sans-serif" font-size="10">More</text>
-  </g>''')
-    
-    # Total contributions counter with animated number
-    total = sum(contributions.values())
-    svg_parts.append(f'''
-  <!-- Contribution count -->
-  <g transform="translate({left_padding}, {height - 18})">
-    <text fill="{text_color}" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600">
-      <tspan fill="{level_colors[4]}">{total}</tspan> contributions in the last year
-    </text>
-  </g>''')
-    
-    svg_parts.append('''
-</svg>''')
-    
-    return "".join(svg_parts)
-
-
-def generate_all_featured_projects_svg(repos_info: List[Dict], theme: str = "dark") -> str:
-    """Generate a combined SVG with all featured projects in a grid."""
-    if not repos_info:
-        return ""
-    
-    if theme == "dark":
-        bg_color = "#0d1117"
-        border_color = "#30363d"
-    else:
-        bg_color = "#ffffff"
-        border_color = "#d0d7de"
-    
-    # Layout: 2 columns, as many rows as needed
-    card_width = 400
-    card_height = 150
-    cols = 2
-    gap = 20
-    padding = 20
-    
-    rows = (len(repos_info) + cols - 1) // cols
-    
-    width = padding * 2 + cols * card_width + (cols - 1) * gap
-    height = padding * 2 + rows * card_height + (rows - 1) * gap
-    
-    svg_parts = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}">
-  <rect width="{width}" height="{height}" fill="{bg_color}" rx="16" ry="16"/>
-  <rect x="1" y="1" width="{width-2}" height="{height-2}" fill="none" stroke="{border_color}" stroke-width="1" rx="15" ry="15"/>''']
-    
-    for idx, repo_info in enumerate(repos_info):
-        row = idx // cols
-        col = idx % cols
-        x = padding + col * (card_width + gap)
-        y = padding + row * (card_height + gap)
-        
-        # Generate individual card SVG and embed it
-        card_svg = generate_featured_project_svg(repo_info, theme, idx)
-        
-        # Remove the outer SVG tags and embed as a group
-        card_content = card_svg.split('>', 1)[1].rsplit('</svg>', 1)[0]
-        
-        svg_parts.append(f'''
-  <g transform="translate({x}, {y})">
-    {card_content}
-  </g>''')
-    
-    svg_parts.append('''
-</svg>''')
-    
-    return "".join(svg_parts)
-
-
 def fetch_github_contributions(username: str) -> Dict[str, int]:
     """
     Fetch actual GitHub contribution data using the GitHub GraphQL API.
@@ -1401,6 +1160,89 @@ def generate_infinite_contribution_graph_svg(contributions: Dict[str, int], them
 
 
 # ============================================================
+# HEADER BADGES (followers, stars)
+# ============================================================
+
+def generate_count_badge_svg(label: str, value: str) -> str:
+    """Flat two-part badge (grey label, blue value), same look as the README header badges."""
+    label_width = 110
+    value_width = 20 + 8 * len(value)
+    total_width = label_width + value_width
+    label_x = label_width // 2
+    value_x = label_width + value_width // 2
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_width}" height="20" role="img" aria-label="{label} {value}">
+  <mask id="m">
+    <rect width="{total_width}" height="20" rx="3" fill="#fff"/>
+  </mask>
+  <g mask="url(#m)">
+    <rect width="{label_width}" height="20" fill="#555555"/>
+    <rect x="{label_width}" width="{value_width}" height="20" fill="#3b82f6"/>
+  </g>
+  <g fill="#ffffff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Geneva,sans-serif" font-size="10">
+    <text x="{label_x}" y="14">{label}</text>
+    <text x="{value_x}" y="14">{value}</text>
+  </g>
+</svg>
+'''
+
+
+# ============================================================
+# REPO TRAFFIC HISTORY
+# ============================================================
+
+def update_repo_views(data_dir: Path) -> None:
+    """
+    Keep a running total of views of this repository's page.
+
+    GitHub's traffic API only returns the last 14 days, so each day's count is
+    stored and the total is the sum of all stored days. (Subtracting one rolling
+    14-day count from the next, as the old workflow did, loses every view that
+    falls out of the window and undercounts.)
+
+    This is repo-page traffic only. Views of the profile page itself are not
+    exposed by any GitHub API; the README's profile-views badge counts those.
+    """
+    repo = os.environ.get("TRAFFIC_REPO", f"{GITHUB_USERNAME}/{GITHUB_USERNAME}")
+    traffic = github_api_get(f"/repos/{repo}/traffic/views")
+    if not isinstance(traffic, dict) or not isinstance(traffic.get("views"), list):
+        print("  ⚠️ Traffic API unavailable (needs a token with push access); repo views not updated")
+        return
+
+    views_file = data_dir / "repo-views.json"
+    legacy_file = data_dir / "profile-views.json"
+    if views_file.exists():
+        with open(views_file, "r", encoding="utf-8") as f:
+            store = json.load(f)
+    elif legacy_file.exists():
+        # One-time migration from the old rolling-window format. The old total
+        # already included its last 14-day window, which the daily data below
+        # re-counts, so take that window back out of the baseline.
+        with open(legacy_file, "r", encoding="utf-8") as f:
+            legacy = json.load(f)
+        baseline = max(0, legacy.get("total", 0) - legacy.get("last_14_days_count", 0))
+        store = {"baseline": baseline, "daily": {}}
+        print(f"  📦 Migrated legacy total; baseline = {baseline}")
+    else:
+        store = {"baseline": 0, "daily": {}}
+
+    daily: Dict[str, int] = store.get("daily", {})
+    for day in traffic["views"]:
+        date = day.get("timestamp", "")[:10]
+        if date:
+            # Today's bucket grows during the day; a past day's never shrinks.
+            daily[date] = max(daily.get(date, 0), int(day.get("count", 0)))
+
+    store["daily"] = dict(sorted(daily.items()))
+    store["total"] = store.get("baseline", 0) + sum(daily.values())
+    with open(views_file, "w", encoding="utf-8") as f:
+        json.dump(store, f, indent=2)
+        f.write("\n")
+    if legacy_file.exists():
+        legacy_file.unlink()
+    print(f"  ✅ Repo views total: {store['total']} ({len(daily)} days recorded)")
+
+
+# ============================================================
 # FEATURED PROJECT CONFIG
 # ============================================================
 
@@ -1513,11 +1355,30 @@ def main():
     
     # Save GitHub stats for README updates
     github_stats_file = data_dir / "github-stats.json"
-    stats_to_save = {k: v for k, v in github_stats.items() if k != "contributions"}
+    stats_to_save = {k: v for k, v in github_stats.items() if k not in ("contributions", "fetched")}
     stats_to_save["contribution_days"] = len(github_stats.get("contributions", {}))
     with open(github_stats_file, "w", encoding="utf-8") as f:
         json.dump(stats_to_save, f, indent=2)
     print(f"  ✅ Saved GitHub stats to {github_stats_file.name}")
+
+    # Header badges: only rewrite from data that was actually fetched
+    print("\n🏷️  Generating header badges...")
+    fetched = github_stats["fetched"]
+    badges_to_write = [
+        ("FOLLOWERS", "followers", "user", "github-followers.svg"),
+        ("STARS", "total_stars", "repos", "github-stars.svg"),
+    ]
+    for label, key, source, filename in badges_to_write:
+        if fetched[source]:
+            with open(assets_dir / filename, "w", encoding="utf-8") as f:
+                f.write(generate_count_badge_svg(label, str(github_stats[key])))
+            print(f"  ✅ Generated {filename} ({github_stats[key]})")
+        else:
+            print(f"  ⚠️ Kept previous {filename}: {source} data could not be fetched")
+
+    # Repo traffic history
+    print("\n👀 Updating repo view history...")
+    update_repo_views(data_dir)
     
     # Generate trophies SVGs
     print("\n🏆 Generating GitHub trophies (logarithmic progress)...")
@@ -1563,14 +1424,7 @@ def main():
     else:
         print("  ⚠️ Could not fetch GraphQL contributions, using events API data")
     
-    for theme in ["dark", "light"]:
-        svg = generate_contribution_graph_svg(contributions, theme)
-        svg_file = assets_dir / f"contribution-graph-{theme}.svg"
-        with open(svg_file, "w", encoding="utf-8") as f:
-            f.write(svg)
-        print(f"  ✅ Generated {svg_file.name}")
-    
-    # Generate infinite loop contribution graph (for Readme_experiment.md)
+    # Generate infinite loop contribution graph (shown at the top of README.md)
     print("\n🔄 Generating infinite loop contribution graph...")
     for theme in ["dark", "light"]:
         svg = generate_infinite_contribution_graph_svg(contributions, theme)
@@ -1618,29 +1472,13 @@ def main():
         else:
             print(f"  ⚠️ Invalid repo URL format: {repo_url}")
     
-    # Generate combined grid SVG
+    # Save all repos info
     if repos_info:
-        print("\n📦 Generating combined featured projects grid...")
-        for theme in ["dark", "light"]:
-            svg = generate_all_featured_projects_svg(repos_info, theme)
-            svg_file = assets_dir / f"featured-projects-grid-{theme}.svg"
-            with open(svg_file, "w", encoding="utf-8") as f:
-                f.write(svg)
-            print(f"  ✅ Generated {svg_file.name}")
-        
-        # Save all repos info
         repos_info_file = data_dir / "featured-projects-info.json"
         with open(repos_info_file, "w", encoding="utf-8") as f:
             json.dump(repos_info, f, indent=2)
         print(f"  ✅ Saved all featured projects info")
-        
-        # Also generate single featured project (first one) for backward compatibility
-        for theme in ["dark", "light"]:
-            svg = generate_featured_project_svg(repos_info[0], theme, 0)
-            svg_file = assets_dir / f"featured-project-{theme}.svg"
-            with open(svg_file, "w", encoding="utf-8") as f:
-                f.write(svg)
-    
+
     print("\n🎉 All assets generated successfully!")
 
 
