@@ -6,7 +6,7 @@ Generate profile assets including:
 - GitHub trophies with logarithmic progress
 - Modern animated contribution graph
 - Followers / stars header badges
-- Repo traffic history (data/repo-views.json)
+- Unique profile views badge (daily unique visitors, data/repo-views.json)
 All generated locally without external API dependencies (except GitHub API).
 Run by .github/workflows/update-profile.yml.
 """
@@ -1164,8 +1164,12 @@ def generate_infinite_contribution_graph_svg(contributions: Dict[str, int], them
 # ============================================================
 
 def generate_count_badge_svg(label: str, value: str) -> str:
-    """Flat two-part badge (grey label, blue value), same look as the README header badges."""
-    label_width = 110
+    """Flat two-part badge (grey label, blue value), same look as the README header badges.
+
+    The label box is 110px (as on the original badges) unless the label needs more;
+    the value box grows with the number of digits, so 5- and 6-digit counts fit.
+    """
+    label_width = max(110, 7 * len(label) + 10)
     value_width = 20 + 8 * len(value)
     total_width = label_width + value_width
     label_x = label_width // 2
@@ -1187,59 +1191,57 @@ def generate_count_badge_svg(label: str, value: str) -> str:
 
 
 # ============================================================
-# REPO TRAFFIC HISTORY
+# UNIQUE PROFILE VIEWS
 # ============================================================
 
-def update_repo_views(data_dir: Path) -> None:
+def update_unique_views(data_dir: Path) -> Optional[int]:
     """
-    Keep a running total of views of this repository's page.
+    Update the running total shown on the "UNIQUE PROFILE VIEWS" badge.
 
-    GitHub's traffic API only returns the last 14 days, so each day's count is
-    stored and the total is the sum of all stored days. (Subtracting one rolling
-    14-day count from the next, as the old workflow did, loses every view that
-    falls out of the window and undercounts.)
+    The count comes from GitHub's own traffic data for this repository, not
+    from loads of an image, so reloading the page or reopening it in an
+    incognito window cannot inflate it. Only the API's daily *unique visitor*
+    figure is used: a visitor counts once per day however many times they
+    open the page; someone who returns on a later day counts again that day.
 
-    This is repo-page traffic only. Views of the profile page itself are not
-    exposed by any GitHub API; the README's profile-views badge counts those.
+    The API covers only the last 14 days, so each day's figure is stored in
+    data/repo-views.json and the total is baseline + the sum of stored days.
+    baseline (735) is the total carried over from the original badge.
+
+    Returns the new total, or None if the traffic API could not be read, in
+    which case the existing badge is left untouched.
     """
     repo = os.environ.get("TRAFFIC_REPO", f"{GITHUB_USERNAME}/{GITHUB_USERNAME}")
     traffic = github_api_get(f"/repos/{repo}/traffic/views")
     if not isinstance(traffic, dict) or not isinstance(traffic.get("views"), list):
-        print("  ⚠️ Traffic API unavailable (needs a token with push access); repo views not updated")
-        return
+        print("  ⚠️ Traffic API unavailable (needs a token with push access); views not updated")
+        return None
 
     views_file = data_dir / "repo-views.json"
-    legacy_file = data_dir / "profile-views.json"
     if views_file.exists():
         with open(views_file, "r", encoding="utf-8") as f:
             store = json.load(f)
-    elif legacy_file.exists():
-        # One-time migration from the old rolling-window format. The old total
-        # already included its last 14-day window, which the daily data below
-        # re-counts, so take that window back out of the baseline.
-        with open(legacy_file, "r", encoding="utf-8") as f:
-            legacy = json.load(f)
-        baseline = max(0, legacy.get("total", 0) - legacy.get("last_14_days_count", 0))
-        store = {"baseline": baseline, "daily": {}}
-        print(f"  📦 Migrated legacy total; baseline = {baseline}")
     else:
-        store = {"baseline": 0, "daily": {}}
+        store = {"baseline": 0}
 
-    daily: Dict[str, int] = store.get("daily", {})
+    daily: Dict[str, int] = store.get("daily_uniques", {})
     for day in traffic["views"]:
         date = day.get("timestamp", "")[:10]
         if date:
-            # Today's bucket grows during the day; a past day's never shrinks.
-            daily[date] = max(daily.get(date, 0), int(day.get("count", 0)))
+            # Today's figure grows during the day; a past day's never shrinks.
+            daily[date] = max(daily.get(date, 0), int(day.get("uniques", 0)))
 
-    store["daily"] = dict(sorted(daily.items()))
-    store["total"] = store.get("baseline", 0) + sum(daily.values())
+    baseline = store.get("baseline", 0)
+    store = {
+        "baseline": baseline,
+        "daily_uniques": dict(sorted(daily.items())),
+        "total": baseline + sum(daily.values()),
+    }
     with open(views_file, "w", encoding="utf-8") as f:
         json.dump(store, f, indent=2)
         f.write("\n")
-    if legacy_file.exists():
-        legacy_file.unlink()
-    print(f"  ✅ Repo views total: {store['total']} ({len(daily)} days recorded)")
+    print(f"  ✅ Unique views total: {store['total']} ({len(daily)} days recorded)")
+    return store["total"]
 
 
 # ============================================================
@@ -1376,9 +1378,15 @@ def main():
         else:
             print(f"  ⚠️ Kept previous {filename}: {source} data could not be fetched")
 
-    # Repo traffic history
-    print("\n👀 Updating repo view history...")
-    update_repo_views(data_dir)
+    # Unique profile views badge (from GitHub traffic data, not image loads)
+    print("\n👀 Updating unique profile views...")
+    views_total = update_unique_views(data_dir)
+    if views_total is not None:
+        with open(assets_dir / "profile-views.svg", "w", encoding="utf-8") as f:
+            f.write(generate_count_badge_svg("UNIQUE PROFILE VIEWS", str(views_total)))
+        print(f"  ✅ Generated profile-views.svg ({views_total})")
+    else:
+        print("  ⚠️ Kept previous profile-views.svg: traffic data could not be fetched")
     
     # Generate trophies SVGs
     print("\n🏆 Generating GitHub trophies (logarithmic progress)...")
