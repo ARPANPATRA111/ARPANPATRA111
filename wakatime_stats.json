@@ -1,329 +1,37 @@
 {
-  "generated_at_utc": "2026-12-19T21:12:44.752034+00:00",
+  "generated_at_utc": "2026-12-20T04:52:48.539498+00:00",
   "wake_up_time": "N/A",
   "summary_days": 7,
-  "latest_day": "2026-12-19",
+  "latest_day": "2026-12-20",
   "total_coding_time": "0 secs",
   "today_total": "0 hrs 0 mins",
-  "yesterday_total": "0 hrs 15 mins",
-  "this_week_total": "8 hrs 14 mins",
-  "last_week_total": "43 hrs 8 mins",
-  "week_change": "\ud83d\udcc9 80.9%",
+  "yesterday_total": "0 hrs 0 mins",
+  "this_week_total": "3 hrs 41 mins",
+  "last_week_total": "47 hrs 41 mins",
+  "week_change": "\ud83d\udcc9 92.3%",
   "daily_hours": [
-    4.55,
     0.0,
     1.54,
     0.0,
     1.89,
     0.25,
+    0.0,
     0.0
   ],
   "daily_labels": [
-    "Sun",
     "Mon",
     "Tue",
     "Wed",
     "Thu",
     "Fri",
-    "Sat"
+    "Sat",
+    "Sun"
   ],
-  "most_productive_day": "Sunday",
-  "most_productive_hours": 4.55,
+  "most_productive_day": "Thursday",
+  "most_productive_hours": 1.89,
   "top_language": "Markdown",
   "top_editor": "Claude Code",
   "raw_data": [
-    {
-      "languages": [
-        {
-          "name": "Markdown",
-          "total_seconds": 15175.303,
-          "digital": "4:12:55",
-          "decimal": "4.20",
-          "text": "4 hrs 12 mins",
-          "hours": 4,
-          "minutes": 12,
-          "seconds": 55,
-          "percent": 92.62
-        },
-        {
-          "name": "Other",
-          "total_seconds": 1209.868,
-          "digital": "0:20:09",
-          "decimal": "0.33",
-          "text": "20 mins",
-          "hours": 0,
-          "minutes": 20,
-          "seconds": 9,
-          "percent": 7.38
-        }
-      ],
-      "grand_total": {
-        "hours": 4,
-        "minutes": 33,
-        "total_seconds": 16385.171,
-        "digital": "4:33",
-        "decimal": "4.55",
-        "text": "4 hrs 33 mins",
-        "ai_additions": 59,
-        "ai_deletions": 0,
-        "human_additions": 419,
-        "human_deletions": 15,
-        "ai_model_line_changes": {
-          "Opus": 59
-        },
-        "ai_input_tokens": 504653,
-        "ai_cached_input_tokens": 174800843,
-        "ai_output_tokens": 291666,
-        "ai_prompt_length_sum": 24248,
-        "ai_prompt_events_total": 6,
-        "ai_sessions": 1,
-        "ai_model_costs": {
-          "Opus": 42.812104
-        },
-        "ai_model_breakdown": [
-          {
-            "name": "Opus",
-            "lines": 59,
-            "cost": 42.812104,
-            "input_tokens": 504653,
-            "output_tokens": 291666,
-            "cached_input_tokens": 174800843
-          },
-          {
-            "name": "Claude-Code",
-            "lines": 0,
-            "cost": 0.0,
-            "input_tokens": 0,
-            "output_tokens": 0,
-            "cached_input_tokens": 0
-          }
-        ],
-        "ai_model_total_cost": 42.812104,
-        "ai_prompt_length_avg": 4041,
-        "ai_prompt_events_avg_per_session": 6,
-        "ai_prompt_events_median_per_session": 6,
-        "ai_prompt_length_avg_per_session": 4041,
-        "ai_prompt_length_median_per_session": 4041
-      },
-      "editors": [
-        {
-          "name": "Claude Code",
-          "total_seconds": 12934.936,
-          "ai_additions": 59,
-          "ai_deletions": 0,
-          "human_additions": 0,
-          "human_deletions": 0,
-          "ai_model_line_changes": {
-            "Opus": 59
-          },
-          "ai_input_tokens": 471762,
-          "ai_cached_input_tokens": 158081019,
-          "ai_output_tokens": 265470,
-          "ai_prompt_length_sum": 21985,
-          "ai_prompt_events_total": 4,
-          "ai_model_costs": {
-            "Opus": 38.812654
-          },
-          "ai_model_breakdown": [
-            {
-              "name": "Opus",
-              "lines": 59,
-              "cost": 38.812654,
-              "input_tokens": 471762,
-              "output_tokens": 265470,
-              "cached_input_tokens": 158081019
-            }
-          ],
-          "ai_model_total_cost": 38.812654,
-          "ai_prompt_length_avg": 5496,
-          "ai_prompt_length_avg_per_session": 5496,
-          "ai_prompt_length_median_per_session": 5496,
-          "ai_prompt_events_avg_per_session": 4,
-          "ai_prompt_events_median_per_session": 4,
-          "ai_sessions": 1,
-          "digital": "3:35:34",
-          "decimal": "3.58",
-          "text": "3 hrs 35 mins",
-          "hours": 3,
-          "minutes": 35,
-          "seconds": 34,
-          "percent": 78.94
-        },
-        {
-          "name": "VS Code",
-          "total_seconds": 3450.235,
-          "ai_additions": 0,
-          "ai_deletions": 0,
-          "human_additions": 419,
-          "human_deletions": 15,
-          "ai_model_line_changes": {},
-          "ai_input_tokens": 32891,
-          "ai_cached_input_tokens": 16719824,
-          "ai_output_tokens": 26196,
-          "ai_prompt_length_sum": 2263,
-          "ai_prompt_events_total": 2,
-          "ai_model_costs": {
-            "Opus": 3.99945
-          },
-          "ai_model_breakdown": [
-            {
-              "name": "Opus",
-              "lines": 0,
-              "cost": 3.99945,
-              "input_tokens": 32891,
-              "output_tokens": 26196,
-              "cached_input_tokens": 16719824
-            },
-            {
-              "name": "Claude-Code",
-              "lines": 0,
-              "cost": 0.0,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "cached_input_tokens": 0
-            }
-          ],
-          "ai_model_total_cost": 3.99945,
-          "ai_prompt_length_avg": 1132,
-          "ai_prompt_length_avg_per_session": 1132,
-          "ai_prompt_length_median_per_session": 1132,
-          "ai_prompt_events_avg_per_session": 2,
-          "ai_prompt_events_median_per_session": 2,
-          "ai_sessions": 1,
-          "digital": "0:57:30",
-          "decimal": "0.95",
-          "text": "57 mins",
-          "hours": 0,
-          "minutes": 57,
-          "seconds": 30,
-          "percent": 21.06
-        }
-      ],
-      "operating_systems": [
-        {
-          "name": "Windows",
-          "total_seconds": 16385.171,
-          "digital": "4:33:05",
-          "decimal": "4.55",
-          "text": "4 hrs 33 mins",
-          "hours": 4,
-          "minutes": 33,
-          "seconds": 5,
-          "percent": 100.0
-        }
-      ],
-      "categories": [
-        {
-          "name": "AI Coding",
-          "total_seconds": 14973.194,
-          "digital": "4:09:33",
-          "decimal": "4.15",
-          "text": "4 hrs 9 mins",
-          "hours": 4,
-          "minutes": 9,
-          "seconds": 33,
-          "percent": 91.38
-        },
-        {
-          "name": "Writing Docs",
-          "total_seconds": 1323.584,
-          "digital": "0:22:03",
-          "decimal": "0.37",
-          "text": "22 mins",
-          "hours": 0,
-          "minutes": 22,
-          "seconds": 3,
-          "percent": 8.08
-        },
-        {
-          "name": "Code Reviewing",
-          "total_seconds": 88.393,
-          "digital": "0:01:28",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 28,
-          "percent": 0.54
-        }
-      ],
-      "dependencies": [],
-      "machines": [
-        {
-          "name": "Arpans-PC",
-          "total_seconds": 16385.171,
-          "machine_name_id": "6288eaf4-d565-4045-ab93-1e50c134ec9a",
-          "digital": "4:33:05",
-          "decimal": "4.55",
-          "text": "4 hrs 33 mins",
-          "hours": 4,
-          "minutes": 33,
-          "seconds": 5,
-          "percent": 100.0
-        }
-      ],
-      "projects": [
-        {
-          "name": "OwnGym",
-          "total_seconds": 16385.171,
-          "ai_additions": 59,
-          "ai_deletions": 0,
-          "human_additions": 419,
-          "human_deletions": 15,
-          "ai_model_line_changes": {
-            "Opus": 59
-          },
-          "ai_input_tokens": 504653,
-          "ai_cached_input_tokens": 174800843,
-          "ai_output_tokens": 291666,
-          "ai_prompt_length_sum": 24248,
-          "ai_prompt_events_total": 6,
-          "color": null,
-          "ai_model_costs": {
-            "Opus": 42.812104
-          },
-          "ai_model_breakdown": [
-            {
-              "name": "Opus",
-              "lines": 59,
-              "cost": 42.812104,
-              "input_tokens": 504653,
-              "output_tokens": 291666,
-              "cached_input_tokens": 174800843
-            },
-            {
-              "name": "Claude-Code",
-              "lines": 0,
-              "cost": 0.0,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "cached_input_tokens": 0
-            }
-          ],
-          "ai_model_total_cost": 42.812104,
-          "ai_prompt_length_avg": 4041,
-          "ai_prompt_length_avg_per_session": 4041,
-          "ai_prompt_length_median_per_session": 4041,
-          "ai_prompt_events_avg_per_session": 6,
-          "ai_prompt_events_median_per_session": 6,
-          "ai_sessions": 1,
-          "digital": "4:33:05",
-          "decimal": "4.55",
-          "text": "4 hrs 33 mins",
-          "hours": 4,
-          "minutes": 33,
-          "seconds": 5,
-          "percent": 100.0
-        }
-      ],
-      "range": {
-        "start": "2026-12-12T18:30:00Z",
-        "end": "2026-12-13T18:29:59Z",
-        "date": "2026-12-13",
-        "text": "Sun Dec 13th 2026",
-        "timezone": "Asia/Kolkata"
-      }
-    },
     {
       "languages": [],
       "grand_total": {
@@ -1259,6 +967,49 @@
       }
     },
     {
+      "languages": [],
+      "grand_total": {
+        "hours": 0,
+        "minutes": 0,
+        "total_seconds": 0.0,
+        "digital": "0:00",
+        "decimal": "0.00",
+        "text": "0 secs",
+        "ai_additions": 0,
+        "ai_deletions": 0,
+        "human_additions": 0,
+        "human_deletions": 0,
+        "ai_model_line_changes": {},
+        "ai_input_tokens": 0,
+        "ai_cached_input_tokens": 0,
+        "ai_output_tokens": 0,
+        "ai_prompt_length_sum": 0,
+        "ai_prompt_events_total": 0,
+        "ai_sessions": 0,
+        "ai_model_costs": {},
+        "ai_model_breakdown": [],
+        "ai_model_total_cost": 0,
+        "ai_prompt_length_avg": 0,
+        "ai_prompt_events_avg_per_session": 0,
+        "ai_prompt_events_median_per_session": 0,
+        "ai_prompt_length_avg_per_session": 0,
+        "ai_prompt_length_median_per_session": 0
+      },
+      "editors": [],
+      "operating_systems": [],
+      "categories": [],
+      "dependencies": [],
+      "machines": [],
+      "projects": [],
+      "range": {
+        "start": "2026-12-18T18:30:00Z",
+        "end": "2026-12-19T18:29:59Z",
+        "date": "2026-12-19",
+        "text": "Sat Dec 19th 2026",
+        "timezone": "Asia/Kolkata"
+      }
+    },
+    {
       "grand_total": {
         "hours": 0,
         "minutes": 0,
@@ -1287,10 +1038,10 @@
         "ai_prompt_length_median_per_session": 0
       },
       "range": {
-        "start": "2026-12-18T18:30:00Z",
-        "end": "2026-12-19T18:29:59Z",
-        "date": "2026-12-19",
-        "text": "Sat Dec 19th 2026",
+        "start": "2026-12-19T18:30:00Z",
+        "end": "2026-12-20T18:29:59Z",
+        "date": "2026-12-20",
+        "text": "Sun Dec 20th 2026",
         "timezone": "Asia/Kolkata"
       },
       "projects": [],
