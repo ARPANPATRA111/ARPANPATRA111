@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-25T13:37:36.710003+00:00",
+  "generated_at_utc": "2026-12-25T22:48:52.069010+00:00",
   "wake_up_time": "00:00:00",
   "summary_days": 7,
   "latest_day": "2026-12-25",
-  "total_coding_time": "6 hrs 6 mins",
-  "today_total": "6 hrs 6 mins",
+  "total_coding_time": "7 hrs 57 mins",
+  "today_total": "7 hrs 57 mins",
   "yesterday_total": "4 hrs 58 mins",
-  "this_week_total": "28 hrs 32 mins",
+  "this_week_total": "30 hrs 23 mins",
   "last_week_total": "15 hrs 50 mins",
-  "week_change": "\ud83d\udcc8 80.1%",
+  "week_change": "\ud83d\udcc8 91.8%",
   "daily_hours": [
     0.0,
     2.86,
@@ -16,7 +16,7 @@
     5.23,
     4.58,
     4.98,
-    6.11
+    7.96
   ],
   "daily_labels": [
     "Sat",
@@ -28,7 +28,7 @@
     "Fri"
   ],
   "most_productive_day": "Friday",
-  "most_productive_hours": 6.11,
+  "most_productive_hours": 7.96,
   "top_language": "Other",
   "top_editor": "Claude Code",
   "raw_data": [
@@ -285,18 +285,7 @@
       ],
       "dependencies": [
         {
-          "name": "subprocess",
-          "total_seconds": 3051.749,
-          "digital": "0:50:51",
-          "decimal": "0.83",
-          "text": "50 mins",
-          "hours": 0,
-          "minutes": 50,
-          "seconds": 51,
-          "percent": 7.65
-        },
-        {
-          "name": "re",
+          "name": "time",
           "total_seconds": 3051.749,
           "digital": "0:50:51",
           "decimal": "0.83",
@@ -318,7 +307,18 @@
           "percent": 7.65
         },
         {
-          "name": "PIL",
+          "name": "re",
+          "total_seconds": 3051.749,
+          "digital": "0:50:51",
+          "decimal": "0.83",
+          "text": "50 mins",
+          "hours": 0,
+          "minutes": 50,
+          "seconds": 51,
+          "percent": 7.65
+        },
+        {
+          "name": "subprocess",
           "total_seconds": 3051.749,
           "digital": "0:50:51",
           "decimal": "0.83",
@@ -340,7 +340,7 @@
           "percent": 7.65
         },
         {
-          "name": "time",
+          "name": "PIL",
           "total_seconds": 3051.749,
           "digital": "0:50:51",
           "decimal": "0.83",
@@ -351,62 +351,7 @@
           "percent": 7.65
         },
         {
-          "name": "react-native-safe-area-context",
-          "total_seconds": 1998.503,
-          "digital": "0:33:18",
-          "decimal": "0.55",
-          "text": "33 mins",
-          "hours": 0,
-          "minutes": 33,
-          "seconds": 18,
-          "percent": 5.01
-        },
-        {
-          "name": "Ionicons",
-          "total_seconds": 1998.503,
-          "digital": "0:33:18",
-          "decimal": "0.55",
-          "text": "33 mins",
-          "hours": 0,
-          "minutes": 33,
-          "seconds": 18,
-          "percent": 5.01
-        },
-        {
-          "name": "react-native",
-          "total_seconds": 1998.503,
-          "digital": "0:33:18",
-          "decimal": "0.55",
-          "text": "33 mins",
-          "hours": 0,
-          "minutes": 33,
-          "seconds": 18,
-          "percent": 5.01
-        },
-        {
           "name": "react",
-          "total_seconds": 1998.503,
-          "digital": "0:33:18",
-          "decimal": "0.55",
-          "text": "33 mins",
-          "hours": 0,
-          "minutes": 33,
-          "seconds": 18,
-          "percent": 5.01
-        },
-        {
-          "name": "netinfo",
-          "total_seconds": 1998.503,
-          "digital": "0:33:18",
-          "decimal": "0.55",
-          "text": "33 mins",
-          "hours": 0,
-          "minutes": 33,
-          "seconds": 18,
-          "percent": 5.01
-        },
-        {
-          "name": "theme",
           "total_seconds": 1998.503,
           "digital": "0:33:18",
           "decimal": "0.55",
@@ -428,6 +373,17 @@
           "percent": 5.01
         },
         {
+          "name": "react-native",
+          "total_seconds": 1998.503,
+          "digital": "0:33:18",
+          "decimal": "0.55",
+          "text": "33 mins",
+          "hours": 0,
+          "minutes": 33,
+          "seconds": 18,
+          "percent": 5.01
+        },
+        {
           "name": "config",
           "total_seconds": 1998.503,
           "digital": "0:33:18",
@@ -439,18 +395,51 @@
           "percent": 5.01
         },
         {
-          "name": "..",
-          "total_seconds": 798.34,
-          "digital": "0:13:18",
-          "decimal": "0.22",
-          "text": "13 mins",
+          "name": "theme",
+          "total_seconds": 1998.503,
+          "digital": "0:33:18",
+          "decimal": "0.55",
+          "text": "33 mins",
           "hours": 0,
-          "minutes": 13,
+          "minutes": 33,
           "seconds": 18,
-          "percent": 2.0
+          "percent": 5.01
         },
         {
-          "name": "node:fs",
+          "name": "Ionicons",
+          "total_seconds": 1998.503,
+          "digital": "0:33:18",
+          "decimal": "0.55",
+          "text": "33 mins",
+          "hours": 0,
+          "minutes": 33,
+          "seconds": 18,
+          "percent": 5.01
+        },
+        {
+          "name": "netinfo",
+          "total_seconds": 1998.503,
+          "digital": "0:33:18",
+          "decimal": "0.55",
+          "text": "33 mins",
+          "hours": 0,
+          "minutes": 33,
+          "seconds": 18,
+          "percent": 5.01
+        },
+        {
+          "name": "react-native-safe-area-context",
+          "total_seconds": 1998.503,
+          "digital": "0:33:18",
+          "decimal": "0.55",
+          "text": "33 mins",
+          "hours": 0,
+          "minutes": 33,
+          "seconds": 18,
+          "percent": 5.01
+        },
+        {
+          "name": "node:path",
           "total_seconds": 798.34,
           "digital": "0:13:18",
           "decimal": "0.22",
@@ -472,7 +461,7 @@
           "percent": 2.0
         },
         {
-          "name": "node:child_process",
+          "name": "node:crypto",
           "total_seconds": 798.34,
           "digital": "0:13:18",
           "decimal": "0.22",
@@ -483,7 +472,7 @@
           "percent": 2.0
         },
         {
-          "name": "node:crypto",
+          "name": "node:fs",
           "total_seconds": 798.34,
           "digital": "0:13:18",
           "decimal": "0.22",
@@ -505,7 +494,18 @@
           "percent": 2.0
         },
         {
-          "name": "node:path",
+          "name": "node:child_process",
+          "total_seconds": 798.34,
+          "digital": "0:13:18",
+          "decimal": "0.22",
+          "text": "13 mins",
+          "hours": 0,
+          "minutes": 13,
+          "seconds": 18,
+          "percent": 2.0
+        },
+        {
+          "name": "..",
           "total_seconds": 798.34,
           "digital": "0:13:18",
           "decimal": "0.22",
@@ -1108,7 +1108,7 @@
           "percent": 2.36
         },
         {
-          "name": "invite-subject",
+          "name": "resend",
           "total_seconds": 1230.049,
           "digital": "0:20:30",
           "decimal": "0.33",
@@ -1130,17 +1130,6 @@
           "percent": 2.04
         },
         {
-          "name": "resend",
-          "total_seconds": 1230.049,
-          "digital": "0:20:30",
-          "decimal": "0.33",
-          "text": "20 mins",
-          "hours": 0,
-          "minutes": 20,
-          "seconds": 30,
-          "percent": 2.04
-        },
-        {
           "name": "promises",
           "total_seconds": 1230.049,
           "digital": "0:20:30",
@@ -1152,194 +1141,18 @@
           "percent": 2.04
         },
         {
-          "name": "location-choice",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
+          "name": "invite-subject",
+          "total_seconds": 1230.049,
+          "digital": "0:20:30",
+          "decimal": "0.33",
+          "text": "20 mins",
           "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "agentic-route-helpers",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "python-recruiter-client",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "inputs-hash",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "global-seen-candidates",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "account-seen-candidates",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
+          "minutes": 20,
+          "seconds": 30,
+          "percent": 2.04
         },
         {
           "name": "types",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "accepted-examples",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "claim-filter",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "db",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "persist",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "pdl",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "job-route-access",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "widen-offer",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "filter-schema",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "session",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "agentic-search-store",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "extended-search-choice",
           "total_seconds": 1140.876,
           "digital": "0:19:00",
           "decimal": "0.32",
@@ -1361,29 +1174,7 @@
           "percent": 1.89
         },
         {
-          "name": "credit-budget",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
           "name": "store",
-          "total_seconds": 1140.876,
-          "digital": "0:19:00",
-          "decimal": "0.32",
-          "text": "19 mins",
-          "hours": 0,
-          "minutes": 19,
-          "seconds": 0,
-          "percent": 1.89
-        },
-        {
-          "name": "profile-count",
           "total_seconds": 1140.876,
           "digital": "0:19:00",
           "decimal": "0.32",
@@ -1405,7 +1196,51 @@
           "percent": 1.89
         },
         {
-          "name": "credit-guard",
+          "name": "job-route-access",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "profile-count",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "location-choice",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "persist",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "widen-offer",
           "total_seconds": 1140.876,
           "digital": "0:19:00",
           "decimal": "0.32",
@@ -1438,6 +1273,171 @@
           "percent": 1.89
         },
         {
+          "name": "pdl",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "filter-schema",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "claim-filter",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "credit-budget",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "inputs-hash",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "agentic-search-store",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "session",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "account-seen-candidates",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "agentic-route-helpers",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "db",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "credit-guard",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "python-recruiter-client",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "accepted-examples",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "global-seen-candidates",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
+          "name": "extended-search-choice",
+          "total_seconds": 1140.876,
+          "digital": "0:19:00",
+          "decimal": "0.32",
+          "text": "19 mins",
+          "hours": 0,
+          "minutes": 19,
+          "seconds": 0,
+          "percent": 1.89
+        },
+        {
           "name": "lib",
           "total_seconds": 924.06,
           "digital": "0:15:24",
@@ -1449,7 +1449,7 @@
           "percent": 1.53
         },
         {
-          "name": "node:net",
+          "name": "node:readline",
           "total_seconds": 626.858,
           "digital": "0:10:26",
           "decimal": "0.17",
@@ -1460,7 +1460,7 @@
           "percent": 1.04
         },
         {
-          "name": "node:readline",
+          "name": "node:net",
           "total_seconds": 626.858,
           "digital": "0:10:26",
           "decimal": "0.17",
@@ -1526,29 +1526,29 @@
           "percent": 0.26
         },
         {
+          "name": "state",
+          "total_seconds": 157.227,
+          "digital": "0:02:37",
+          "decimal": "0.03",
+          "text": "2 mins",
+          "hours": 0,
+          "minutes": 2,
+          "seconds": 37,
+          "percent": 0.26
+        },
+        {
+          "name": "LanguageProvider",
+          "total_seconds": 157.227,
+          "digital": "0:02:37",
+          "decimal": "0.03",
+          "text": "2 mins",
+          "hours": 0,
+          "minutes": 2,
+          "seconds": 37,
+          "percent": 0.26
+        },
+        {
           "name": "format",
-          "total_seconds": 157.227,
-          "digital": "0:02:37",
-          "decimal": "0.03",
-          "text": "2 mins",
-          "hours": 0,
-          "minutes": 2,
-          "seconds": 37,
-          "percent": 0.26
-        },
-        {
-          "name": "query",
-          "total_seconds": 157.227,
-          "digital": "0:02:37",
-          "decimal": "0.03",
-          "text": "2 mins",
-          "hours": 0,
-          "minutes": 2,
-          "seconds": 37,
-          "percent": 0.26
-        },
-        {
-          "name": "expo-router",
           "total_seconds": 157.227,
           "digital": "0:02:37",
           "decimal": "0.03",
@@ -1570,7 +1570,7 @@
           "percent": 0.26
         },
         {
-          "name": "react-native",
+          "name": "expo-router",
           "total_seconds": 157.227,
           "digital": "0:02:37",
           "decimal": "0.03",
@@ -1581,7 +1581,7 @@
           "percent": 0.26
         },
         {
-          "name": "state",
+          "name": "react-native",
           "total_seconds": 157.227,
           "digital": "0:02:37",
           "decimal": "0.03",
@@ -1603,7 +1603,7 @@
           "percent": 0.26
         },
         {
-          "name": "ui",
+          "name": "query",
           "total_seconds": 157.227,
           "digital": "0:02:37",
           "decimal": "0.03",
@@ -1614,7 +1614,7 @@
           "percent": 0.26
         },
         {
-          "name": "LanguageProvider",
+          "name": "ui",
           "total_seconds": 157.227,
           "digital": "0:02:37",
           "decimal": "0.03",
@@ -1669,7 +1669,7 @@
           "percent": 0.04
         },
         {
-          "name": "typing",
+          "name": "pydantic",
           "total_seconds": 0.0,
           "digital": "0:00:00",
           "decimal": "0.00",
@@ -1680,7 +1680,7 @@
           "percent": 0.0
         },
         {
-          "name": "pipeline",
+          "name": "typing",
           "total_seconds": 0.0,
           "digital": "0:00:00",
           "decimal": "0.00",
@@ -1702,7 +1702,7 @@
           "percent": 0.0
         },
         {
-          "name": "pydantic",
+          "name": "pipeline",
           "total_seconds": 0.0,
           "digital": "0:00:00",
           "decimal": "0.00",
@@ -2462,7 +2462,7 @@
           "percent": 2.07
         },
         {
-          "name": "operator",
+          "name": "langchain_core",
           "total_seconds": 996.932,
           "digital": "0:16:36",
           "decimal": "0.27",
@@ -2484,7 +2484,7 @@
           "percent": 1.88
         },
         {
-          "name": "langchain_core",
+          "name": "operator",
           "total_seconds": 996.932,
           "digital": "0:16:36",
           "decimal": "0.27",
@@ -2572,7 +2572,7 @@
           "percent": 1.34
         },
         {
-          "name": "unittest",
+          "name": "subprocess",
           "total_seconds": 611.016,
           "digital": "0:10:11",
           "decimal": "0.17",
@@ -2583,7 +2583,7 @@
           "percent": 1.15
         },
         {
-          "name": "subprocess",
+          "name": "unittest",
           "total_seconds": 611.016,
           "digital": "0:10:11",
           "decimal": "0.17",
@@ -2605,7 +2605,7 @@
           "percent": 1.15
         },
         {
-          "name": "exc",
+          "name": "fastapi",
           "total_seconds": 606.62,
           "digital": "0:10:06",
           "decimal": "0.17",
@@ -2627,7 +2627,7 @@
           "percent": 1.14
         },
         {
-          "name": "fastapi",
+          "name": "exc",
           "total_seconds": 606.62,
           "digital": "0:10:06",
           "decimal": "0.17",
@@ -2649,7 +2649,7 @@
           "percent": 1.1
         },
         {
-          "name": "system-prompt",
+          "name": "model",
           "total_seconds": 580.887,
           "digital": "0:09:40",
           "decimal": "0.15",
@@ -2660,7 +2660,7 @@
           "percent": 1.1
         },
         {
-          "name": "model",
+          "name": "ai",
           "total_seconds": 580.887,
           "digital": "0:09:40",
           "decimal": "0.15",
@@ -2682,7 +2682,7 @@
           "percent": 1.1
         },
         {
-          "name": "ai",
+          "name": "system-prompt",
           "total_seconds": 580.887,
           "digital": "0:09:40",
           "decimal": "0.15",
@@ -2770,7 +2770,7 @@
           "percent": 0.27
         },
         {
-          "name": "node:url",
+          "name": "..",
           "total_seconds": 140.464,
           "digital": "0:02:20",
           "decimal": "0.03",
@@ -2781,7 +2781,7 @@
           "percent": 0.27
         },
         {
-          "name": "..",
+          "name": "node:url",
           "total_seconds": 140.464,
           "digital": "0:02:20",
           "decimal": "0.03",
@@ -2836,6 +2836,17 @@
           "percent": 0.03
         },
         {
+          "name": "crypto",
+          "total_seconds": 4.839,
+          "digital": "0:00:04",
+          "decimal": "0.00",
+          "text": "4 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 4,
+          "percent": 0.01
+        },
+        {
           "name": "genai",
           "total_seconds": 4.839,
           "digital": "0:00:04",
@@ -2847,15 +2858,15 @@
           "percent": 0.01
         },
         {
-          "name": "crypto",
-          "total_seconds": 4.839,
-          "digital": "0:00:04",
+          "name": "scraper",
+          "total_seconds": 0.479,
+          "digital": "0:00:00",
           "decimal": "0.00",
-          "text": "4 secs",
+          "text": "0 secs",
           "hours": 0,
           "minutes": 0,
-          "seconds": 4,
-          "percent": 0.01
+          "seconds": 0,
+          "percent": 0.0
         },
         {
           "name": "google",
@@ -2869,8 +2880,8 @@
           "percent": 0.0
         },
         {
-          "name": "scraper",
-          "total_seconds": 0.479,
+          "name": "interpret-free-text",
+          "total_seconds": 0.0,
           "digital": "0:00:00",
           "decimal": "0.00",
           "text": "0 secs",
@@ -2892,17 +2903,6 @@
         },
         {
           "name": "questions",
-          "total_seconds": 0.0,
-          "digital": "0:00:00",
-          "decimal": "0.00",
-          "text": "0 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 0,
-          "percent": 0.0
-        },
-        {
-          "name": "interpret-free-text",
           "total_seconds": 0.0,
           "digital": "0:00:00",
           "decimal": "0.00",
@@ -2943,6 +2943,7 @@
           "ai_output_tokens": 224216,
           "ai_prompt_length_sum": 128138,
           "ai_prompt_events_total": 16,
+          "color": null,
           "ai_model_costs": {
             "Opus": 23.619089
           },
@@ -2987,6 +2988,7 @@
           "ai_output_tokens": 106162,
           "ai_prompt_length_sum": 2232,
           "ai_prompt_events_total": 5,
+          "color": null,
           "ai_model_costs": {
             "Opus": 5.766203,
             "GPT": 8.116773
@@ -3039,6 +3041,7 @@
           "ai_output_tokens": 92155,
           "ai_prompt_length_sum": 3134,
           "ai_prompt_events_total": 5,
+          "color": null,
           "ai_model_costs": {
             "Opus": 3.836108,
             "GPT": 5.310958
@@ -3089,6 +3092,7 @@
           "ai_output_tokens": 235,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.061589
           },
@@ -3421,7 +3425,7 @@
           "percent": 11.82
         },
         {
-          "name": "typing",
+          "name": "models",
           "total_seconds": 1580.864,
           "digital": "0:26:20",
           "decimal": "0.43",
@@ -3465,7 +3469,7 @@
           "percent": 11.82
         },
         {
-          "name": "models",
+          "name": "typing",
           "total_seconds": 1580.864,
           "digital": "0:26:20",
           "decimal": "0.43",
@@ -4234,17 +4238,6 @@
           "percent": 9.64
         },
         {
-          "name": "kit",
-          "total_seconds": 2904.531,
-          "digital": "0:48:24",
-          "decimal": "0.80",
-          "text": "48 mins",
-          "hours": 0,
-          "minutes": 48,
-          "seconds": 24,
-          "percent": 8.7
-        },
-        {
           "name": "remotion",
           "total_seconds": 2904.531,
           "digital": "0:48:24",
@@ -4267,7 +4260,18 @@
           "percent": 8.7
         },
         {
-          "name": "kit9",
+          "name": "kit",
+          "total_seconds": 2904.531,
+          "digital": "0:48:24",
+          "decimal": "0.80",
+          "text": "48 mins",
+          "hours": 0,
+          "minutes": 48,
+          "seconds": 24,
+          "percent": 8.7
+        },
+        {
+          "name": "data10",
           "total_seconds": 2037.787,
           "digital": "0:33:57",
           "decimal": "0.55",
@@ -4278,7 +4282,7 @@
           "percent": 6.1
         },
         {
-          "name": "data10",
+          "name": "kit9",
           "total_seconds": 2037.787,
           "digital": "0:33:57",
           "decimal": "0.55",
@@ -4410,7 +4414,7 @@
           "percent": 1.31
         },
         {
-          "name": "profile",
+          "name": "catalogue",
           "total_seconds": 365.18,
           "digital": "0:06:05",
           "decimal": "0.10",
@@ -4421,7 +4425,7 @@
           "percent": 1.09
         },
         {
-          "name": "catalogue",
+          "name": "profile",
           "total_seconds": 365.18,
           "digital": "0:06:05",
           "decimal": "0.10",
@@ -4476,6 +4480,28 @@
           "percent": 0.95
         },
         {
+          "name": "app-shell",
+          "total_seconds": 316.016,
+          "digital": "0:05:16",
+          "decimal": "0.08",
+          "text": "5 mins",
+          "hours": 0,
+          "minutes": 5,
+          "seconds": 16,
+          "percent": 0.95
+        },
+        {
+          "name": "server-auth",
+          "total_seconds": 316.016,
+          "digital": "0:05:16",
+          "decimal": "0.08",
+          "text": "5 mins",
+          "hours": 0,
+          "minutes": 5,
+          "seconds": 16,
+          "percent": 0.95
+        },
+        {
           "name": "headers",
           "total_seconds": 316.016,
           "digital": "0:05:16",
@@ -4487,7 +4513,7 @@
           "percent": 0.95
         },
         {
-          "name": "app-user",
+          "name": "cookies",
           "total_seconds": 316.016,
           "digital": "0:05:16",
           "decimal": "0.08",
@@ -4520,29 +4546,7 @@
           "percent": 0.95
         },
         {
-          "name": "server-auth",
-          "total_seconds": 316.016,
-          "digital": "0:05:16",
-          "decimal": "0.08",
-          "text": "5 mins",
-          "hours": 0,
-          "minutes": 5,
-          "seconds": 16,
-          "percent": 0.95
-        },
-        {
-          "name": "app-shell",
-          "total_seconds": 316.016,
-          "digital": "0:05:16",
-          "decimal": "0.08",
-          "text": "5 mins",
-          "hours": 0,
-          "minutes": 5,
-          "seconds": 16,
-          "percent": 0.95
-        },
-        {
-          "name": "cookies",
+          "name": "app-user",
           "total_seconds": 316.016,
           "digital": "0:05:16",
           "decimal": "0.08",
@@ -4630,7 +4634,7 @@
           "percent": 0.34
         },
         {
-          "name": "table-ownership",
+          "name": "drizzle-kit",
           "total_seconds": 70.907,
           "digital": "0:01:10",
           "decimal": "0.02",
@@ -4641,7 +4645,7 @@
           "percent": 0.21
         },
         {
-          "name": "drizzle-kit",
+          "name": "table-ownership",
           "total_seconds": 70.907,
           "digital": "0:01:10",
           "decimal": "0.02",
@@ -4663,7 +4667,7 @@
           "percent": 0.14
         },
         {
-          "name": "config",
+          "name": "soldier",
           "total_seconds": 46.635,
           "digital": "0:00:46",
           "decimal": "0.00",
@@ -4685,7 +4689,7 @@
           "percent": 0.14
         },
         {
-          "name": "soldier",
+          "name": "config",
           "total_seconds": 46.635,
           "digital": "0:00:46",
           "decimal": "0.00",
@@ -4696,183 +4700,7 @@
           "percent": 0.14
         },
         {
-          "name": "howto",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "social",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "rooms",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "emotewheel",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "audio",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "input",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "latin-400",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "style",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "guard",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "rating",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "rank",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "latin-600",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
           "name": "latin-500",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "pixi",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "settings",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "locker",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "connection",
           "total_seconds": 46.633,
           "digital": "0:00:46",
           "decimal": "0.00",
@@ -4894,17 +4722,6 @@
           "percent": 0.14
         },
         {
-          "name": "font",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
           "name": "lobby",
           "total_seconds": 46.633,
           "digital": "0:00:46",
@@ -4916,7 +4733,7 @@
           "percent": 0.14
         },
         {
-          "name": "regions",
+          "name": "rank",
           "total_seconds": 46.633,
           "digital": "0:00:46",
           "decimal": "0.00",
@@ -4927,7 +4744,7 @@
           "percent": 0.14
         },
         {
-          "name": "hud",
+          "name": "map",
           "total_seconds": 46.633,
           "digital": "0:00:46",
           "decimal": "0.00",
@@ -4938,7 +4755,7 @@
           "percent": 0.14
         },
         {
-          "name": "stickers",
+          "name": "rooms",
           "total_seconds": 46.633,
           "digital": "0:00:46",
           "decimal": "0.00",
@@ -4949,29 +4766,7 @@
           "percent": 0.14
         },
         {
-          "name": "weapons",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "timesync",
-          "total_seconds": 46.633,
-          "digital": "0:00:46",
-          "decimal": "0.00",
-          "text": "46 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 46,
-          "percent": 0.14
-        },
-        {
-          "name": "game",
+          "name": "howto",
           "total_seconds": 46.633,
           "digital": "0:00:46",
           "decimal": "0.00",
@@ -4993,7 +4788,216 @@
           "percent": 0.14
         },
         {
-          "name": "map",
+          "name": "connection",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "hud",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "game",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "latin-600",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "settings",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "pixi",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "timesync",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "weapons",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "stickers",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "audio",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "locker",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "style",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "latin-400",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "guard",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "emotewheel",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "regions",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "rating",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "social",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "font",
+          "total_seconds": 46.633,
+          "digital": "0:00:46",
+          "decimal": "0.00",
+          "text": "46 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 46,
+          "percent": 0.14
+        },
+        {
+          "name": "input",
           "total_seconds": 46.633,
           "digital": "0:00:46",
           "decimal": "0.00",
@@ -5089,6 +5093,7 @@
           "ai_output_tokens": 320601,
           "ai_prompt_length_sum": 72961,
           "ai_prompt_events_total": 11,
+          "color": null,
           "ai_model_costs": {
             "Opus": 19.148358
           },
@@ -5132,6 +5137,7 @@
           "ai_output_tokens": 20837,
           "ai_prompt_length_sum": 409,
           "ai_prompt_events_total": 8,
+          "color": null,
           "ai_model_costs": {
             "Opus": 1.337258
           },
@@ -5173,6 +5179,7 @@
           "ai_output_tokens": 119766,
           "ai_prompt_length_sum": 74105,
           "ai_prompt_events_total": 7,
+          "color": null,
           "ai_model_costs": {
             "Opus": 7.015407
           },
@@ -5214,6 +5221,7 @@
           "ai_output_tokens": 39752,
           "ai_prompt_length_sum": 1122,
           "ai_prompt_events_total": 7,
+          "color": null,
           "ai_model_costs": {
             "Opus": 1.24111,
             "GPT": 8.544981
@@ -5274,6 +5282,7 @@
           "ai_output_tokens": 16832,
           "ai_prompt_length_sum": 671,
           "ai_prompt_events_total": 5,
+          "color": null,
           "ai_model_costs": {
             "GPT": 1.625182,
             "Opus": 1.791714
@@ -5326,6 +5335,7 @@
           "ai_output_tokens": 65109,
           "ai_prompt_length_sum": 189,
           "ai_prompt_events_total": 3,
+          "color": null,
           "ai_model_costs": {
             "Opus": 3.340684
           },
@@ -5367,6 +5377,7 @@
           "ai_output_tokens": 15320,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.924544
           },
@@ -5408,6 +5419,7 @@
           "ai_output_tokens": 9728,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.828394
           },
@@ -5449,6 +5461,7 @@
           "ai_output_tokens": 5389,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.462429
           },
@@ -5490,6 +5503,7 @@
           "ai_output_tokens": 2223,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.12771
           },
@@ -5531,6 +5545,7 @@
           "ai_output_tokens": 6365,
           "ai_prompt_length_sum": 12556,
           "ai_prompt_events_total": 2,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.29942
           },
@@ -5572,6 +5587,7 @@
           "ai_output_tokens": 4991,
           "ai_prompt_length_sum": 16886,
           "ai_prompt_events_total": 3,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.410694
           },
@@ -5613,6 +5629,7 @@
           "ai_output_tokens": 0,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {},
           "ai_model_breakdown": [
             {
@@ -5652,6 +5669,7 @@
           "ai_output_tokens": 2270,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.262174
           },
@@ -5693,6 +5711,7 @@
           "ai_output_tokens": 2418,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.274896
           },
@@ -5734,6 +5753,7 @@
           "ai_output_tokens": 2292,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.224486
           },
@@ -5775,6 +5795,7 @@
           "ai_output_tokens": 3883,
           "ai_prompt_length_sum": 44,
           "ai_prompt_events_total": 1,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.17436
           },
@@ -5816,6 +5837,7 @@
           "ai_output_tokens": 6254,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.727306
           },
@@ -5857,6 +5879,7 @@
           "ai_output_tokens": 0,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {},
           "ai_model_breakdown": [
             {
@@ -5896,6 +5919,7 @@
           "ai_output_tokens": 0,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {},
           "ai_model_breakdown": [
             {
@@ -5935,6 +5959,7 @@
           "ai_output_tokens": 1675,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.182918
           },
@@ -5976,6 +6001,7 @@
           "ai_output_tokens": 1550,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {
             "Opus": 0.137509
           },
@@ -6017,6 +6043,7 @@
           "ai_output_tokens": 0,
           "ai_prompt_length_sum": 0,
           "ai_prompt_events_total": 0,
+          "color": null,
           "ai_model_costs": {},
           "ai_model_breakdown": [
             {
@@ -6054,35 +6081,35 @@
     },
     {
       "grand_total": {
-        "hours": 6,
-        "minutes": 6,
-        "total_seconds": 22002.14,
-        "digital": "6:06",
-        "decimal": "6.10",
-        "text": "6 hrs 6 mins",
+        "hours": 7,
+        "minutes": 57,
+        "total_seconds": 28639.023,
+        "digital": "7:57",
+        "decimal": "7.95",
+        "text": "7 hrs 57 mins",
         "ai_additions": 0,
         "ai_deletions": 0,
         "human_additions": 0,
         "human_deletions": 0,
         "ai_model_line_changes": {},
-        "ai_input_tokens": 2612281,
-        "ai_cached_input_tokens": 84021252,
-        "ai_output_tokens": 706720,
-        "ai_prompt_length_sum": 182784,
-        "ai_prompt_events_total": 11,
-        "ai_sessions": 3,
+        "ai_input_tokens": 3854741,
+        "ai_cached_input_tokens": 108118216,
+        "ai_output_tokens": 965567,
+        "ai_prompt_length_sum": 234151,
+        "ai_prompt_events_total": 24,
+        "ai_sessions": 6,
         "ai_model_costs": {
-          "Opus": 41.353999,
+          "Opus": 56.320169,
           "Haiku": 0.000863
         },
         "ai_model_breakdown": [
           {
             "name": "Opus",
             "lines": 0,
-            "cost": 41.353999,
-            "input_tokens": 2606149,
-            "output_tokens": 706295,
-            "cached_input_tokens": 84017502
+            "cost": 56.320169,
+            "input_tokens": 3848609,
+            "output_tokens": 965142,
+            "cached_input_tokens": 108114466
           },
           {
             "name": "Haiku",
@@ -6093,12 +6120,12 @@
             "cached_input_tokens": 3750
           }
         ],
-        "ai_model_total_cost": 41.354862000000004,
-        "ai_prompt_length_avg": 16617,
+        "ai_model_total_cost": 56.321032,
+        "ai_prompt_length_avg": 9756,
         "ai_prompt_events_avg_per_session": 4,
         "ai_prompt_events_median_per_session": 2,
-        "ai_prompt_length_avg_per_session": 10457,
-        "ai_prompt_length_median_per_session": 7225
+        "ai_prompt_length_avg_per_session": 5804,
+        "ai_prompt_length_median_per_session": 5216
       },
       "range": {
         "start": "2026-12-24T18:30:00Z",
@@ -6110,30 +6137,30 @@
       "projects": [
         {
           "name": "ThrustLine-issue-40",
-          "total_seconds": 7327.968,
+          "total_seconds": 8630.661,
           "ai_additions": 0,
           "ai_deletions": 0,
           "human_additions": 0,
           "human_deletions": 0,
           "ai_model_line_changes": {},
-          "ai_input_tokens": 246945,
-          "ai_cached_input_tokens": 13851021,
-          "ai_output_tokens": 105185,
-          "ai_prompt_length_sum": 0,
-          "ai_prompt_events_total": 0,
+          "ai_input_tokens": 465395,
+          "ai_cached_input_tokens": 18833376,
+          "ai_output_tokens": 130193,
+          "ai_prompt_length_sum": 1433,
+          "ai_prompt_events_total": 3,
           "color": null,
           "ai_model_costs": {
-            "Opus": 5.827905,
+            "Opus": 8.198335,
             "Haiku": 0.000863
           },
           "ai_model_breakdown": [
             {
               "name": "Opus",
               "lines": 0,
-              "cost": 5.827905,
-              "input_tokens": 240813,
-              "output_tokens": 104760,
-              "cached_input_tokens": 13847271
+              "cost": 8.198335,
+              "input_tokens": 459263,
+              "output_tokens": 129768,
+              "cached_input_tokens": 18829626
             },
             {
               "name": "Haiku",
@@ -6144,20 +6171,62 @@
               "cached_input_tokens": 3750
             }
           ],
-          "ai_model_total_cost": 5.828768,
-          "ai_prompt_length_avg": 0,
-          "ai_prompt_length_avg_per_session": 0,
-          "ai_prompt_length_median_per_session": 0,
-          "ai_prompt_events_avg_per_session": 0,
-          "ai_prompt_events_median_per_session": 0,
+          "ai_model_total_cost": 8.199198,
+          "ai_prompt_length_avg": 478,
+          "ai_prompt_length_avg_per_session": 478,
+          "ai_prompt_length_median_per_session": 478,
+          "ai_prompt_events_avg_per_session": 3,
+          "ai_prompt_events_median_per_session": 3,
           "ai_sessions": 1,
-          "digital": "2:02:07",
-          "decimal": "2.03",
-          "text": "2 hrs 2 mins",
+          "digital": "2:23:50",
+          "decimal": "2.38",
+          "text": "2 hrs 23 mins",
           "hours": 2,
-          "minutes": 2,
-          "seconds": 7,
-          "percent": 33.31
+          "minutes": 23,
+          "seconds": 50,
+          "percent": 30.14
+        },
+        {
+          "name": "Public Repository",
+          "total_seconds": 5425.601,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 540056,
+          "ai_cached_input_tokens": 22236084,
+          "ai_output_tokens": 164869,
+          "ai_prompt_length_sum": 61649,
+          "ai_prompt_events_total": 4,
+          "color": null,
+          "ai_model_costs": {
+            "Opus": 9.904821
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 9.904821,
+              "input_tokens": 540056,
+              "output_tokens": 164869,
+              "cached_input_tokens": 22236084
+            }
+          ],
+          "ai_model_total_cost": 9.904821,
+          "ai_prompt_length_avg": 15412,
+          "ai_prompt_length_avg_per_session": 15412,
+          "ai_prompt_length_median_per_session": 15412,
+          "ai_prompt_events_avg_per_session": 4,
+          "ai_prompt_events_median_per_session": 4,
+          "ai_sessions": 1,
+          "digital": "1:30:25",
+          "decimal": "1.50",
+          "text": "1 hr 30 mins",
+          "hours": 1,
+          "minutes": 30,
+          "seconds": 25,
+          "percent": 18.94
         },
         {
           "name": "ThrustLine",
@@ -6199,49 +6268,49 @@
           "hours": 1,
           "minutes": 26,
           "seconds": 59,
-          "percent": 23.72
+          "percent": 18.22
         },
         {
-          "name": "Public Repository",
-          "total_seconds": 4680.654,
+          "name": "ALPHA",
+          "total_seconds": 2752.652,
           "ai_additions": 0,
           "ai_deletions": 0,
           "human_additions": 0,
           "human_deletions": 0,
           "ai_model_line_changes": {},
-          "ai_input_tokens": 484398,
-          "ai_cached_input_tokens": 21426991,
-          "ai_output_tokens": 158550,
-          "ai_prompt_length_sum": 61641,
-          "ai_prompt_events_total": 3,
+          "ai_input_tokens": 440129,
+          "ai_cached_input_tokens": 9154597,
+          "ai_output_tokens": 108692,
+          "ai_prompt_length_sum": 23668,
+          "ai_prompt_events_total": 5,
           "color": null,
           "ai_model_costs": {
-            "Opus": 9.393991
+            "Opus": 5.765275
           },
           "ai_model_breakdown": [
             {
               "name": "Opus",
               "lines": 0,
-              "cost": 9.393991,
-              "input_tokens": 484398,
-              "output_tokens": 158550,
-              "cached_input_tokens": 21426991
+              "cost": 5.765275,
+              "input_tokens": 440129,
+              "output_tokens": 108692,
+              "cached_input_tokens": 9154597
             }
           ],
-          "ai_model_total_cost": 9.393991,
-          "ai_prompt_length_avg": 20547,
-          "ai_prompt_length_avg_per_session": 20547,
-          "ai_prompt_length_median_per_session": 20547,
-          "ai_prompt_events_avg_per_session": 3,
-          "ai_prompt_events_median_per_session": 3,
+          "ai_model_total_cost": 5.765275,
+          "ai_prompt_length_avg": 4734,
+          "ai_prompt_length_avg_per_session": 4734,
+          "ai_prompt_length_median_per_session": 4734,
+          "ai_prompt_events_avg_per_session": 5,
+          "ai_prompt_events_median_per_session": 5,
           "ai_sessions": 1,
-          "digital": "1:18:00",
-          "decimal": "1.30",
-          "text": "1 hr 18 mins",
-          "hours": 1,
-          "minutes": 18,
-          "seconds": 0,
-          "percent": 21.27
+          "digital": "0:45:52",
+          "decimal": "0.75",
+          "text": "45 mins",
+          "hours": 0,
+          "minutes": 45,
+          "seconds": 52,
+          "percent": 9.61
         },
         {
           "name": "Serenity",
@@ -6283,7 +6352,7 @@
           "hours": 0,
           "minutes": 17,
           "seconds": 50,
-          "percent": 4.87
+          "percent": 3.74
         },
         {
           "name": "Loop",
@@ -6325,7 +6394,7 @@
           "hours": 0,
           "minutes": 16,
           "seconds": 30,
-          "percent": 4.5
+          "percent": 3.46
         },
         {
           "name": "weekly_agent",
@@ -6367,7 +6436,91 @@
           "hours": 0,
           "minutes": 13,
           "seconds": 19,
-          "percent": 3.63
+          "percent": 2.79
+        },
+        {
+          "name": "Alpha-ATS",
+          "total_seconds": 784.586,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 224489,
+          "ai_cached_input_tokens": 1865177,
+          "ai_output_tokens": 22503,
+          "ai_prompt_length_sum": 3208,
+          "ai_prompt_events_total": 1,
+          "color": null,
+          "ai_model_costs": {
+            "Opus": 1.72105
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 1.72105,
+              "input_tokens": 224489,
+              "output_tokens": 22503,
+              "cached_input_tokens": 1865177
+            }
+          ],
+          "ai_model_total_cost": 1.72105,
+          "ai_prompt_length_avg": 3208,
+          "ai_prompt_length_avg_per_session": 3208,
+          "ai_prompt_length_median_per_session": 3208,
+          "ai_prompt_events_avg_per_session": 1,
+          "ai_prompt_events_median_per_session": 1,
+          "ai_sessions": 1,
+          "digital": "0:13:04",
+          "decimal": "0.22",
+          "text": "13 mins",
+          "hours": 0,
+          "minutes": 13,
+          "seconds": 4,
+          "percent": 2.74
+        },
+        {
+          "name": "OwnGym",
+          "total_seconds": 616.84,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 266947,
+          "ai_cached_input_tokens": 3499139,
+          "ai_output_tokens": 23223,
+          "ai_prompt_length_sum": 282,
+          "ai_prompt_events_total": 3,
+          "color": null,
+          "ai_model_costs": {
+            "Opus": 2.232075
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 2.232075,
+              "input_tokens": 266947,
+              "output_tokens": 23223,
+              "cached_input_tokens": 3499139
+            }
+          ],
+          "ai_model_total_cost": 2.232075,
+          "ai_prompt_length_avg": 94,
+          "ai_prompt_length_avg_per_session": 94,
+          "ai_prompt_length_median_per_session": 94,
+          "ai_prompt_events_avg_per_session": 3,
+          "ai_prompt_events_median_per_session": 3,
+          "ai_sessions": 1,
+          "digital": "0:10:16",
+          "decimal": "0.17",
+          "text": "10 mins",
+          "hours": 0,
+          "minutes": 10,
+          "seconds": 16,
+          "percent": 2.15
         },
         {
           "name": "Yt_automation",
@@ -6409,7 +6562,7 @@
           "hours": 0,
           "minutes": 9,
           "seconds": 55,
-          "percent": 2.71
+          "percent": 2.08
         },
         {
           "name": "lofficine-oryntia",
@@ -6451,49 +6604,49 @@
           "hours": 0,
           "minutes": 6,
           "seconds": 39,
-          "percent": 1.82
+          "percent": 1.39
         },
         {
-          "name": "OwnGym",
-          "total_seconds": 308.486,
+          "name": "alphanext-astro",
+          "total_seconds": 380.096,
           "ai_additions": 0,
           "ai_deletions": 0,
           "human_additions": 0,
           "human_deletions": 0,
           "ai_model_line_changes": {},
-          "ai_input_tokens": 234117,
-          "ai_cached_input_tokens": 1360064,
-          "ai_output_tokens": 11411,
-          "ai_prompt_length_sum": 274,
-          "ai_prompt_events_total": 2,
+          "ai_input_tokens": 131248,
+          "ai_cached_input_tokens": 2319401,
+          "ai_output_tokens": 54580,
+          "ai_prompt_length_sum": 21716,
+          "ai_prompt_events_total": 1,
           "color": null,
           "ai_model_costs": {
-            "Opus": 1.436701
+            "Opus": 2.080473
           },
           "ai_model_breakdown": [
             {
               "name": "Opus",
               "lines": 0,
-              "cost": 1.436701,
-              "input_tokens": 234117,
-              "output_tokens": 11411,
-              "cached_input_tokens": 1360064
+              "cost": 2.080473,
+              "input_tokens": 131248,
+              "output_tokens": 54580,
+              "cached_input_tokens": 2319401
             }
           ],
-          "ai_model_total_cost": 1.436701,
-          "ai_prompt_length_avg": 137,
-          "ai_prompt_length_avg_per_session": 137,
-          "ai_prompt_length_median_per_session": 137,
-          "ai_prompt_events_avg_per_session": 2,
-          "ai_prompt_events_median_per_session": 2,
+          "ai_model_total_cost": 2.080473,
+          "ai_prompt_length_avg": 21716,
+          "ai_prompt_length_avg_per_session": 21716,
+          "ai_prompt_length_median_per_session": 21716,
+          "ai_prompt_events_avg_per_session": 1,
+          "ai_prompt_events_median_per_session": 1,
           "ai_sessions": 1,
-          "digital": "0:05:08",
-          "decimal": "0.08",
-          "text": "5 mins",
+          "digital": "0:06:20",
+          "decimal": "0.10",
+          "text": "6 mins",
           "hours": 0,
-          "minutes": 5,
-          "seconds": 8,
-          "percent": 1.4
+          "minutes": 6,
+          "seconds": 20,
+          "percent": 1.33
         },
         {
           "name": "Snake_Food",
@@ -6535,7 +6688,49 @@
           "hours": 0,
           "minutes": 4,
           "seconds": 52,
-          "percent": 1.33
+          "percent": 1.02
+        },
+        {
+          "name": "src",
+          "total_seconds": 225.843,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 90405,
+          "ai_cached_input_tokens": 2028049,
+          "ai_output_tokens": 25458,
+          "ai_prompt_length_sum": 0,
+          "ai_prompt_events_total": 0,
+          "color": null,
+          "ai_model_costs": {
+            "Opus": 1.27639
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 1.27639,
+              "input_tokens": 90405,
+              "output_tokens": 25458,
+              "cached_input_tokens": 2028049
+            }
+          ],
+          "ai_model_total_cost": 1.27639,
+          "ai_prompt_length_avg": 0,
+          "ai_prompt_length_avg_per_session": 0,
+          "ai_prompt_length_median_per_session": 0,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 1,
+          "digital": "0:03:45",
+          "decimal": "0.05",
+          "text": "3 mins",
+          "hours": 0,
+          "minutes": 3,
+          "seconds": 45,
+          "percent": 0.79
         },
         {
           "name": "Bullet",
@@ -6577,7 +6772,49 @@
           "hours": 0,
           "minutes": 3,
           "seconds": 17,
-          "percent": 0.9
+          "percent": 0.69
+        },
+        {
+          "name": "2026_Recap",
+          "total_seconds": 95.91,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 24177,
+          "ai_cached_input_tokens": 22674,
+          "ai_output_tokens": 563,
+          "ai_prompt_length_sum": 1326,
+          "ai_prompt_events_total": 1,
+          "color": null,
+          "ai_model_costs": {
+            "Opus": 0.112503
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 0.112503,
+              "input_tokens": 24177,
+              "output_tokens": 563,
+              "cached_input_tokens": 22674
+            }
+          ],
+          "ai_model_total_cost": 0.112503,
+          "ai_prompt_length_avg": 1326,
+          "ai_prompt_length_avg_per_session": 1326,
+          "ai_prompt_length_median_per_session": 1326,
+          "ai_prompt_events_avg_per_session": 1,
+          "ai_prompt_events_median_per_session": 1,
+          "ai_sessions": 1,
+          "digital": "0:01:35",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 35,
+          "percent": 0.33
         },
         {
           "name": "Perfume",
@@ -6617,7 +6854,7 @@
           "hours": 0,
           "minutes": 1,
           "seconds": 34,
-          "percent": 0.43
+          "percent": 0.33
         },
         {
           "name": "issue-drafts",
@@ -6659,31 +6896,157 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 25,
-          "percent": 0.11
+          "percent": 0.09
+        },
+        {
+          "name": "index",
+          "total_seconds": 16.635,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 10323,
+          "ai_cached_input_tokens": 312699,
+          "ai_output_tokens": 170,
+          "ai_prompt_length_sum": 0,
+          "ai_prompt_events_total": 0,
+          "color": null,
+          "ai_model_costs": {
+            "Opus": 0.107232
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 0.107232,
+              "input_tokens": 10323,
+              "output_tokens": 170,
+              "cached_input_tokens": 312699
+            }
+          ],
+          "ai_model_total_cost": 0.107232,
+          "ai_prompt_length_avg": 0,
+          "ai_prompt_length_avg_per_session": 0,
+          "ai_prompt_length_median_per_session": 0,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 1,
+          "digital": "0:00:16",
+          "decimal": "0.00",
+          "text": "16 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 16,
+          "percent": 0.06
+        },
+        {
+          "name": "astro",
+          "total_seconds": 13.293,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 10880,
+          "ai_cached_input_tokens": 253344,
+          "ai_output_tokens": 2989,
+          "ai_prompt_length_sum": 0,
+          "ai_prompt_events_total": 0,
+          "color": null,
+          "ai_model_costs": {
+            "Opus": 0.153969
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 0.153969,
+              "input_tokens": 10880,
+              "output_tokens": 2989,
+              "cached_input_tokens": 253344
+            }
+          ],
+          "ai_model_total_cost": 0.153969,
+          "ai_prompt_length_avg": 0,
+          "ai_prompt_length_avg_per_session": 0,
+          "ai_prompt_length_median_per_session": 0,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 1,
+          "digital": "0:00:13",
+          "decimal": "0.00",
+          "text": "13 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 13,
+          "percent": 0.05
+        },
+        {
+          "name": "sections",
+          "total_seconds": 11.874,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 3871,
+          "ai_cached_input_tokens": 210500,
+          "ai_output_tokens": 753,
+          "ai_prompt_length_sum": 0,
+          "ai_prompt_events_total": 0,
+          "color": null,
+          "ai_model_costs": {
+            "Opus": 0.072644
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 0,
+              "cost": 0.072644,
+              "input_tokens": 3871,
+              "output_tokens": 753,
+              "cached_input_tokens": 210500
+            }
+          ],
+          "ai_model_total_cost": 0.072644,
+          "ai_prompt_length_avg": 0,
+          "ai_prompt_length_avg_per_session": 0,
+          "ai_prompt_length_median_per_session": 0,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 1,
+          "digital": "0:00:11",
+          "decimal": "0.00",
+          "text": "11 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 11,
+          "percent": 0.04
         }
       ],
       "languages": [
         {
           "name": "Text",
-          "total_seconds": 12620.818,
-          "digital": "3:30:20",
-          "decimal": "3.50",
-          "text": "3 hrs 30 mins",
-          "hours": 3,
-          "minutes": 30,
-          "seconds": 20,
-          "percent": 57.36
+          "total_seconds": 14575.375,
+          "digital": "4:02:55",
+          "decimal": "4.03",
+          "text": "4 hrs 2 mins",
+          "hours": 4,
+          "minutes": 2,
+          "seconds": 55,
+          "percent": 50.89
         },
         {
           "name": "Other",
-          "total_seconds": 8580.671,
-          "digital": "2:23:00",
-          "decimal": "2.38",
-          "text": "2 hrs 23 mins",
-          "hours": 2,
-          "minutes": 23,
-          "seconds": 0,
-          "percent": 39.0
+          "total_seconds": 12973.777,
+          "digital": "3:36:13",
+          "decimal": "3.60",
+          "text": "3 hrs 36 mins",
+          "hours": 3,
+          "minutes": 36,
+          "seconds": 13,
+          "percent": 45.3
         },
         {
           "name": "CSS",
@@ -6694,50 +7057,72 @@
           "hours": 0,
           "minutes": 13,
           "seconds": 20,
-          "percent": 3.64
+          "percent": 2.8
+        },
+        {
+          "name": "Astro",
+          "total_seconds": 289.22,
+          "digital": "0:04:49",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 49,
+          "percent": 1.01
+        },
+        {
+          "name": "HTML",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
         }
       ],
       "dependencies": [],
       "machines": [
         {
           "name": "Arpans-PC",
-          "total_seconds": 22002.14,
+          "total_seconds": 28639.023,
           "machine_name_id": "abb59c1f-3c14-4b5d-a9e1-5b641d5a3562",
-          "digital": "6:06:42",
-          "decimal": "6.10",
-          "text": "6 hrs 6 mins",
-          "hours": 6,
-          "minutes": 6,
-          "seconds": 42,
+          "digital": "7:57:19",
+          "decimal": "7.95",
+          "text": "7 hrs 57 mins",
+          "hours": 7,
+          "minutes": 57,
+          "seconds": 19,
           "percent": 100.0
         }
       ],
       "editors": [
         {
           "name": "Claude Code",
-          "total_seconds": 22002.14,
+          "total_seconds": 28632.718,
           "ai_additions": 0,
           "ai_deletions": 0,
           "human_additions": 0,
           "human_deletions": 0,
           "ai_model_line_changes": {},
-          "ai_input_tokens": 2612281,
-          "ai_cached_input_tokens": 84021252,
-          "ai_output_tokens": 706720,
-          "ai_prompt_length_sum": 182784,
-          "ai_prompt_events_total": 11,
+          "ai_input_tokens": 3854741,
+          "ai_cached_input_tokens": 108118216,
+          "ai_output_tokens": 965567,
+          "ai_prompt_length_sum": 234151,
+          "ai_prompt_events_total": 24,
           "ai_model_costs": {
-            "Opus": 41.353999,
+            "Opus": 56.320169,
             "Haiku": 0.000863
           },
           "ai_model_breakdown": [
             {
               "name": "Opus",
               "lines": 0,
-              "cost": 41.353999,
-              "input_tokens": 2606149,
-              "output_tokens": 706295,
-              "cached_input_tokens": 84017502
+              "cost": 56.320169,
+              "input_tokens": 3848609,
+              "output_tokens": 965142,
+              "cached_input_tokens": 108114466
             },
             {
               "name": "Haiku",
@@ -6748,45 +7133,75 @@
               "cached_input_tokens": 3750
             }
           ],
-          "ai_model_total_cost": 41.354862000000004,
-          "ai_prompt_length_avg": 16617,
-          "ai_prompt_length_avg_per_session": 10457,
-          "ai_prompt_length_median_per_session": 7225,
+          "ai_model_total_cost": 56.321032,
+          "ai_prompt_length_avg": 9756,
+          "ai_prompt_length_avg_per_session": 5804,
+          "ai_prompt_length_median_per_session": 5216,
           "ai_prompt_events_avg_per_session": 4,
           "ai_prompt_events_median_per_session": 2,
-          "ai_sessions": 3,
-          "digital": "6:06:42",
-          "decimal": "6.10",
-          "text": "6 hrs 6 mins",
-          "hours": 6,
-          "minutes": 6,
-          "seconds": 42,
-          "percent": 100.0
+          "ai_sessions": 6,
+          "digital": "7:57:12",
+          "decimal": "7.95",
+          "text": "7 hrs 57 mins",
+          "hours": 7,
+          "minutes": 57,
+          "seconds": 12,
+          "percent": 99.98
+        },
+        {
+          "name": "VS Code",
+          "total_seconds": 6.305,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 0,
+          "ai_cached_input_tokens": 0,
+          "ai_output_tokens": 0,
+          "ai_prompt_length_sum": 0,
+          "ai_prompt_events_total": 0,
+          "ai_model_costs": {},
+          "ai_model_breakdown": [],
+          "ai_model_total_cost": 0,
+          "ai_prompt_length_avg": 0,
+          "ai_prompt_length_avg_per_session": 0,
+          "ai_prompt_length_median_per_session": 0,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 0,
+          "digital": "0:00:06",
+          "decimal": "0.00",
+          "text": "6 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 6,
+          "percent": 0.02
         }
       ],
       "operating_systems": [
         {
           "name": "Windows",
-          "total_seconds": 22002.14,
-          "digital": "6:06:42",
-          "decimal": "6.10",
-          "text": "6 hrs 6 mins",
-          "hours": 6,
-          "minutes": 6,
-          "seconds": 42,
+          "total_seconds": 28639.023,
+          "digital": "7:57:19",
+          "decimal": "7.95",
+          "text": "7 hrs 57 mins",
+          "hours": 7,
+          "minutes": 57,
+          "seconds": 19,
           "percent": 100.0
         }
       ],
       "categories": [
         {
           "name": "AI Coding",
-          "total_seconds": 22002.14,
-          "digital": "6:06:42",
-          "decimal": "6.10",
-          "text": "6 hrs 6 mins",
-          "hours": 6,
-          "minutes": 6,
-          "seconds": 42,
+          "total_seconds": 28639.023,
+          "digital": "7:57:19",
+          "decimal": "7.95",
+          "text": "7 hrs 57 mins",
+          "hours": 7,
+          "minutes": 57,
+          "seconds": 19,
           "percent": 100.0
         }
       ]
