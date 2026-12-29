@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-29T01:48:42.425184+00:00",
+  "generated_at_utc": "2026-12-29T14:56:02.603686+00:00",
   "wake_up_time": "00:00:11",
   "summary_days": 7,
   "latest_day": "2026-12-29",
-  "total_coding_time": "2 hrs 3 mins",
-  "today_total": "2 hrs 3 mins",
+  "total_coding_time": "7 hrs 4 mins",
+  "today_total": "7 hrs 4 mins",
   "yesterday_total": "3 hrs 14 mins",
-  "this_week_total": "30 hrs 25 mins",
+  "this_week_total": "35 hrs 26 mins",
   "last_week_total": "15 hrs 1 mins",
-  "week_change": "\ud83d\udcc8 102.6%",
+  "week_change": "\ud83d\udcc8 135.9%",
   "daily_hours": [
     4.58,
     4.98,
@@ -16,7 +16,7 @@
     0.69,
     6.93,
     3.23,
-    2.06
+    7.07
   ],
   "daily_labels": [
     "Wed",
@@ -5622,6 +5622,52 @@
       }
     },
     {
+      "languages": [
+        {
+          "name": "Other",
+          "total_seconds": 5289.207,
+          "digital": "1:28:09",
+          "decimal": "1.47",
+          "text": "1 hr 28 mins",
+          "hours": 1,
+          "minutes": 28,
+          "seconds": 9,
+          "percent": 45.44
+        },
+        {
+          "name": "Python",
+          "total_seconds": 4288.873,
+          "digital": "1:11:28",
+          "decimal": "1.18",
+          "text": "1 hr 11 mins",
+          "hours": 1,
+          "minutes": 11,
+          "seconds": 28,
+          "percent": 36.84
+        },
+        {
+          "name": "JavaScript",
+          "total_seconds": 1695.045,
+          "digital": "0:28:15",
+          "decimal": "0.47",
+          "text": "28 mins",
+          "hours": 0,
+          "minutes": 28,
+          "seconds": 15,
+          "percent": 14.56
+        },
+        {
+          "name": "HTML",
+          "total_seconds": 367.762,
+          "digital": "0:06:07",
+          "decimal": "0.10",
+          "text": "6 mins",
+          "hours": 0,
+          "minutes": 6,
+          "seconds": 7,
+          "percent": 3.16
+        }
+      ],
       "grand_total": {
         "hours": 3,
         "minutes": 14,
@@ -5662,13 +5708,277 @@
         "ai_prompt_length_avg_per_session": 2699,
         "ai_prompt_length_median_per_session": 3255
       },
-      "range": {
-        "start": "2026-12-27T18:30:00Z",
-        "end": "2026-12-28T18:29:59Z",
-        "date": "2026-12-28",
-        "text": "Mon Dec 28th 2026",
-        "timezone": "Asia/Kolkata"
-      },
+      "editors": [
+        {
+          "name": "Claude Code",
+          "total_seconds": 11537.918,
+          "ai_additions": 3008,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {
+            "Opus": 3008
+          },
+          "ai_input_tokens": 1871944,
+          "ai_cached_input_tokens": 59620959,
+          "ai_output_tokens": 546919,
+          "ai_prompt_length_sum": 83608,
+          "ai_prompt_events_total": 25,
+          "ai_model_costs": {
+            "Opus": 30.35035
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 3008,
+              "cost": 30.35035,
+              "input_tokens": 1871944,
+              "output_tokens": 546919,
+              "cached_input_tokens": 59620959
+            }
+          ],
+          "ai_model_total_cost": 30.35035,
+          "ai_prompt_length_avg": 3344,
+          "ai_prompt_length_avg_per_session": 2699,
+          "ai_prompt_length_median_per_session": 3255,
+          "ai_prompt_events_avg_per_session": 6,
+          "ai_prompt_events_median_per_session": 5,
+          "ai_sessions": 4,
+          "digital": "3:12:17",
+          "decimal": "3.20",
+          "text": "3 hrs 12 mins",
+          "hours": 3,
+          "minutes": 12,
+          "seconds": 17,
+          "percent": 99.12
+        },
+        {
+          "name": "VS Code",
+          "total_seconds": 102.969,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 0,
+          "ai_cached_input_tokens": 0,
+          "ai_output_tokens": 0,
+          "ai_prompt_length_sum": 0,
+          "ai_prompt_events_total": 0,
+          "ai_model_costs": {},
+          "ai_model_breakdown": [],
+          "ai_model_total_cost": 0,
+          "ai_prompt_length_avg": 0,
+          "ai_prompt_length_avg_per_session": 0,
+          "ai_prompt_length_median_per_session": 0,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 0,
+          "digital": "0:01:42",
+          "decimal": "0.02",
+          "text": "1 min",
+          "hours": 0,
+          "minutes": 1,
+          "seconds": 42,
+          "percent": 0.88
+        }
+      ],
+      "operating_systems": [
+        {
+          "name": "Windows",
+          "total_seconds": 11640.887,
+          "digital": "3:14:00",
+          "decimal": "3.23",
+          "text": "3 hrs 14 mins",
+          "hours": 3,
+          "minutes": 14,
+          "seconds": 0,
+          "percent": 100.0
+        }
+      ],
+      "categories": [
+        {
+          "name": "AI Coding",
+          "total_seconds": 11640.887,
+          "digital": "3:14:00",
+          "decimal": "3.23",
+          "text": "3 hrs 14 mins",
+          "hours": 3,
+          "minutes": 14,
+          "seconds": 0,
+          "percent": 100.0
+        },
+        {
+          "name": "Coding",
+          "total_seconds": 0.0,
+          "digital": "0:00:00",
+          "decimal": "0.00",
+          "text": "0 secs",
+          "hours": 0,
+          "minutes": 0,
+          "seconds": 0,
+          "percent": 0.0
+        }
+      ],
+      "dependencies": [
+        {
+          "name": "re",
+          "total_seconds": 3207.791,
+          "digital": "0:53:27",
+          "decimal": "0.88",
+          "text": "53 mins",
+          "hours": 0,
+          "minutes": 53,
+          "seconds": 27,
+          "percent": 10.45
+        },
+        {
+          "name": "tempfile",
+          "total_seconds": 3073.499,
+          "digital": "0:51:13",
+          "decimal": "0.85",
+          "text": "51 mins",
+          "hours": 0,
+          "minutes": 51,
+          "seconds": 13,
+          "percent": 10.01
+        },
+        {
+          "name": "subprocess",
+          "total_seconds": 3073.499,
+          "digital": "0:51:13",
+          "decimal": "0.85",
+          "text": "51 mins",
+          "hours": 0,
+          "minutes": 51,
+          "seconds": 13,
+          "percent": 10.01
+        },
+        {
+          "name": "glob",
+          "total_seconds": 3073.499,
+          "digital": "0:51:13",
+          "decimal": "0.85",
+          "text": "51 mins",
+          "hours": 0,
+          "minutes": 51,
+          "seconds": 13,
+          "percent": 10.01
+        },
+        {
+          "name": "argparse",
+          "total_seconds": 3073.499,
+          "digital": "0:51:13",
+          "decimal": "0.85",
+          "text": "51 mins",
+          "hours": 0,
+          "minutes": 51,
+          "seconds": 13,
+          "percent": 10.01
+        },
+        {
+          "name": "tarfile",
+          "total_seconds": 3073.499,
+          "digital": "0:51:13",
+          "decimal": "0.85",
+          "text": "51 mins",
+          "hours": 0,
+          "minutes": 51,
+          "seconds": 13,
+          "percent": 10.01
+        },
+        {
+          "name": "zipfile",
+          "total_seconds": 3073.499,
+          "digital": "0:51:13",
+          "decimal": "0.85",
+          "text": "51 mins",
+          "hours": 0,
+          "minutes": 51,
+          "seconds": 13,
+          "percent": 10.01
+        },
+        {
+          "name": "urllib",
+          "total_seconds": 3073.499,
+          "digital": "0:51:13",
+          "decimal": "0.85",
+          "text": "51 mins",
+          "hours": 0,
+          "minutes": 51,
+          "seconds": 13,
+          "percent": 10.01
+        },
+        {
+          "name": "shutil",
+          "total_seconds": 3073.499,
+          "digital": "0:51:13",
+          "decimal": "0.85",
+          "text": "51 mins",
+          "hours": 0,
+          "minutes": 51,
+          "seconds": 13,
+          "percent": 10.01
+        },
+        {
+          "name": "json",
+          "total_seconds": 1081.082,
+          "digital": "0:18:01",
+          "decimal": "0.30",
+          "text": "18 mins",
+          "hours": 0,
+          "minutes": 18,
+          "seconds": 1,
+          "percent": 3.52
+        },
+        {
+          "name": "datetime",
+          "total_seconds": 1081.082,
+          "digital": "0:18:01",
+          "decimal": "0.30",
+          "text": "18 mins",
+          "hours": 0,
+          "minutes": 18,
+          "seconds": 1,
+          "percent": 3.52
+        },
+        {
+          "name": "app.js",
+          "total_seconds": 367.762,
+          "digital": "0:06:07",
+          "decimal": "0.10",
+          "text": "6 mins",
+          "hours": 0,
+          "minutes": 6,
+          "seconds": 7,
+          "percent": 1.2
+        },
+        {
+          "name": "data.js",
+          "total_seconds": 367.762,
+          "digital": "0:06:07",
+          "decimal": "0.10",
+          "text": "6 mins",
+          "hours": 0,
+          "minutes": 6,
+          "seconds": 7,
+          "percent": 1.2
+        }
+      ],
+      "machines": [
+        {
+          "name": "Arpans-PC",
+          "total_seconds": 11640.887,
+          "machine_name_id": "f9943378-ef5e-44e3-aea3-7f32d605c69c",
+          "digital": "3:14:00",
+          "decimal": "3.23",
+          "text": "3 hrs 14 mins",
+          "hours": 3,
+          "minutes": 14,
+          "seconds": 0,
+          "percent": 100.0
+        }
+      ],
       "projects": [
         {
           "name": "Loop",
@@ -5876,364 +6186,63 @@
           "percent": 0.0
         }
       ],
-      "languages": [
-        {
-          "name": "Other",
-          "total_seconds": 5289.207,
-          "digital": "1:28:09",
-          "decimal": "1.47",
-          "text": "1 hr 28 mins",
-          "hours": 1,
-          "minutes": 28,
-          "seconds": 9,
-          "percent": 45.44
-        },
-        {
-          "name": "Python",
-          "total_seconds": 4288.873,
-          "digital": "1:11:28",
-          "decimal": "1.18",
-          "text": "1 hr 11 mins",
-          "hours": 1,
-          "minutes": 11,
-          "seconds": 28,
-          "percent": 36.84
-        },
-        {
-          "name": "JavaScript",
-          "total_seconds": 1695.045,
-          "digital": "0:28:15",
-          "decimal": "0.47",
-          "text": "28 mins",
-          "hours": 0,
-          "minutes": 28,
-          "seconds": 15,
-          "percent": 14.56
-        },
-        {
-          "name": "HTML",
-          "total_seconds": 367.762,
-          "digital": "0:06:07",
-          "decimal": "0.10",
-          "text": "6 mins",
-          "hours": 0,
-          "minutes": 6,
-          "seconds": 7,
-          "percent": 3.16
-        }
-      ],
-      "dependencies": [
-        {
-          "name": "re",
-          "total_seconds": 3207.791,
-          "digital": "0:53:27",
-          "decimal": "0.88",
-          "text": "53 mins",
-          "hours": 0,
-          "minutes": 53,
-          "seconds": 27,
-          "percent": 10.45
-        },
-        {
-          "name": "tempfile",
-          "total_seconds": 3073.499,
-          "digital": "0:51:13",
-          "decimal": "0.85",
-          "text": "51 mins",
-          "hours": 0,
-          "minutes": 51,
-          "seconds": 13,
-          "percent": 10.01
-        },
-        {
-          "name": "subprocess",
-          "total_seconds": 3073.499,
-          "digital": "0:51:13",
-          "decimal": "0.85",
-          "text": "51 mins",
-          "hours": 0,
-          "minutes": 51,
-          "seconds": 13,
-          "percent": 10.01
-        },
-        {
-          "name": "glob",
-          "total_seconds": 3073.499,
-          "digital": "0:51:13",
-          "decimal": "0.85",
-          "text": "51 mins",
-          "hours": 0,
-          "minutes": 51,
-          "seconds": 13,
-          "percent": 10.01
-        },
-        {
-          "name": "argparse",
-          "total_seconds": 3073.499,
-          "digital": "0:51:13",
-          "decimal": "0.85",
-          "text": "51 mins",
-          "hours": 0,
-          "minutes": 51,
-          "seconds": 13,
-          "percent": 10.01
-        },
-        {
-          "name": "tarfile",
-          "total_seconds": 3073.499,
-          "digital": "0:51:13",
-          "decimal": "0.85",
-          "text": "51 mins",
-          "hours": 0,
-          "minutes": 51,
-          "seconds": 13,
-          "percent": 10.01
-        },
-        {
-          "name": "zipfile",
-          "total_seconds": 3073.499,
-          "digital": "0:51:13",
-          "decimal": "0.85",
-          "text": "51 mins",
-          "hours": 0,
-          "minutes": 51,
-          "seconds": 13,
-          "percent": 10.01
-        },
-        {
-          "name": "urllib",
-          "total_seconds": 3073.499,
-          "digital": "0:51:13",
-          "decimal": "0.85",
-          "text": "51 mins",
-          "hours": 0,
-          "minutes": 51,
-          "seconds": 13,
-          "percent": 10.01
-        },
-        {
-          "name": "shutil",
-          "total_seconds": 3073.499,
-          "digital": "0:51:13",
-          "decimal": "0.85",
-          "text": "51 mins",
-          "hours": 0,
-          "minutes": 51,
-          "seconds": 13,
-          "percent": 10.01
-        },
-        {
-          "name": "json",
-          "total_seconds": 1081.082,
-          "digital": "0:18:01",
-          "decimal": "0.30",
-          "text": "18 mins",
-          "hours": 0,
-          "minutes": 18,
-          "seconds": 1,
-          "percent": 3.52
-        },
-        {
-          "name": "datetime",
-          "total_seconds": 1081.082,
-          "digital": "0:18:01",
-          "decimal": "0.30",
-          "text": "18 mins",
-          "hours": 0,
-          "minutes": 18,
-          "seconds": 1,
-          "percent": 3.52
-        },
-        {
-          "name": "app.js",
-          "total_seconds": 367.762,
-          "digital": "0:06:07",
-          "decimal": "0.10",
-          "text": "6 mins",
-          "hours": 0,
-          "minutes": 6,
-          "seconds": 7,
-          "percent": 1.2
-        },
-        {
-          "name": "data.js",
-          "total_seconds": 367.762,
-          "digital": "0:06:07",
-          "decimal": "0.10",
-          "text": "6 mins",
-          "hours": 0,
-          "minutes": 6,
-          "seconds": 7,
-          "percent": 1.2
-        }
-      ],
-      "machines": [
-        {
-          "name": "Arpans-PC",
-          "total_seconds": 11640.887,
-          "machine_name_id": "f9943378-ef5e-44e3-aea3-7f32d605c69c",
-          "digital": "3:14:00",
-          "decimal": "3.23",
-          "text": "3 hrs 14 mins",
-          "hours": 3,
-          "minutes": 14,
-          "seconds": 0,
-          "percent": 100.0
-        }
-      ],
-      "editors": [
-        {
-          "name": "Claude Code",
-          "total_seconds": 11537.918,
-          "ai_additions": 3008,
-          "ai_deletions": 0,
-          "human_additions": 0,
-          "human_deletions": 0,
-          "ai_model_line_changes": {
-            "Opus": 3008
-          },
-          "ai_input_tokens": 1871944,
-          "ai_cached_input_tokens": 59620959,
-          "ai_output_tokens": 546919,
-          "ai_prompt_length_sum": 83608,
-          "ai_prompt_events_total": 25,
-          "ai_model_costs": {
-            "Opus": 30.35035
-          },
-          "ai_model_breakdown": [
-            {
-              "name": "Opus",
-              "lines": 3008,
-              "cost": 30.35035,
-              "input_tokens": 1871944,
-              "output_tokens": 546919,
-              "cached_input_tokens": 59620959
-            }
-          ],
-          "ai_model_total_cost": 30.35035,
-          "ai_prompt_length_avg": 3344,
-          "ai_prompt_length_avg_per_session": 2699,
-          "ai_prompt_length_median_per_session": 3255,
-          "ai_prompt_events_avg_per_session": 6,
-          "ai_prompt_events_median_per_session": 5,
-          "ai_sessions": 4,
-          "digital": "3:12:17",
-          "decimal": "3.20",
-          "text": "3 hrs 12 mins",
-          "hours": 3,
-          "minutes": 12,
-          "seconds": 17,
-          "percent": 99.12
-        },
-        {
-          "name": "VS Code",
-          "total_seconds": 102.969,
-          "ai_additions": 0,
-          "ai_deletions": 0,
-          "human_additions": 0,
-          "human_deletions": 0,
-          "ai_model_line_changes": {},
-          "ai_input_tokens": 0,
-          "ai_cached_input_tokens": 0,
-          "ai_output_tokens": 0,
-          "ai_prompt_length_sum": 0,
-          "ai_prompt_events_total": 0,
-          "ai_model_costs": {},
-          "ai_model_breakdown": [],
-          "ai_model_total_cost": 0,
-          "ai_prompt_length_avg": 0,
-          "ai_prompt_length_avg_per_session": 0,
-          "ai_prompt_length_median_per_session": 0,
-          "ai_prompt_events_avg_per_session": 0,
-          "ai_prompt_events_median_per_session": 0,
-          "ai_sessions": 0,
-          "digital": "0:01:42",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 42,
-          "percent": 0.88
-        }
-      ],
-      "operating_systems": [
-        {
-          "name": "Windows",
-          "total_seconds": 11640.887,
-          "digital": "3:14:00",
-          "decimal": "3.23",
-          "text": "3 hrs 14 mins",
-          "hours": 3,
-          "minutes": 14,
-          "seconds": 0,
-          "percent": 100.0
-        }
-      ],
-      "categories": [
-        {
-          "name": "AI Coding",
-          "total_seconds": 11640.887,
-          "digital": "3:14:00",
-          "decimal": "3.23",
-          "text": "3 hrs 14 mins",
-          "hours": 3,
-          "minutes": 14,
-          "seconds": 0,
-          "percent": 100.0
-        },
-        {
-          "name": "Coding",
-          "total_seconds": 0.0,
-          "digital": "0:00:00",
-          "decimal": "0.00",
-          "text": "0 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 0,
-          "percent": 0.0
-        }
-      ]
+      "range": {
+        "start": "2026-12-27T18:30:00Z",
+        "end": "2026-12-28T18:29:59Z",
+        "date": "2026-12-28",
+        "text": "Mon Dec 28th 2026",
+        "timezone": "Asia/Kolkata"
+      }
     },
     {
       "grand_total": {
-        "hours": 2,
-        "minutes": 3,
-        "total_seconds": 7417.404,
-        "digital": "2:03",
-        "decimal": "2.05",
-        "text": "2 hrs 3 mins",
-        "ai_additions": 703,
+        "hours": 7,
+        "minutes": 4,
+        "total_seconds": 25455.459,
+        "digital": "7:04",
+        "decimal": "7.07",
+        "text": "7 hrs 4 mins",
+        "ai_additions": 725,
         "ai_deletions": 59,
         "human_additions": 0,
         "human_deletions": 0,
         "ai_model_line_changes": {
-          "Opus": 762
+          "Opus": 784
         },
-        "ai_input_tokens": 1894432,
-        "ai_cached_input_tokens": 39185700,
-        "ai_output_tokens": 307526,
-        "ai_prompt_length_sum": 52574,
-        "ai_prompt_events_total": 19,
-        "ai_sessions": 2,
+        "ai_input_tokens": 3550294,
+        "ai_cached_input_tokens": 92912016,
+        "ai_output_tokens": 702867,
+        "ai_prompt_length_sum": 116473,
+        "ai_prompt_events_total": 54,
+        "ai_sessions": 4,
         "ai_model_costs": {
-          "Opus": 25.326571
+          "Opus": 50.130939,
+          "GPT": 3.709274
         },
         "ai_model_breakdown": [
           {
             "name": "Opus",
-            "lines": 762,
-            "cost": 25.326571,
-            "input_tokens": 1894432,
-            "output_tokens": 307526,
-            "cached_input_tokens": 39185700
+            "lines": 784,
+            "cost": 50.130939,
+            "input_tokens": 3436911,
+            "output_tokens": 679727,
+            "cached_input_tokens": 88220490
+          },
+          {
+            "name": "GPT",
+            "lines": 0,
+            "cost": 3.709274,
+            "input_tokens": 113383,
+            "output_tokens": 23140,
+            "cached_input_tokens": 4691526
           }
         ],
-        "ai_model_total_cost": 25.326571,
-        "ai_prompt_length_avg": 2767,
-        "ai_prompt_events_avg_per_session": 10,
-        "ai_prompt_events_median_per_session": 10,
-        "ai_prompt_length_avg_per_session": 3409,
-        "ai_prompt_length_median_per_session": 3408
+        "ai_model_total_cost": 53.840213,
+        "ai_prompt_length_avg": 2157,
+        "ai_prompt_events_avg_per_session": 14,
+        "ai_prompt_events_median_per_session": 11,
+        "ai_prompt_length_avg_per_session": 2103,
+        "ai_prompt_length_median_per_session": 1992
       },
       "range": {
         "start": "2026-12-28T18:30:00Z",
@@ -6244,90 +6253,185 @@
       },
       "projects": [
         {
+          "name": "Alpha-ATS",
+          "total_seconds": 11429.047,
+          "ai_additions": 692,
+          "ai_deletions": 59,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {
+            "Opus": 751
+          },
+          "ai_input_tokens": 1851110,
+          "ai_cached_input_tokens": 48557255,
+          "ai_output_tokens": 442287,
+          "ai_prompt_length_sum": 43216,
+          "ai_prompt_events_total": 21,
+          "color": null,
+          "ai_model_costs": {
+            "Opus": 28.738709
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 751,
+              "cost": 28.738709,
+              "input_tokens": 1851110,
+              "output_tokens": 442287,
+              "cached_input_tokens": 48557255
+            }
+          ],
+          "ai_model_total_cost": 28.738709,
+          "ai_prompt_length_avg": 2058,
+          "ai_prompt_length_avg_per_session": 2578,
+          "ai_prompt_length_median_per_session": 2578,
+          "ai_prompt_events_avg_per_session": 10,
+          "ai_prompt_events_median_per_session": 10,
+          "ai_sessions": 2,
+          "digital": "3:10:29",
+          "decimal": "3.17",
+          "text": "3 hrs 10 mins",
+          "hours": 3,
+          "minutes": 10,
+          "seconds": 29,
+          "percent": 44.9
+        },
+        {
+          "name": "ALPHA",
+          "total_seconds": 6647.115,
+          "ai_additions": 2,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {
+            "Opus": 2
+          },
+          "ai_input_tokens": 770793,
+          "ai_cached_input_tokens": 19504647,
+          "ai_output_tokens": 136228,
+          "ai_prompt_length_sum": 34664,
+          "ai_prompt_events_total": 18,
+          "color": null,
+          "ai_model_costs": {
+            "Opus": 8.477763,
+            "GPT": 3.709274
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "Opus",
+              "lines": 2,
+              "cost": 8.477763,
+              "input_tokens": 657410,
+              "output_tokens": 113088,
+              "cached_input_tokens": 14813121
+            },
+            {
+              "name": "GPT",
+              "lines": 0,
+              "cost": 3.709274,
+              "input_tokens": 113383,
+              "output_tokens": 23140,
+              "cached_input_tokens": 4691526
+            }
+          ],
+          "ai_model_total_cost": 12.187037,
+          "ai_prompt_length_avg": 1926,
+          "ai_prompt_length_avg_per_session": 1200,
+          "ai_prompt_length_median_per_session": 498,
+          "ai_prompt_events_avg_per_session": 6,
+          "ai_prompt_events_median_per_session": 3,
+          "ai_sessions": 3,
+          "digital": "1:50:47",
+          "decimal": "1.83",
+          "text": "1 hr 50 mins",
+          "hours": 1,
+          "minutes": 50,
+          "seconds": 47,
+          "percent": 26.11
+        },
+        {
           "name": "Loop",
-          "total_seconds": 6057.6,
+          "total_seconds": 6375.112,
           "ai_additions": 0,
           "ai_deletions": 0,
           "human_additions": 0,
           "human_deletions": 0,
           "ai_model_line_changes": {},
-          "ai_input_tokens": 595641,
-          "ai_cached_input_tokens": 18985136,
-          "ai_output_tokens": 85749,
-          "ai_prompt_length_sum": 23814,
-          "ai_prompt_events_total": 5,
+          "ai_input_tokens": 597526,
+          "ai_cached_input_tokens": 19550910,
+          "ai_output_tokens": 87148,
+          "ai_prompt_length_sum": 23858,
+          "ai_prompt_events_total": 6,
           "color": null,
           "ai_model_costs": {
-            "Opus": 7.894576
+            "Opus": 8.043251
           },
           "ai_model_breakdown": [
             {
               "name": "Opus",
               "lines": 0,
-              "cost": 7.894576,
-              "input_tokens": 595641,
-              "output_tokens": 85749,
-              "cached_input_tokens": 18985136
+              "cost": 8.043251,
+              "input_tokens": 597526,
+              "output_tokens": 87148,
+              "cached_input_tokens": 19550910
             }
           ],
-          "ai_model_total_cost": 7.894576,
-          "ai_prompt_length_avg": 4763,
-          "ai_prompt_length_avg_per_session": 4763,
-          "ai_prompt_length_median_per_session": 4763,
-          "ai_prompt_events_avg_per_session": 5,
-          "ai_prompt_events_median_per_session": 5,
+          "ai_model_total_cost": 8.043251,
+          "ai_prompt_length_avg": 3976,
+          "ai_prompt_length_avg_per_session": 3976,
+          "ai_prompt_length_median_per_session": 3976,
+          "ai_prompt_events_avg_per_session": 6,
+          "ai_prompt_events_median_per_session": 6,
           "ai_sessions": 1,
-          "digital": "1:40:57",
-          "decimal": "1.67",
-          "text": "1 hr 40 mins",
+          "digital": "1:46:15",
+          "decimal": "1.77",
+          "text": "1 hr 46 mins",
           "hours": 1,
-          "minutes": 40,
-          "seconds": 57,
-          "percent": 81.67
+          "minutes": 46,
+          "seconds": 15,
+          "percent": 25.04
         },
         {
-          "name": "Alpha-ATS",
-          "total_seconds": 826.299,
-          "ai_additions": 672,
-          "ai_deletions": 59,
+          "name": "alpha-ats-qa",
+          "total_seconds": 560.989,
+          "ai_additions": 0,
+          "ai_deletions": 0,
           "human_additions": 0,
           "human_deletions": 0,
-          "ai_model_line_changes": {
-            "Opus": 731
-          },
-          "ai_input_tokens": 931434,
-          "ai_cached_input_tokens": 17022947,
-          "ai_output_tokens": 196614,
-          "ai_prompt_length_sum": 13673,
-          "ai_prompt_events_total": 4,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 14981,
+          "ai_cached_input_tokens": 1853837,
+          "ai_output_tokens": 14520,
+          "ai_prompt_length_sum": 0,
+          "ai_prompt_events_total": 0,
           "color": null,
           "ai_model_costs": {
-            "Opus": 13.839679
+            "Opus": 1.364823
           },
           "ai_model_breakdown": [
             {
               "name": "Opus",
-              "lines": 731,
-              "cost": 13.839679,
-              "input_tokens": 931434,
-              "output_tokens": 196614,
-              "cached_input_tokens": 17022947
+              "lines": 0,
+              "cost": 1.364823,
+              "input_tokens": 14981,
+              "output_tokens": 14520,
+              "cached_input_tokens": 1853837
             }
           ],
-          "ai_model_total_cost": 13.839679,
-          "ai_prompt_length_avg": 3418,
-          "ai_prompt_length_avg_per_session": 3418,
-          "ai_prompt_length_median_per_session": 3418,
-          "ai_prompt_events_avg_per_session": 4,
-          "ai_prompt_events_median_per_session": 4,
+          "ai_model_total_cost": 1.364823,
+          "ai_prompt_length_avg": 0,
+          "ai_prompt_length_avg_per_session": 0,
+          "ai_prompt_length_median_per_session": 0,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
           "ai_sessions": 1,
-          "digital": "0:13:46",
-          "decimal": "0.22",
-          "text": "13 mins",
+          "digital": "0:09:20",
+          "decimal": "0.15",
+          "text": "9 mins",
           "hours": 0,
-          "minutes": 13,
-          "seconds": 46,
-          "percent": 11.14
+          "minutes": 9,
+          "seconds": 20,
+          "percent": 2.2
         },
         {
           "name": "artifacts",
@@ -6371,7 +6475,7 @@
           "hours": 0,
           "minutes": 3,
           "seconds": 32,
-          "percent": 2.86
+          "percent": 0.83
         },
         {
           "name": "dashboard",
@@ -6415,113 +6519,95 @@
           "hours": 0,
           "minutes": 3,
           "seconds": 29,
-          "percent": 2.82
+          "percent": 0.82
         },
         {
-          "name": "ALPHA",
-          "total_seconds": 104.822,
+          "name": "postman",
+          "total_seconds": 21.782,
           "ai_additions": 0,
           "ai_deletions": 0,
           "human_additions": 0,
           "human_deletions": 0,
           "ai_model_line_changes": {},
-          "ai_input_tokens": 55209,
-          "ai_cached_input_tokens": 93762,
-          "ai_output_tokens": 3241,
-          "ai_prompt_length_sum": 352,
-          "ai_prompt_events_total": 1,
+          "ai_input_tokens": 3736,
+          "ai_cached_input_tokens": 361512,
+          "ai_output_tokens": 762,
+          "ai_prompt_length_sum": 0,
+          "ai_prompt_events_total": 0,
           "color": null,
           "ai_model_costs": {
-            "Opus": 0.304409
+            "Opus": 0.218486
           },
           "ai_model_breakdown": [
             {
               "name": "Opus",
               "lines": 0,
-              "cost": 0.304409,
-              "input_tokens": 55209,
-              "output_tokens": 3241,
-              "cached_input_tokens": 93762
+              "cost": 0.218486,
+              "input_tokens": 3736,
+              "output_tokens": 762,
+              "cached_input_tokens": 361512
             }
           ],
-          "ai_model_total_cost": 0.304409,
-          "ai_prompt_length_avg": 352,
-          "ai_prompt_length_avg_per_session": 352,
-          "ai_prompt_length_median_per_session": 352,
-          "ai_prompt_events_avg_per_session": 1,
-          "ai_prompt_events_median_per_session": 1,
-          "ai_sessions": 1,
-          "digital": "0:01:44",
-          "decimal": "0.02",
-          "text": "1 min",
-          "hours": 0,
-          "minutes": 1,
-          "seconds": 44,
-          "percent": 1.41
-        },
-        {
-          "name": "alpha-ats-qa",
-          "total_seconds": 7.269,
-          "ai_additions": 0,
-          "ai_deletions": 0,
-          "human_additions": 0,
-          "human_deletions": 0,
-          "ai_model_line_changes": {},
-          "ai_input_tokens": 0,
-          "ai_cached_input_tokens": 0,
-          "ai_output_tokens": 0,
-          "ai_prompt_length_sum": 0,
-          "ai_prompt_events_total": 0,
-          "color": null,
-          "ai_model_costs": {},
-          "ai_model_breakdown": [
-            {
-              "name": "Opus",
-              "lines": 0,
-              "cost": 0.0,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "cached_input_tokens": 0
-            }
-          ],
-          "ai_model_total_cost": 0.0,
+          "ai_model_total_cost": 0.218486,
           "ai_prompt_length_avg": 0,
           "ai_prompt_length_avg_per_session": 0,
           "ai_prompt_length_median_per_session": 0,
           "ai_prompt_events_avg_per_session": 0,
           "ai_prompt_events_median_per_session": 0,
           "ai_sessions": 1,
-          "digital": "0:00:07",
+          "digital": "0:00:21",
           "decimal": "0.00",
-          "text": "7 secs",
+          "text": "21 secs",
           "hours": 0,
           "minutes": 0,
-          "seconds": 7,
-          "percent": 0.1
+          "seconds": 21,
+          "percent": 0.09
         }
       ],
       "languages": [
         {
           "name": "Other",
-          "total_seconds": 6337.04,
-          "digital": "1:45:37",
-          "decimal": "1.75",
-          "text": "1 hr 45 mins",
-          "hours": 1,
-          "minutes": 45,
-          "seconds": 37,
-          "percent": 85.43
+          "total_seconds": 10488.811,
+          "digital": "2:54:48",
+          "decimal": "2.90",
+          "text": "2 hrs 54 mins",
+          "hours": 2,
+          "minutes": 54,
+          "seconds": 48,
+          "percent": 41.2
         },
         {
           "name": "Markdown",
-          "total_seconds": 440.071,
-          "digital": "0:07:20",
-          "decimal": "0.12",
-          "text": "7 mins",
+          "total_seconds": 9300.674,
+          "digital": "2:35:00",
+          "decimal": "2.58",
+          "text": "2 hrs 35 mins",
+          "hours": 2,
+          "minutes": 35,
+          "seconds": 0,
+          "percent": 36.54
+        },
+        {
+          "name": "TypeScript",
+          "total_seconds": 2542.8,
+          "digital": "0:42:22",
+          "decimal": "0.70",
+          "text": "42 mins",
           "hours": 0,
-          "minutes": 7,
-          "seconds": 20,
-          "percent": 5.93
+          "minutes": 42,
+          "seconds": 22,
+          "percent": 9.99
+        },
+        {
+          "name": "Text",
+          "total_seconds": 2397.705,
+          "digital": "0:39:57",
+          "decimal": "0.65",
+          "text": "39 mins",
+          "hours": 0,
+          "minutes": 39,
+          "seconds": 57,
+          "percent": 9.42
         },
         {
           "name": "Jest Snapshot",
@@ -6532,42 +6618,141 @@
           "hours": 0,
           "minutes": 6,
           "seconds": 26,
-          "percent": 5.21
+          "percent": 1.52
         },
         {
           "name": "HTML",
-          "total_seconds": 232.78,
-          "digital": "0:03:52",
-          "decimal": "0.05",
-          "text": "3 mins",
+          "total_seconds": 338.931,
+          "digital": "0:05:38",
+          "decimal": "0.08",
+          "text": "5 mins",
           "hours": 0,
-          "minutes": 3,
-          "seconds": 52,
-          "percent": 3.14
-        },
-        {
-          "name": "TypeScript",
-          "total_seconds": 20.975,
-          "digital": "0:00:20",
-          "decimal": "0.00",
-          "text": "20 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 20,
-          "percent": 0.28
+          "minutes": 5,
+          "seconds": 38,
+          "percent": 1.33
         }
       ],
       "dependencies": [
         {
-          "name": "sonner",
-          "total_seconds": 20.975,
-          "digital": "0:00:20",
-          "decimal": "0.00",
-          "text": "20 secs",
+          "name": "utils",
+          "total_seconds": 1799.673,
+          "digital": "0:29:59",
+          "decimal": "0.48",
+          "text": "29 mins",
           "hours": 0,
-          "minutes": 0,
-          "seconds": 20,
-          "percent": 3.23
+          "minutes": 29,
+          "seconds": 59,
+          "percent": 16.52
+        },
+        {
+          "name": "image",
+          "total_seconds": 1778.698,
+          "digital": "0:29:38",
+          "decimal": "0.48",
+          "text": "29 mins",
+          "hours": 0,
+          "minutes": 29,
+          "seconds": 38,
+          "percent": 16.32
+        },
+        {
+          "name": "sonner",
+          "total_seconds": 764.102,
+          "digital": "0:12:44",
+          "decimal": "0.20",
+          "text": "12 mins",
+          "hours": 0,
+          "minutes": 12,
+          "seconds": 44,
+          "percent": 7.01
+        },
+        {
+          "name": "react-query-devtools",
+          "total_seconds": 743.127,
+          "digital": "0:12:23",
+          "decimal": "0.20",
+          "text": "12 mins",
+          "hours": 0,
+          "minutes": 12,
+          "seconds": 23,
+          "percent": 6.82
+        },
+        {
+          "name": "theme-provider",
+          "total_seconds": 743.127,
+          "digital": "0:12:23",
+          "decimal": "0.20",
+          "text": "12 mins",
+          "hours": 0,
+          "minutes": 12,
+          "seconds": 23,
+          "percent": 6.82
+        },
+        {
+          "name": "google",
+          "total_seconds": 743.127,
+          "digital": "0:12:23",
+          "decimal": "0.20",
+          "text": "12 mins",
+          "hours": 0,
+          "minutes": 12,
+          "seconds": 23,
+          "percent": 6.82
+        },
+        {
+          "name": "query-provider",
+          "total_seconds": 743.127,
+          "digital": "0:12:23",
+          "decimal": "0.20",
+          "text": "12 mins",
+          "hours": 0,
+          "minutes": 12,
+          "seconds": 23,
+          "percent": 6.82
+        },
+        {
+          "name": "ui-look",
+          "total_seconds": 743.127,
+          "digital": "0:12:23",
+          "decimal": "0.20",
+          "text": "12 mins",
+          "hours": 0,
+          "minutes": 12,
+          "seconds": 23,
+          "percent": 6.82
+        },
+        {
+          "name": "next",
+          "total_seconds": 743.127,
+          "digital": "0:12:23",
+          "decimal": "0.20",
+          "text": "12 mins",
+          "hours": 0,
+          "minutes": 12,
+          "seconds": 23,
+          "percent": 6.82
+        },
+        {
+          "name": "glass-theme-color",
+          "total_seconds": 743.127,
+          "digital": "0:12:23",
+          "decimal": "0.20",
+          "text": "12 mins",
+          "hours": 0,
+          "minutes": 12,
+          "seconds": 23,
+          "percent": 6.82
+        },
+        {
+          "name": "globals",
+          "total_seconds": 743.127,
+          "digital": "0:12:23",
+          "decimal": "0.20",
+          "text": "12 mins",
+          "hours": 0,
+          "minutes": 12,
+          "seconds": 23,
+          "percent": 6.82
         },
         {
           "name": "button",
@@ -6578,7 +6763,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "popover",
@@ -6589,7 +6774,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "use-countries",
@@ -6600,7 +6785,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "use-jobs",
@@ -6611,7 +6796,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "navigation",
@@ -6622,7 +6807,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "recruiter-instructions-file-upload",
@@ -6633,7 +6818,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "constants",
@@ -6644,7 +6829,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "multi-select",
@@ -6655,7 +6840,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "react-hook-form",
@@ -6666,7 +6851,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "job",
@@ -6677,7 +6862,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "date-fns",
@@ -6688,7 +6873,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "use-users",
@@ -6699,7 +6884,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "customer-combobox",
@@ -6710,7 +6895,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "textarea",
@@ -6721,7 +6906,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "lucide-react",
@@ -6732,7 +6917,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "react",
@@ -6743,7 +6928,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "ai",
@@ -6754,7 +6939,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "form",
@@ -6765,7 +6950,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "tag-input",
@@ -6776,7 +6961,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "zod",
@@ -6787,7 +6972,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "rich-text-editor",
@@ -6798,7 +6983,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "input",
@@ -6809,7 +6994,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "use-customers",
@@ -6820,7 +7005,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "link",
@@ -6831,7 +7016,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "list-page",
@@ -6842,7 +7027,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "select",
@@ -6853,7 +7038,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "calendar",
@@ -6864,7 +7049,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "section-card",
@@ -6875,18 +7060,7 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
-        },
-        {
-          "name": "utils",
-          "total_seconds": 20.975,
-          "digital": "0:00:20",
-          "decimal": "0.00",
-          "text": "20 secs",
-          "hours": 0,
-          "minutes": 0,
-          "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         },
         {
           "name": "combobox",
@@ -6897,92 +7071,185 @@
           "hours": 0,
           "minutes": 0,
           "seconds": 20,
-          "percent": 3.23
+          "percent": 0.19
         }
       ],
       "machines": [
         {
           "name": "Arpans-PC",
-          "total_seconds": 7417.404,
+          "total_seconds": 25455.459,
           "machine_name_id": "765824f7-0609-47ae-ac24-15d529a4f124",
-          "digital": "2:03:37",
-          "decimal": "2.05",
-          "text": "2 hrs 3 mins",
-          "hours": 2,
-          "minutes": 3,
-          "seconds": 37,
+          "digital": "7:04:15",
+          "decimal": "7.07",
+          "text": "7 hrs 4 mins",
+          "hours": 7,
+          "minutes": 4,
+          "seconds": 15,
           "percent": 100.0
         }
       ],
       "editors": [
         {
           "name": "Claude Code",
-          "total_seconds": 7417.404,
-          "ai_additions": 703,
+          "total_seconds": 22773.512,
+          "ai_additions": 725,
           "ai_deletions": 59,
           "human_additions": 0,
           "human_deletions": 0,
           "ai_model_line_changes": {
-            "Opus": 762
+            "Opus": 784
           },
-          "ai_input_tokens": 1894432,
-          "ai_cached_input_tokens": 39185700,
-          "ai_output_tokens": 307526,
-          "ai_prompt_length_sum": 52574,
-          "ai_prompt_events_total": 19,
+          "ai_input_tokens": 3436911,
+          "ai_cached_input_tokens": 88220490,
+          "ai_output_tokens": 679727,
+          "ai_prompt_length_sum": 115121,
+          "ai_prompt_events_total": 51,
           "ai_model_costs": {
-            "Opus": 25.326571
+            "Opus": 50.130939
           },
           "ai_model_breakdown": [
             {
               "name": "Opus",
-              "lines": 762,
-              "cost": 25.326571,
-              "input_tokens": 1894432,
-              "output_tokens": 307526,
-              "cached_input_tokens": 39185700
+              "lines": 784,
+              "cost": 50.130939,
+              "input_tokens": 3436911,
+              "output_tokens": 679727,
+              "cached_input_tokens": 88220490
             }
           ],
-          "ai_model_total_cost": 25.326571,
-          "ai_prompt_length_avg": 2767,
-          "ai_prompt_length_avg_per_session": 3409,
-          "ai_prompt_length_median_per_session": 3408,
-          "ai_prompt_events_avg_per_session": 10,
-          "ai_prompt_events_median_per_session": 10,
-          "ai_sessions": 2,
-          "digital": "2:03:37",
-          "decimal": "2.05",
-          "text": "2 hrs 3 mins",
-          "hours": 2,
-          "minutes": 3,
-          "seconds": 37,
-          "percent": 100.0
+          "ai_model_total_cost": 50.130939,
+          "ai_prompt_length_avg": 2257,
+          "ai_prompt_length_avg_per_session": 2654,
+          "ai_prompt_length_median_per_session": 2116,
+          "ai_prompt_events_avg_per_session": 17,
+          "ai_prompt_events_median_per_session": 16,
+          "ai_sessions": 3,
+          "digital": "6:19:33",
+          "decimal": "6.32",
+          "text": "6 hrs 19 mins",
+          "hours": 6,
+          "minutes": 19,
+          "seconds": 33,
+          "percent": 89.46
+        },
+        {
+          "name": "Codex Vscode",
+          "total_seconds": 2267.712,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 110968,
+          "ai_cached_input_tokens": 4653142,
+          "ai_output_tokens": 22818,
+          "ai_prompt_length_sum": 1352,
+          "ai_prompt_events_total": 3,
+          "ai_model_costs": {
+            "GPT": 3.66172
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "GPT",
+              "lines": 0,
+              "cost": 3.66172,
+              "input_tokens": 110968,
+              "output_tokens": 22818,
+              "cached_input_tokens": 4653142
+            }
+          ],
+          "ai_model_total_cost": 3.66172,
+          "ai_prompt_length_avg": 451,
+          "ai_prompt_length_avg_per_session": 451,
+          "ai_prompt_length_median_per_session": 451,
+          "ai_prompt_events_avg_per_session": 3,
+          "ai_prompt_events_median_per_session": 3,
+          "ai_sessions": 1,
+          "digital": "0:37:47",
+          "decimal": "0.62",
+          "text": "37 mins",
+          "hours": 0,
+          "minutes": 37,
+          "seconds": 47,
+          "percent": 8.91
+        },
+        {
+          "name": "VS Code",
+          "total_seconds": 414.235,
+          "ai_additions": 0,
+          "ai_deletions": 0,
+          "human_additions": 0,
+          "human_deletions": 0,
+          "ai_model_line_changes": {},
+          "ai_input_tokens": 2415,
+          "ai_cached_input_tokens": 38384,
+          "ai_output_tokens": 322,
+          "ai_prompt_length_sum": 0,
+          "ai_prompt_events_total": 0,
+          "ai_model_costs": {
+            "GPT": 0.047554
+          },
+          "ai_model_breakdown": [
+            {
+              "name": "GPT",
+              "lines": 0,
+              "cost": 0.047554,
+              "input_tokens": 2415,
+              "output_tokens": 322,
+              "cached_input_tokens": 38384
+            }
+          ],
+          "ai_model_total_cost": 0.047554,
+          "ai_prompt_length_avg": 0,
+          "ai_prompt_length_avg_per_session": 0,
+          "ai_prompt_length_median_per_session": 0,
+          "ai_prompt_events_avg_per_session": 0,
+          "ai_prompt_events_median_per_session": 0,
+          "ai_sessions": 1,
+          "digital": "0:06:54",
+          "decimal": "0.10",
+          "text": "6 mins",
+          "hours": 0,
+          "minutes": 6,
+          "seconds": 54,
+          "percent": 1.63
         }
       ],
       "operating_systems": [
         {
           "name": "Windows",
-          "total_seconds": 7417.404,
-          "digital": "2:03:37",
-          "decimal": "2.05",
-          "text": "2 hrs 3 mins",
-          "hours": 2,
-          "minutes": 3,
-          "seconds": 37,
+          "total_seconds": 25455.459,
+          "digital": "7:04:15",
+          "decimal": "7.07",
+          "text": "7 hrs 4 mins",
+          "hours": 7,
+          "minutes": 4,
+          "seconds": 15,
           "percent": 100.0
         }
       ],
       "categories": [
         {
           "name": "AI Coding",
-          "total_seconds": 7417.404,
-          "digital": "2:03:37",
-          "decimal": "2.05",
-          "text": "2 hrs 3 mins",
-          "hours": 2,
-          "minutes": 3,
-          "seconds": 37,
-          "percent": 100.0
+          "total_seconds": 25158.537,
+          "digital": "6:59:18",
+          "decimal": "6.98",
+          "text": "6 hrs 59 mins",
+          "hours": 6,
+          "minutes": 59,
+          "seconds": 18,
+          "percent": 98.83
+        },
+        {
+          "name": "Coding",
+          "total_seconds": 296.922,
+          "digital": "0:04:56",
+          "decimal": "0.07",
+          "text": "4 mins",
+          "hours": 0,
+          "minutes": 4,
+          "seconds": 56,
+          "percent": 1.17
         }
       ]
     }
